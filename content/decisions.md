@@ -1,5 +1,7 @@
 # Decisions
 
+2026-12-09 · Style the real AI news route with a separate data-site-link marker, sharing sidebar CSS with data-site-page controls. Do not assign a fake desktop panel ID merely to inherit styling: it would change click behaviour. Proof: src/components/desktop/shell.html and src/styles/desktop*.css.
+
 2026-12-09 · Make the landing a compact weekly preview instead of the complete archive: three top links, six nonduplicate weekly headlines, then browsing. Keep all87 stories at a dedicated crawlable archive route. Use Astro4’s client router with persistent shell and route-local filter restoration so article navigation does not reload the document, while direct responses retain readable content for search and no-JavaScript readers. Proof: src/components/WeeklyNewsHome.astro, src/layouts/NewsLayout.astro, assets/2026-12-09/mobile-shell-verification.json.
 
 2026-12-08 · Group stories by first digest coverage month, keeping repeat coverage stable across month/year boundaries; use real month URLs alongside client filters for source-linked browsing without JavaScript. Weekly highlights are explicit editorial picks with reasons, never an invented popularity ranking. Hardware/GitHub/HN additions stay AI-focused, as Neha confirmed. Keep source observations dated and retain a separate complete-week boundary. Proof: src/lib/news-browse.js, content/ai-news-highlights.json, scripts/sync_ai_news.py.

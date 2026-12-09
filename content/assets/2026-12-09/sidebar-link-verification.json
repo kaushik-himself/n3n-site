@@ -1,0 +1,85 @@
+{
+  "browser": {
+    "status": "pass",
+    "checks": [
+      "390: AI news shares navigation layout",
+      "390: navigation row has usable height",
+      "390: link fits sidebar",
+      "390: real AI news URL preserved",
+      "390: label follows collapsed or expanded sidebar",
+      "1440: AI news shares navigation layout",
+      "1440: navigation row has usable height",
+      "1440: link fits sidebar",
+      "1440: real AI news URL preserved",
+      "1440: label follows collapsed or expanded sidebar",
+      "sidebar opens AI news instead of an unknown desktop panel"
+    ],
+    "before": {
+      "height": 44.375,
+      "width": 45,
+      "display": "block",
+      "textDisplay": "inline",
+      "homeTextDisplay": "none",
+      "sidebar": {
+        "left": 18,
+        "right": 72
+      },
+      "left": 22,
+      "right": 67,
+      "href": "/ai-news/"
+    },
+    "sizes": [
+      {
+        "width": 45,
+        "height": 43,
+        "display": "flex",
+        "textDisplay": "none",
+        "homeTextDisplay": "none",
+        "sidebar": {
+          "left": 18,
+          "right": 72
+        },
+        "left": 22,
+        "right": 67,
+        "href": "/ai-news/",
+        "viewportWidth": 390
+      },
+      {
+        "width": 173,
+        "height": 43,
+        "display": "flex",
+        "textDisplay": "block",
+        "homeTextDisplay": "block",
+        "sidebar": {
+          "left": 136,
+          "right": 334
+        },
+        "left": 148,
+        "right": 321,
+        "href": "/ai-news/",
+        "viewportWidth": 1440
+      }
+    ],
+    "backend": "local built site; production read-only before capture",
+    "externalWrites": false
+  },
+  "review": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "pass",
+        "confidence": 0.5,
+        "probabilities": {
+          "pass": 0.67,
+          "fail": 0.27,
+          "insufficient_evidence": 0.06
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 6209,
+      "output_tokens": 45
+    }
+  }
+}
