@@ -2,6 +2,7 @@
 import NewsLayout from "../../layouts/NewsLayout.astro";
 import WeeklyNewsHome from "../../components/WeeklyNewsHome.astro";
 import NewsCard from "../../components/NewsCard.astro";
+import NewsCollectionToolbar from "../../components/NewsCollectionToolbar.astro";
 import {
   stories,
   weeks,
@@ -237,48 +238,17 @@ const itemList = {
           <header class="news-hero">
             <h1>{heading}</h1>
           </header>
-          <details class="news-browse-panel">
-            <summary>Browse news</summary>
-            <nav class="news-tabs" aria-label="Browse AI news">
-              <a
-                href="/ai-news/"
-                aria-current={kind === "home" ? "page" : undefined}
-              >
-                Weekly news
-              </a>
-              <a
-                href="/ai-news/companies/"
-                aria-current={
-                  kind === "company" || kind === "companies"
-                    ? "page"
-                    : undefined
-                }
-              >
-                Companies
-              </a>
-              <a
-                href="/ai-news/topics/"
-                aria-current={
-                  kind === "topic" || kind === "topics" ? "page" : undefined
-                }
-              >
-                Topics
-              </a>
-              <a
-                href="/ai-news/archive/#months"
-                aria-current={kind === "month" ? "page" : undefined}
-              >
-                By month
-              </a>
-              <a href="/ai-news/archive/#archive">Weekly archive</a>
-              <a
-                href="/ai-news/archive/"
-                aria-current={kind === "archive" ? "page" : undefined}
-              >
-                All news
-              </a>
-            </nav>
-          </details>
+          <NewsCollectionToolbar
+            kind={kind}
+            routeKey={key}
+            filters={directory ? undefined : {
+              companies: availableCompanies,
+              topics: availableTopics,
+              types: availableTypes,
+              months: collectionMonths,
+              count: selected.length,
+            }}
+          />
           {directory ? (
             <div class="news-directory">
               {groups.map((g) => (
@@ -344,90 +314,8 @@ const itemList = {
                 </aside>
                 <section
                   class="news-collection"
-                  aria-labelledby="collection-title"
+                  aria-label="News results"
                 >
-                  <div class="news-section-title">
-                    <h2 id="collection-title">Stories</h2>
-                    <span class="news-count">{selected.length} stories</span>
-                  </div>
-                  <details class="news-filter-panel" id="news-filter-panel">
-                    <summary>
-                      <span data-filter-summary>Search & filters</span>
-                    </summary>
-                    <form
-                      class="news-filters"
-                      id="news-filters"
-                      role="search"
-                      aria-label="Filter AI news"
-                      data-astro-reload
-                    >
-                      <div class="news-search">
-                        <label for="news-search">
-                          Find a story in this collection
-                        </label>
-                        <input
-                          id="news-search"
-                          type="search"
-                          placeholder="Search stories, companies, topics…"
-                          autocomplete="off"
-                        />
-                      </div>
-                      <div class="news-filter-row">
-                        <label>
-                          Company
-                          <select id="filter-company" name="company">
-                            <option value="">All companies</option>
-                            {availableCompanies.map((g) => (
-                              <option value={g.slug}>{g.name}</option>
-                            ))}
-                          </select>
-                        </label>
-                        <label>
-                          Topic
-                          <select id="filter-topic" name="topic">
-                            <option value="">All topics</option>
-                            {availableTopics.map((g) => (
-                              <option value={g.slug}>{g.name}</option>
-                            ))}
-                          </select>
-                        </label>
-                        <label>
-                          News type
-                          <select id="filter-type" name="type">
-                            <option value="">All news types</option>
-                            {availableTypes.map((type) => (
-                              <option value={type}>{type}</option>
-                            ))}
-                          </select>
-                        </label>
-                        <label>
-                          Month
-                          <select id="filter-month" name="month">
-                            <option value="">All months</option>
-                            {collectionMonths.map((g) => (
-                              <option value={g.slug}>{g.name}</option>
-                            ))}
-                          </select>
-                        </label>
-                      </div>
-                      <div class="news-filter-footer">
-                        <p
-                          id="news-search-status"
-                          role="status"
-                          aria-live="polite"
-                        >
-                          {selected.length} stories
-                        </p>
-                        <button type="reset">Clear filters</button>
-                      </div>
-                      <noscript>
-                        <p>
-                          Filters need JavaScript. All stories are shown below;
-                          use the company, topic and month links to browse.
-                        </p>
-                      </noscript>
-                    </form>
-                  </details>
                   {collectionMonths.map((group) => (
                     <section
                       class="news-month-group"
@@ -521,80 +409,3 @@ const itemList = {
     </>
   )}
 </NewsLayout>
-<script>
-  import { matchesNewsFilters } from "../../lib/news-browse.js";
-  const savedFilters = new Map<string, Record<string, string>>();
-  function setupFilters() {
-    const form = document.querySelector<HTMLFormElement>("#news-filters");
-    if (!form || form.dataset.bound) return;
-    form.dataset.bound = "true";
-    const panel =
-      document.querySelector<HTMLDetailsElement>("#news-filter-panel")!;
-    const input = form.querySelector<HTMLInputElement>("#news-search")!;
-    const cards = [
-      ...document.querySelectorAll<HTMLElement>(
-        ".news-collection [data-news-story]",
-      ),
-    ];
-    const fields = ["company", "topic", "type", "month"];
-    const controls = fields.map((field) =>
-      form.querySelector<HTMLSelectElement>(`#filter-${field}`)!,
-    );
-    const route = location.pathname;
-    const saved = savedFilters.get(route);
-    if (saved) {
-      panel.open = saved.panelOpen === "true";
-      input.value = saved.query;
-      controls.forEach((control, i) => {
-        control.value = saved[fields[i]] || "";
-      });
-    }
-    const update = () => {
-      const filters = Object.fromEntries(
-        fields.map((field, i) => [field, controls[i].value]),
-      );
-      filters.query = input.value;
-      filters.panelOpen = String(panel.open);
-      savedFilters.set(route, filters);
-      let count = 0;
-      for (const card of cards) {
-        card.hidden = !matchesNewsFilters(card.dataset, filters);
-        if (!card.hidden) count++;
-      }
-      for (const group of document.querySelectorAll<HTMLElement>(
-        "[data-month-group]",
-      )) {
-        const shown = group.querySelectorAll(
-          "[data-news-story]:not([hidden])",
-        ).length;
-        group.hidden = shown === 0;
-        group.querySelector("[data-month-count]")!.textContent =
-          `${shown} ${shown === 1 ? "story" : "stories"}`;
-      }
-      document
-        .querySelector("#news-empty")
-        ?.toggleAttribute("hidden", count > 0);
-      const active =
-        fields.filter((field) => Boolean(filters[field])).length +
-        Number(Boolean(filters.query.trim()));
-      panel.querySelector("[data-filter-summary]")!.textContent = active
-        ? `Search & filters · ${active} active · ${count} shown`
-        : "Search & filters";
-      form.querySelector("#news-search-status")!.textContent =
-        `${count} ${count === 1 ? "story" : "stories"} found`;
-    };
-    panel.addEventListener("toggle", () =>
-      savedFilters.set(route, {
-        ...savedFilters.get(route),
-        panelOpen: String(panel.open),
-      }),
-    );
-    form.addEventListener("submit", (event) => event.preventDefault());
-    form.addEventListener("input", update);
-    form.addEventListener("change", update);
-    form.addEventListener("reset", () => requestAnimationFrame(update));
-    update();
-  }
-  document.addEventListener("astro:page-load", setupFilters);
-  setupFilters();
-</script>
