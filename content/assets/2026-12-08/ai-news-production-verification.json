@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "status": "pass",
+  "production": "https://n3n.lol/ai-news/",
+  "featureMergeCommit": "269ccf3fbd932df467df55fabd226efa0e1241e9",
+  "publicationMethod": "Existing GitHub-to-Cloudflare Workers Builds connection",
+  "routes": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/ai-news/",
+      "status": 200
+    },
+    {
+      "path": "/ai-news/2026-week-49/",
+      "status": 200
+    },
+    {
+      "path": "/ai-news/companies/",
+      "status": 200
+    },
+    {
+      "path": "/ai-news/topics/",
+      "status": 200
+    },
+    {
+      "path": "/ai-news/company/microsoft/",
+      "status": 200
+    },
+    {
+      "path": "/ai-news/topic/agents-and-automation/",
+      "status": 200
+    },
+    {
+      "path": "/ai-news/story/freehand-let-agents-choose-their-working-method-a7fac4d8/",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/ai-news/rss.xml",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "path": "/_astro/_path_.CLXcNCiv.css",
+      "status": 200,
+      "matchesTestedBuild": true
+    },
+    {
+      "path": "/_astro/agents-skills.Bs7WOhEq.css",
+      "status": 200,
+      "matchesTestedBuild": true
+    },
+    {
+      "path": "/_astro/hoisted.Dpk1EL2W.js",
+      "status": 200,
+      "matchesTestedBuild": true
+    }
+  ],
+  "stories": 71,
+  "sourceLinkCheck": "Microsoft FreeHand original citation present",
+  "searchEngineIndexing": "unverified"
+}

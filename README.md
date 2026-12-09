@@ -114,13 +114,19 @@ The requested weekly publishing job runs Monday at 10 a.m. Pacific. It imports
 all completed weeks after the latest published one, checks the public-only diff,
 runs tests, build, discovery and browser checks, then commits and pushes a dedicated
 branch. It opens a draft PR, checks the scoped change, merges normally when checks
-pass, and deploys the merged source through the existing Cloudflare Worker. It never
+pass, and uses the existing GitHub-to-Cloudflare Workers Builds connection to publish the merged source. It checks the main-branch deployment and actual website before reporting success. It never
 changes account IDs, domains or credentials to bypass access failures. Deployments
 must be verified on the real `/ai-news/`, weekly, company, topic and story URLs.
 A successful push or local build is not evidence that the website updated.
 
-Initial deployment is blocked: the saved Cloudflare login can access only account
-`ff9e65f2089337b3ca6ce3a54030de9a`; this site's configuration pins account
-`56f0fb415275dd4188e7a83c230c6bc0`. The latter returns authentication error 10000.
-No account or route was changed. Restore authorized access to the site's account
-before deploying this change or the scheduled weekly updates.
+Use the connected main-branch deployment as the normal publishing path. A successful
+feature-branch Workers build can create a version without publishing it to the custom
+domains. Check the merged main commit's `Workers Builds: n3n-site` result and verify
+the actual `/ai-news/`, weekly, company, topic, story, sitemap and RSS URLs.
+
+The saved local Wrangler login cannot access the account pinned in this site's
+configuration (authentication error 10000). This does not prevent the existing
+GitHub-to-Cloudflare connection from publishing in the correct account. Do not
+change account IDs, domains or credentials to bypass local access failures. Use
+local `wrangler deploy --keep-vars` only when an already-authorized fallback is
+needed; a failed connected deployment must remain explicit until verified fixed.
