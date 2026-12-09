@@ -34,10 +34,16 @@ export function matchesNewsFilters(story, filters) {
 export const dailyLabel = (editionDate, currentDate) =>
   editionDate === currentDate ? "Today’s AI news" : "Latest daily news";
 
-export const pacificDate = (now = new Date()) =>
-  new Intl.DateTimeFormat("en-CA", {
-    timeZone: "America/Los_Angeles",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-  }).format(now);
+export const pacificDate = (now = new Date()) => {
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat("en", {
+      timeZone: "America/Los_Angeles",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    })
+      .formatToParts(now)
+      .map(({ type, value }) => [type, value]),
+  );
+  return `${parts.year}-${parts.month}-${parts.day}`;
+};
