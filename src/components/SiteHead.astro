@@ -1,7 +1,7 @@
 ---
 
-interface Props { title: string; description?: string; redirectTo?: string; publishedTime?: Date; modifiedTime?: Date; }
-const { title, redirectTo, publishedTime, modifiedTime, description = 'Neha Nupoor — writing on technology, systems, and ideas.' } = Astro.props;
+interface Props { title: string; headline?: string; description?: string; redirectTo?: string; publishedTime?: Date; modifiedTime?: Date; }
+const { title, headline, redirectTo, publishedTime, modifiedTime, description = 'Neha Nupoor — writing on technology, systems, and ideas.' } = Astro.props;
 const canonical = redirectTo ?? new URL(Astro.url.pathname, Astro.site);
 const shareImage = new URL('/brand/n3n-og.png', Astro.site);
 const isArticle = !!publishedTime;
@@ -12,7 +12,7 @@ const structuredData = {
     { '@type': 'Person', '@id': authorId, name: 'Neha Nupoor', url: 'https://n3n.lol/', sameAs: ['https://github.com/neha-nupoor', 'https://nupoorneha.substack.com/'] },
     { '@type': 'WebSite', '@id': 'https://n3n.lol/#website', name: 'n3n.lol', url: 'https://n3n.lol/', publisher: { '@id': authorId } },
     { '@type': isArticle ? 'BlogPosting' : 'WebPage', '@id': String(canonical), url: String(canonical), name: title, description, isPartOf: { '@id': 'https://n3n.lol/#website' },
-      ...(isArticle ? { headline: title.replace(/ — Neha Nupoor$/, ''), author: { '@id': authorId }, image: shareImage.href, mainEntityOfPage: { '@id': String(canonical) }, datePublished: publishedTime?.toISOString(), dateModified: (modifiedTime ?? publishedTime)?.toISOString() } : {}) },
+      ...(isArticle ? { headline: headline ?? title.replace(/ — Neha Nupoor$/, ''), author: { '@id': authorId }, image: shareImage.href, mainEntityOfPage: { '@id': String(canonical) }, datePublished: publishedTime?.toISOString(), dateModified: (modifiedTime ?? publishedTime)?.toISOString() } : {}) },
   ],
 };
 ---

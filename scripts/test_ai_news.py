@@ -63,6 +63,54 @@ class NewsTests(unittest.TestCase):
         two = news.source_identity('https://example.com/changelog', 'Another change')
         self.assertNotEqual(one, two)
 
+    def test_editorial_copy_preserves_urls_sources_dates_and_survives_reimport(self):
+        story=news.parse_edition(PUBLIC,'2026-12-01')[0]
+        edit={'sourceTextHash':news.editorial_source_hash(story),'title':'OpenAI Codex checkpoints: beta release',
+              'summary':'Codex checkpoints restore work for eligible beta users.',
+              'body':'OpenAI Codex adds checkpoints for restoring work. Availability is limited to beta users.'}
+        with tempfile.TemporaryDirectory() as directory:
+            path=Path(directory)/'edits.json';path.write_text(json.dumps({story['id']:edit}))
+            result=news.apply_editorial([story],path,require=True)[0]
+            for field in ('id','slug','sources','coveredDates','dateNote'):
+                self.assertEqual(result[field],story[field])
+            self.assertEqual(news.apply_editorial([result],path,require=True)[0],result)
+            self.assertEqual(result['title'],edit['title'])
+            path.write_text(json.dumps({story['id']:{**edit,'sourceTextHash':'different-source'}}))
+            with self.assertRaises(ValueError):news.apply_editorial([story],path,require=True)
+
+    def test_stockduty_export_is_explicit_and_relevance_is_not_a_keyword_match(self):
+        self.assertEqual(len(news.parse_edition(PUBLIC,'2026-12-01')),2)
+        rows=news.parse_edition(PUBLIC,'2026-12-01',include_stockduty=True)
+        self.assertEqual(len(rows),3)
+        with tempfile.TemporaryDirectory() as directory,patch.object(news,'ROOT',Path(directory)), \
+             patch.object(news,'stockduty_relevance',return_value={'probability':.01,'model':'jev-test'}):
+            self.assertEqual(len(news.filter_stockduty(rows,'test',{})),2)
+
+    def test_uncertain_stockduty_is_held_until_explicit_review(self):
+        rows=news.parse_edition(PUBLIC,'2026-12-01',include_stockduty=True)
+        stock=next(s for s in rows if s['section']=='Stockduty')
+        with tempfile.TemporaryDirectory() as directory,patch.object(news,'ROOT',Path(directory)), \
+             patch.object(news,'stockduty_relevance',return_value={'probability':.5,'model':'jev-test'}):
+            with self.assertRaises(ValueError):news.filter_stockduty(rows,'test',{})
+            review={stock['id']:{'includeInAINews':False,'reason':'General financial news, with no substantive AI development.'}}
+            self.assertEqual(len(news.filter_stockduty(rows,'test',review)),2)
+
+    def test_required_missing_editorial_copy_fails_before_publication(self):
+        with tempfile.TemporaryDirectory() as directory,patch.object(news,'ROOT',Path(directory)):
+            with self.assertRaises(ValueError):news.apply_editorial(news.parse_edition(PUBLIC,'2026-12-01'),Path(directory)/'missing.json',require=True)
+
+    def test_stockduty_provenance_does_not_replace_existing_editorial_text(self):
+        original=news.parse_edition(PUBLIC,'2026-12-01')[0]
+        edited={**original,'title':'Reviewed Codex title','body':'Reviewed beta explanation.'}
+        discovered={**original,'coveredDates':['2026-12-02'],'discovery':'Stockduty and official sources',
+                    'sources':original['sources']+[{'label':'Stockduty feed','url':'https://stockduty.xyz/'}]}
+        result=news.merge_stories([edited],[discovered])[0]
+        self.assertEqual(result['title'],'Reviewed Codex title')
+        self.assertEqual(result['body'],'Reviewed beta explanation.')
+        self.assertEqual(result['coveredDates'],['2026-12-01','2026-12-02'])
+        self.assertEqual(result['discovery'],'Stockduty and official sources')
+        self.assertEqual(result['sources'][-1]['url'],'https://stockduty.xyz/')
+
     def run_import(self, root, classifier, edition_fetch=None):
         today = dt.date.today()
         end = today - dt.timedelta(days=today.weekday())

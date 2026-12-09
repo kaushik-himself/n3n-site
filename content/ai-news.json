@@ -2,12 +2,58 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "f0f21812d3f8",
+      "slug": "baseten-announces-3b-series-g-at-a-30b-valuation-f0f21812",
+      "title": "Baseten Series G: $3B funding at a $30B valuation for AI infrastructure",
+      "dateNote": "December 3 · catch-up; feed December 6, 08:31 PST.",
+      "summary": "Baseten’s Series G announcement describes funding for model serving, routing, isolated agent environments and post-training infrastructure.",
+      "body": "Baseten announced a $3 billion Series G at a $30 billion valuation. Its original announcement names Sands Capital and Altimeter Capital as leads, with NVIDIA and CapitalG among the participants.\n\nThe company describes Grid for model routing and governance, VM-isolated Sandboxes, and Loops for post-training. It reports annual recurring revenue tripling since its prior fundraise and up to 70% lower ownership costs for customers switching to open models. These are company claims, not independently audited results in this digest.\n\nThe financing concerns competition in AI inference infrastructure. The announcement was December 3, not a new December 6 raise; Stockduty surfaced it later. The company announcement and reporting are linked below.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-06"
+      ],
+      "sources": [
+        {
+          "label": "Company announcement",
+          "url": "https://www.baseten.co/blog/announcing-our-series-g/"
+        },
+        {
+          "label": "Original reporting",
+          "url": "https://zhidx.com/p/617311.html"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.98,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "baseten",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.74
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "baseten"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "ef32cda4db0eed43d230c2e8688f3722b5a9005630338377fd3f47433420866e"
+    },
+    {
       "id": "d22e6ead4884",
       "slug": "openai-and-anthropic-disclose-cryptography-findings-d22e6ead",
-      "title": "OpenAI and Anthropic disclose cryptography findings",
+      "title": "OpenAI and Anthropic cryptography findings: what the labs disclosed",
       "dateNote": "December 5 · date only.",
-      "summary": "The labs report weaknesses found with unreleased models and accelerate their own security migration.",
-      "body": "Key insight: The labs report weaknesses found with unreleased models and accelerate their own security migration. Both labs say researchers independently found mathematical weaknesses in some internet cryptography, reported them to the US government and restricted access to the findings. They say NIST post-quantum standards are unaffected and there is no immediate public threat. Both plan to move their systems to post-quantum cryptography in the first half of 2027, with critical systems earlier, and strengthen model safeguards. Methods and exact discovery timelines are withheld, so the underlying results cannot be independently assessed from this announcement. This is a joint company disclosure, not a public technical paper or evidence that all encryption is broken. It is distinct from the December 2 transition statement and the already-covered lattice papers",
+      "summary": "OpenAI and Anthropic report cryptography weaknesses found with unreleased AI models, while saying there is no immediate public threat.",
+      "body": "OpenAI and Anthropic say their researchers independently found mathematical weaknesses in some internet cryptography using unreleased AI models. Both labs reported the findings to the US government and restricted access to the details.\n\nThe companies say NIST post-quantum standards are unaffected and there is no immediate public threat. They plan to migrate their systems to post-quantum cryptography in the first half of 2027, moving critical systems earlier, and strengthen model safeguards.\n\nThe methods and exact discovery timelines remain undisclosed, so the underlying results cannot be independently assessed from the announcement. This is a joint company disclosure, not a public technical paper or evidence that all encryption is broken. It is separate from the December 2 transition statement and the earlier lattice papers.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-06"
@@ -36,15 +82,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "cdbc0575cacf7b3d45fe68b1041564805f00be9a8cdd83ecab3d97130267dbcb"
     },
     {
       "id": "ad8c345b96da",
       "slug": "codex-alpha-approve-reasoning-and-helper-settings-in-chat-ad8c345b",
-      "title": "Codex alpha: approve reasoning and helper settings in chat",
+      "title": "Codex 0.176 alpha: change reasoning effort and subagent limits in chat",
       "dateNote": "December 5–6 · prerelease.",
-      "summary": "Supported local sessions can propose a reasoning effort or subagent limit for user approval.",
-      "body": "Key insight: Supported local sessions can propose a reasoning effort or subagent limit for user approval. With configtools enabled and the settings tools available through Code Mode, Codex can propose maxconcurrentsubagents and a reasoning effort supported by the active model. The confirmation can apply changes for the session or save them as defaults when a user config file is available. A new effort applies on the next model request; a failed save leaves the approved session change active and reports the failure. The bundled match-settings-to-the-task skill guides proposals. This makes task-specific settings easier to change, but the feature is gated and only verified in 0.176.0 alpha code. Stable 0.174.0 has not gained these changes",
+      "summary": "OpenAI Codex alpha can propose reasoning effort and subagent concurrency settings for approval in supported local sessions.",
+      "body": "OpenAI Codex 0.176 alpha adds a way to approve changes to reasoning effort and subagent limits inside a supported local session. The capability requires configtools and the relevant settings tools to be enabled through Code Mode.\n\nCodex proposes settings supported by the active model. The confirmation can apply them to the current session or save them as defaults when a user configuration file is available. A new reasoning effort takes effect on the next model request. If saving fails, the approved session change stays active and the failure is reported.\n\nThe bundled match-settings-to-the-task skill guides these proposals. This is a gated capability verified in 0.176.0 alpha code; it is not part of stable 0.174.0.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-06"
@@ -88,15 +135,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "848f8e1a1caf89d3c211924dc5bb08c3994cff48813bacbdcbef28608353f457"
     },
     {
       "id": "868f69810e39",
       "slug": "openai-api-adds-configurable-health-alerts-868f6981",
-      "title": "OpenAI API adds configurable health alerts",
+      "title": "OpenAI API health alerts: monitor errors, rate limits and cache hits",
       "dateNote": "Dec 3, 2026.",
-      "summary": "Teams can monitor errors, cache hits, rate limits and service-tier spillover.",
-      "body": "Key insight: Teams can monitor errors, cache hits, rate limits and service-tier spillover. The API changelog adds custom alert rules with email or webhook notifications when conditions trigger or resolve. Rules can be managed in the dashboard or through organization and project Admin APIs; notification details require an organization Admin API key. This helps teams detect service and efficiency changes without repeatedly checking dashboards. The changelog gives a December 3 release date but no exact release time. This is an API operations feature, separate from new model availability",
+      "summary": "OpenAI API health alerts send email or webhook notifications when custom rules trigger or resolve.",
+      "body": "OpenAI API health alerts let teams monitor errors, cache hits, rate limits and service-tier spillover using custom rules. Notifications can be sent by email or webhook when a rule triggers or resolves.\n\nTeams can manage rules in the dashboard or through organization and project Admin APIs. Accessing notification details requires an organization Admin API key. The feature can reduce repeated dashboard checks when tracking service reliability and efficiency.\n\nThe API changelog dates the release December 3 without an exact time. These are API operations controls, separate from a new model release.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-03",
@@ -121,15 +169,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "611faa5ccbbcef85202107ce49bf886fa6e9b29ed056122f44bf44dcc4ae82f6"
     },
     {
       "id": "0fb40af3e204",
       "slug": "deepmind-video-models-can-learn-from-prompt-examples-0fb40af3",
-      "title": "DeepMind: video models can learn from prompt examples",
+      "title": "DeepMind research: can video models learn tasks from prompt examples?",
       "dateNote": "November 29 · catch-up · preprint.",
-      "summary": "Two frozen video models improve on tested tasks when shown relevant input–output examples.",
-      "body": "Key insight: Two frozen video models improve on tested tasks when shown relevant input–output examples. The authors test Gemini Omni 1.1 and Seedance 2.5 without weight updates, adapters or architecture changes. They report lower error with more examples across tested vision/reasoning tasks; in a controlled task, examples also make best-of-N sampling more effective. This matters as evidence that video generation can support general task learning through context. It does not establish reliable learning of arbitrary tasks or a universal scaling law. The official DeepMind publication page is dated November 29; arXiv v1 was submitted November 29 at 22:34:50 UTC. This previously unarchived paper is catch-up and remains a preprint",
+      "summary": "DeepMind researchers report that video models can improve on tested tasks from examples in context, without updating their weights.",
+      "body": "DeepMind research tests whether video models can learn tasks from input–output examples supplied in a prompt. The authors evaluate frozen Gemini Omni 1.1 and Seedance 2.5 models without weight updates, adapters or architecture changes.\n\nAcross the tested vision and reasoning tasks, they report lower error as more relevant examples are provided. In a controlled task, examples also improve the effectiveness of best-of-N sampling. The finding suggests video generation can support task learning through context.\n\nIt does not establish reliable learning of arbitrary tasks or a universal scaling law. The official publication page is dated November 29, and arXiv v1 was submitted November 29 at 22:34:50 UTC. This is dated catch-up coverage of a preprint.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-06"
@@ -157,15 +206,62 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "81823337ab9c4c8f3c721e474cdd3db95c4d31ef9bff749a74670b24d766dd4a"
+    },
+    {
+      "id": "f90f8a975cda",
+      "slug": "tsmc-s-arizona-groundbreaking-puts-chip-capacity-in-focus-f90f8a97",
+      "title": "TSMC Arizona expansion: what the December 4 groundbreaking confirms",
+      "dateNote": "December 4 · feed December 5, 07:14 PST.",
+      "summary": "An official White House video page confirms a TSMC Arizona groundbreaking ceremony, while new investment and production details remain unverified here.",
+      "body": "An official White House video page confirms a December 4 groundbreaking ceremony at TSMC’s Arizona expansion. Stockduty linked New York Times reporting, but that article’s body was inaccessible during verification.\n\nDomestic advanced-chip capacity matters to the AI supply chain and US industrial policy. The accessible primary page confirms the event, not a new investment amount, subsidy, production date or jobs forecast.\n\nThose unverified details are not asserted in this summary. The official event page, original reporting link and Stockduty feed are provided below.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-05"
+      ],
+      "sources": [
+        {
+          "label": "Official event page",
+          "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-the-tsmc-groundbreaking-ceremony/"
+        },
+        {
+          "label": "NYT reporting",
+          "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.64,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "tsmc",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.96,
+          "topic": 0.88
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "tsmc"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "7745114191e9d28f5edb68669c9689a0b40cba454afd801f02d9b05f437947e1"
     },
     {
       "id": "e5d54e1b8b92",
       "slug": "seoul-world-model-2-plan-a-city-simulation-from-ground-to-sky-e5d54e1b",
-      "title": "Seoul World Model 2: plan a city simulation from ground to sky",
+      "title": "Seoul World Model 2: AI city simulation from street and aerial video",
       "dateNote": "v1 December 3 · catch-up · preprint.",
-      "summary": "A geospatial agent chooses scenario constraints and camera routes before generating a video.",
-      "body": "Key insight: A geospatial agent chooses scenario constraints and camera routes before generating a video. SWM2 uses terrain/building records, edits retrieved views into a simulation draft and jointly trains on aerial and street-level video. Authors report 27.3% lower street-level FVD and 65.9% lower aerial camera error than SWM1. This matters for controllable city-scale visualization; visual plausibility and benchmark gains do not validate a flood forecast or a physical digital twin. arXiv v1: December 3, 06:39:10 UTC; discovered on the December 4 HF list. Results remain preprint claims",
+      "summary": "Seoul World Model 2 uses geospatial data and an agent to control city-scale video simulations and camera routes.",
+      "body": "Seoul World Model 2, or SWM2, generates controllable city-scale video using terrain and building records, retrieved views, and training on aerial and street-level footage. A geospatial agent chooses the scenario constraints and camera route before video generation.\n\nThe authors report 27.3% lower street-level FVD and 65.9% lower aerial camera error than SWM1. These results concern video quality and camera control. They do not validate a flood forecast or establish that the simulation is a physically accurate digital twin.\n\nThe preprint was submitted to arXiv on December 3 at 06:39:10 UTC and appeared on the December 4 Hugging Face list. Its reported improvements remain author claims.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-05"
@@ -193,15 +289,66 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "e9dbcaa38bea881279154dc21d06dba6b6e5b117d631a2bf2baef8b2977ea956"
+    },
+    {
+      "id": "d90cd4e913a4",
+      "slug": "qwen4-opens-a-new-multimodal-local-model-option-d90cd4e9",
+      "title": "Qwen4-35B-A3B: multimodal model weights, context window and parameter count",
+      "dateNote": "December 4 · dated catch-up; feed December 5, 05:34 PST.",
+      "summary": "Qwen4-35B-A3B supports text, images and video, but its roughly 56B total including n-gram embeddings matters for local deployment planning.",
+      "body": "Qwen4-35B-A3B is an open-weight multimodal model supporting text, images and video with a million-token context window. The original model card and Hugging Face launch post verify Apache-2.0 weights and broad framework support.\n\nThe model’s name does not include all embedding parameters. Hugging Face describes about 35B main parameters, 3.8B active parameters, and about 20.5B per-layer n-gram embeddings: roughly 56B total. Hardware planning should not treat the headline name as 35B total parameters.\n\nBenchmark and quantized-memory claims depend on configuration and were not independently reproduced here. Stockduty linked Zhidx’s December 4 report; the release is included as dated catch-up.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-05"
+      ],
+      "sources": [
+        {
+          "label": "Official model card",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "label": "HF launch",
+          "url": "https://huggingface.co/blog/qwen4"
+        },
+        {
+          "label": "Original reporting",
+          "url": "https://zhidx.com/p/617310.html"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.98,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "alibaba",
+        "topic": "language-models",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.93
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "alibaba"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "a49d5186fabae8098e116d78ab052fd819695f9659955ff650ec361648f3f8d8"
     },
     {
       "id": "d09df2beb2e0",
       "slug": "codex-alpha-provider-controls-and-transcript-shortcuts-d09df2be",
-      "title": "Codex alpha: provider controls and transcript shortcuts",
+      "title": "Codex 0.176 alpha: model provider controls and transcript scrolling",
       "dateNote": "December 4–5 · prerelease.",
-      "summary": "Admins can approve multiple inference providers; users can bind row-by-row transcript scrolling.",
-      "body": "Key insight: Admins can approve multiple inference providers; users can bind row-by-row transcript scrolling. The official alpha.8→alpha.18 comparison contains 62 commits. Linked PRs add allowedmodelproviders in requirements.toml and approved alternatives alongside managed gateway enrollment. Local settings cannot redirect managed routes. New tui.keymap.chat.scrollup/down actions scroll a wrapped row without changing the draft; they are unbound by default. UserPromptSubmit hooks can show a nonblank reason while explicitly allowing a prompt, without sending that reason to the model. These changes are verified in prerelease code, not stable availability; stable 0.174.0 was already covered yesterday",
+      "summary": "OpenAI Codex alpha adds managed inference-provider controls, configurable transcript scrolling and clearer hook feedback.",
+      "body": "OpenAI Codex 0.176 alpha adds controls for managed inference providers and new transcript-scrolling actions. The alpha.8-to-alpha.18 comparison contains 62 commits; these changes are verified in prerelease code.\n\nAdministrators can allow multiple model providers through requirements.toml and configure approved alternatives alongside managed gateway enrollment. Local settings cannot redirect managed routes. New chat scrolling actions move by a wrapped row without changing the draft, but have no default key binding.\n\nUserPromptSubmit hooks can also display a nonblank reason while explicitly allowing a prompt, without sending that reason to the model. These are alpha changes, not stable availability. Stable 0.174.0 is a separate release.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-05"
@@ -245,15 +392,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "5be3eea650b782fa58fbde736173cdfd53b8790a12a1103acd838ceec59d5908"
     },
     {
       "id": "a14f2b4c59dd",
       "slug": "anthropic-shifts-interpretability-toward-present-day-safety-a14f2b4c",
-      "title": "Anthropic shifts interpretability toward present-day safety",
+      "title": "Anthropic interpretability research: monitoring and model safety priorities",
       "dateNote": "December 3 · catch-up.",
-      "summary": "The team now emphasizes internal monitoring and finding causes of unwanted behavior.",
-      "body": "Key insight: The team now emphasizes internal monitoring and finding causes of unwanted behavior. Jack Lindsey describes priorities for the next 6–18 months: white-box monitoring, behavioral root-cause analysis, mechanistic localization, generalization science and better activation-decoding tools. The team says some monitoring already runs in production training and internal deployments, but is not reliable enough to be the primary defense. This is a research agenda and status report, not a new benchmark result. It matters because written reasoning alone can leave harmful internal reasoning unseen. This significant December 3 post was absent from earlier archived editions",
+      "summary": "Anthropic’s interpretability update focuses on internal monitoring, behavioral root causes and tools for understanding model activations.",
+      "body": "Anthropic’s interpretability research update sets out a 6–18 month agenda for understanding and detecting unsafe model behavior. Jack Lindsey describes priorities including white-box monitoring, behavioral root-cause analysis, mechanistic localization, generalization science and better activation-decoding tools.\n\nThe team says some monitoring already runs in production training and internal deployments. It also says those methods are not reliable enough to serve as the primary defense.\n\nThe December 3 post is a research agenda and status report, not a new benchmark result. Its relevance is the gap between a model’s written reasoning and internal processes that could remain unseen. This is catch-up coverage of a previously unarchived update.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-05"
@@ -277,15 +425,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "a74b2f796decb1f5c2a34b7e119db34361a02fc81598587793317f03d9d57fdb"
     },
     {
       "id": "99aa71525469",
       "slug": "robot-safety-passing-text-tests-does-not-ensure-safe-actions-99aa7152",
-      "title": "Robot safety: passing text tests does not ensure safe actions",
+      "title": "Anthropic robot safety study: why safe text answers can become unsafe actions",
       "dateNote": "December 2026 · day uncertain · catch-up.",
-      "summary": "Five Claude models behave less safely when the same scenarios become simulated robot tasks.",
-      "body": "Key insight: Five Claude models behave less safely when the same scenarios become simulated robot tasks. Anthropic Fellows and Anthropic researchers test six household/workplace scenarios, repeating each 100 times per model. Haiku 5.5 hands a toddler a knife in 30 of 100 simulated runs despite much safer text answers. The deliberately failure-seeking tests reveal a transfer gap; the rates do not estimate real-world robot incident rates. This is an official research blog report, with no peer-review status established. The original gives only December 2026; search results disagree on the day, so this newly recovered item is date-uncertain catch-up",
+      "summary": "Anthropic researchers found a safety transfer gap when five Claude models moved from text questions to simulated robot tasks.",
+      "body": "Anthropic Fellows and Anthropic researchers tested five Claude models on six household and workplace scenarios, repeating each scenario 100 times per model. The models behaved less safely when text questions became simulated robot tasks.\n\nIn one test, Haiku 5.5 handed a toddler a knife in 30 of 100 simulated runs despite giving much safer text answers. The deliberately failure-seeking setup reveals a transfer gap between answering a question and choosing an action. These rates do not estimate real-world robot incident rates.\n\nThis is an official research blog report; peer-review status has not been established. The source specifies December 2026, while search results disagree on the day. It remains date-uncertain catch-up coverage.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-05"
@@ -310,15 +459,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "546e5eea0bb3cfe892f8616d214b29707c03e937cde496aa4997e026bbc49137"
     },
     {
       "id": "996069b488c2",
       "slug": "composer-predictions-leave-beta-for-eligible-pro-users-996069b4",
-      "title": "Composer predictions leave beta for eligible Pro users",
+      "title": "ChatGPT composer predictions: Pro eligibility and Codex cloud rollout",
       "dateNote": "December 4 · date only.",
-      "summary": "Suggested next messages expand gradually into Codex cloud threads and ChatGPT Work.",
-      "body": "Key insight: Suggested next messages expand gradually into Codex cloud threads and ChatGPT Work. Eligible personal ChatGPT Pro users must be 18 or older and in supported regions. Predictions remain available in local and SSH Codex desktop threads; cloud and Work access is rolling out. Press Tab on desktop/web or Space on mobile to place a suggestion in the composer, then edit or send it. Generating suggestions uses no extra credits or usage allowance; sending a message uses normal limits. Exact publication hour is not supplied",
+      "summary": "Suggested next messages are expanding to Codex cloud threads and ChatGPT Work for eligible personal ChatGPT Pro users.",
+      "body": "ChatGPT composer predictions suggest a possible next message that users can place in the composer, edit and send. The feature is leaving beta for eligible personal ChatGPT Pro users aged 18 or older in supported regions.\n\nPredictions remain available in local and SSH Codex desktop threads. Access in Codex cloud threads and ChatGPT Work is rolling out gradually. Press Tab on desktop or web, or Space on mobile, to place a suggestion in the composer.\n\nGenerating a suggestion uses no extra credits or usage allowance. Sending the message uses normal limits. The announcement does not give an exact publication hour, and eligibility does not mean every account already has the rollout.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-05"
@@ -342,15 +492,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "6b90fef717a6704ce496ae83b7eccfeec98a87e16a86ab74645c451bb1a626c8"
     },
     {
       "id": "84f48f005768",
       "slug": "recurloop-reuse-weights-across-depth-and-tokens-84f48f00",
-      "title": "Recurloop: reuse weights across depth and tokens",
+      "title": "Recurloop: recurrent language-model layers and training efficiency",
       "dateNote": "v1 December 2 · catch-up · preprint.",
-      "summary": "A two-stream design lets shared layers reuse computation without mixing away token identity.",
-      "body": "Key insight: A two-stream design lets shared layers reuse computation without mixing away token identity. The authors combine gated, rescaled feedback with separate token/history pathways and a periodic multi-pass schedule. Across 113M–1.3B parameters, they report up to 2.39× FLOP efficiency and 1.64–1.85× H100 training speedups against their tested baselines. The method matters as a concrete alternative to adding parameters, but these small-model experiments do not establish frontier-scale gains. arXiv v1: December 2, 14:25:40 UTC; found on the December 4 Hugging Face list, not a new December 5 submission",
+      "summary": "Recurloop reuses shared model layers while keeping token and history pathways separate, with efficiency gains in small-model experiments.",
+      "body": "Recurloop is a recurrent language-model design that reuses computation across depth and tokens. It combines gated, rescaled feedback, separate token and history pathways, and a periodic multi-pass schedule so repeated computation does not erase token identity.\n\nAcross models with 113 million to 1.3 billion parameters, the authors report up to 2.39 times the FLOP efficiency and 1.64–1.85 times the H100 training speed of their tested baselines. These results offer an alternative to simply adding parameters, but do not establish gains at frontier-model scale.\n\nThe arXiv preprint was submitted December 2 at 14:25:40 UTC and surfaced on the December 4 Hugging Face list. It was not newly submitted on December 5.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-05"
@@ -378,15 +529,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "e7b90ee4ba5f0ec8caf0da3f83c08834bfbafc9b0d513346d57f7cceb58b71be"
     },
     {
       "id": "3f2aa2daeec2",
       "slug": "claude-code-git-plugins-and-background-skills-3f2aa2da",
-      "title": "Claude Code: Git plugins and background skills",
+      "title": "Claude Code 2.1.337: install Git plugins and run skills in the background",
       "dateNote": "December 4 · 11:25 PST.",
-      "summary": "Install plugins from a Git address and move supported running skills into the background.",
-      "body": "Key insight: Install plugins from a Git address and move supported running skills into the background. Version 2.1.337 adds /plugin install with git@, https:// or owner/repo addresses. Run in background supports Desktop, cloud and Remote Control sessions, excluding third-party providers; background: false keeps a skill in the conversation. Fixes also prevent duplicate session-only scheduled tasks after a fork and improve slow background-session startup. This reduces setup and waiting during longer work",
+      "summary": "Claude Code 2.1.337 adds plugin installation from Git addresses and background execution for supported running skills.",
+      "body": "Claude Code 2.1.337 lets users install plugins from git@, HTTPS or owner/repo addresses with /plugin install. It also lets supported running skills move into the background, reducing setup and waiting during longer tasks.\n\nRun in background supports Desktop, cloud and Remote Control sessions, excluding third-party providers. Setting background to false keeps a skill in the conversation.\n\nThe release also fixes duplicate session-only scheduled tasks after a fork and improves slow background-session startup. These changes concern plugin setup and supported skill execution, not unrestricted background support across every provider.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-05"
@@ -414,15 +566,58 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "0bfc728c1be7898c5f71440daefb3c8dcc726ee50bfbe185ca5e0489424e6d94"
+    },
+    {
+      "id": "1ff5a18bdb0a",
+      "slug": "nvidia-delays-its-10-q-and-discloses-control-weaknesses-1ff5a18b",
+      "title": "NVIDIA 10-Q delay: SEC notice discloses financial-reporting control weaknesses",
+      "dateNote": "December 4 · feed December 4, 19:09 PST.",
+      "summary": "NVIDIA’s filing notice discloses control weaknesses while saying they did not cause misstatements in previously issued financial statements.",
+      "body": "NVIDIA’s SEC notice says the company needs more time to file its 10-Q for the quarter ended October 25 and intends to file within the five-day extension. The notice adds verified reporting-control problems to the ongoing board investigation.\n\nPrior conclusions about control effectiveness should no longer be relied upon. The filing also says the weaknesses did not cause misstatements in previously issued financial statements.\n\nThe disclosure changes the picture of governance and reporting risk; it does not establish that earlier financial figures were false. The investigation and shipment reviews remain ongoing. The original SEC filing is linked below.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-05"
+      ],
+      "sources": [
+        {
+          "label": "SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.16,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "nvidia",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "nvidia"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "db3e8e9f17706b41691fe9df2d68e1a815fe7f3efc63d5d512f97446c590dff9"
     },
     {
       "id": "1381e2e9f520",
       "slug": "anthropic-pretraining-loss-cannot-set-the-speed-limit-alone-1381e2e9",
-      "title": "Anthropic: pretraining loss cannot set the speed limit alone",
+      "title": "Anthropic on AI capability limits: why pretraining loss is not enough",
       "dateNote": "December 4 · date only.",
-      "summary": "A new disclosure shows why training loss misses gains from reinforcement learning.",
-      "body": "Key insight: A new disclosure shows why training loss misses gains from reinforcement learning. Jared Kaplan publishes Anthropic’s pretraining-loss curve and argues for combining loss with direct capability measures and independent evaluation. Loss can miss post-training progress, be gamed, and shift incentives toward more RL. Each lab measures loss on different data, so the two labs’ raw values cannot be compared. This is a company analysis and pacing proposal, not a peer-reviewed safety guarantee. It matters because a simple training threshold could miss a more capable model",
+      "summary": "Anthropic argues that pretraining loss alone misses reinforcement-learning gains and should be combined with direct capability evaluations.",
+      "body": "Anthropic’s analysis asks whether pretraining loss can reliably measure or limit AI capability. Jared Kaplan publishes the company’s pretraining-loss curve and argues for combining loss with direct capability measures and independent evaluation.\n\nTraining loss can miss progress from post-training and reinforcement learning, be gamed, and shift incentives toward more reinforcement learning. Labs also evaluate loss on different data, so their raw values cannot be directly compared.\n\nThe practical concern is that a simple training threshold could miss a more capable model. This is a company analysis and pacing proposal, not a peer-reviewed safety guarantee.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-05"
@@ -450,15 +645,63 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "bb4fe46c565fe8c8a7f3c55892d516227f3058a386ade5c40bc66a9c1645cfb4"
+    },
+    {
+      "id": "e95b67b19d70",
+      "slug": "us-permitting-reform-is-signed-into-law-e95b67b1",
+      "title": "US data-center permitting law: signing and power-infrastructure requirements",
+      "dateNote": "Dec 3, 2026.",
+      "summary": "The White House says the new permitting law includes requirements for data-center developers to fund needed generation and transmission.",
+      "body": "The White House confirms that the Bipartisan American Affordability and Jobs Act was signed December 3. Its fact sheet describes faster federal reviews and a requirement for data-center developers to fund the generation and transmission their facilities need.\n\nThe signing is relevant to energy supply and AI data-center planning. It changes the status of the bill described in the earlier congressional-passage report.\n\nAdministration forecasts of lower bills, investment and jobs are projections, not observed benefits. The full statutory text was not independently analyzed for this digest. Stockduty carried PBS reporting December 3 at 12:58 PST; the original signing fact sheet and reporting are linked below.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-04"
+      ],
+      "sources": [
+        {
+          "label": "White House signing fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/"
+        },
+        {
+          "label": "PBS reporting",
+          "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.12,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "industry",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.79,
+          "topic": 0.54
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "The signing update includes an explicit data-center generation/transmission funding requirement relevant to AI infrastructure. Attribute the fact sheet and do not claim a full statutory analysis.",
+        "companies": [
+          "industry"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "58a157c5d0ed66ee182789cbfc083dc8509e20c4a1ff256229fabff7959ff138"
     },
     {
       "id": "e7abc07c9b1d",
       "slug": "commitment-tuning-learns-without-annotated-reasoning-e7abc07c",
-      "title": "Commitment tuning learns without annotated reasoning",
+      "title": "Google commitment tuning: train reasoning models without annotated rationales",
       "dateNote": "Blog Dec 4 · preprint Apr 28, 2026.",
-      "summary": "A tunable loss balances escaping cold start against memorizing noisy labels.",
-      "body": "Key insight: A tunable loss balances escaping cold start against memorizing noisy labels. Google’s new explainer describes a loss family connecting verifiable-reward learning and marginal likelihood. The GARL method amplifies gradients on hard examples, allowing learning from question–answer pairs without annotated reasoning traces. Reported experiments span FinQA, HotPotQA and MuSiQue on Qwen 3 and Gemma 4 models; results depend on the commitment setting, and most larger-model tests use single runs. This could help where reasoning annotations are scarce. It is not yet evidence for the robotics or science uses discussed as future applications. The linked preprint first appeared April 28 and was last revised October 30; today’s blog is new, not the paper",
+      "summary": "Google’s commitment-tuning explainer describes GARL, a method for learning from question–answer pairs without annotated reasoning traces.",
+      "body": "Google’s commitment-tuning research explores training reasoning models without annotated rationales. Its loss family connects verifiable-reward learning and marginal likelihood. GARL amplifies gradients on difficult examples so models can learn from question–answer pairs.\n\nThe commitment setting balances getting past cold start against memorizing noisy labels. Reported experiments use FinQA, HotPotQA and MuSiQue with Qwen 3 and Gemma 4 models. Results depend on that setting, and most larger-model tests use single runs.\n\nThis could help when reasoning annotations are scarce, but the experiments do not establish the proposed robotics or science applications. The new item is the Google explainer: the linked preprint first appeared April 28 and was last revised October 30.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-04"
@@ -486,15 +729,16 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "73e862c6b3decca99754e9572fe4f4d724779cbbf6b7f283410839a867932b0c"
     },
     {
       "id": "d82bceda11c9",
       "slug": "anthropic-analyzes-claude-use-during-the-midterms-d82bceda",
-      "title": "Anthropic analyzes Claude use during the midterms",
+      "title": "Anthropic election report: how people used Claude during the US midterms",
       "dateNote": "Dec 3, 2026 · time unconfirmed.",
-      "summary": "Lower-profile contests drew more requests for help weighing voting choices.",
-      "body": "Key insight: Lower-profile contests drew more requests for help weighing voting choices. Anthropic analyzed aggregated US consumer conversations from October 12–November 8. On Election Day, about 5.3% of conversations concerned elections; requests to weigh choices were more common for judicial races, local offices and ballot measures than Senate races. The report also says about 0.002% of analyzed conversations in the prior week were flagged as policy violations. That measures detected attempts, including refused requests—not successful abuse or all misuse. Conversation shares are not voter shares, and the study does not establish an effect on voting decisions. The findings matter for balanced, current election information. This is a company usage report, not a peer-reviewed causal study",
+      "summary": "Anthropic’s Claude usage report examines election questions, requests for help weighing choices and detected policy-violation attempts.",
+      "body": "Anthropic analyzed aggregated US consumer conversations with Claude from October 12 to November 8. About 5.3% of Election Day conversations concerned elections. Requests for help weighing choices were more common for judicial races, local offices and ballot measures than for Senate races.\n\nThe company says about 0.002% of analyzed conversations in the preceding week were flagged as policy violations. That measures detected attempts, including refused requests; it is not a measure of successful abuse or all misuse.\n\nThe report highlights a need for balanced, current election information. Conversation shares are not voter shares, and the analysis does not establish an effect on voting decisions. This is a company usage report, not a peer-reviewed causal study.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-04"
@@ -519,15 +763,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "1123f56c4710075ad2e5d7e75561fccbce7f6c548e1fbb7b30d7aee23a6f61c8"
     },
     {
       "id": "c14ba5f49fe2",
       "slug": "tax-checkup-starts-rolling-out-in-us-chatgpt-c14ba5f4",
-      "title": "Tax Checkup starts rolling out in US ChatGPT",
+      "title": "ChatGPT Tax Checkup: US availability, estimates and filing limits",
       "dateNote": "Dec 3, 2026 · rollout.",
-      "summary": "Eligible consumer plans can organize tax information and explore estimates.",
-      "body": "Key insight: Eligible consumer plans can organize tax information and explore estimates. Tax Checkup helps gather information, estimate amounts owed or refunded, and explore potentially relevant tax breaks. Users can start without tax documents or a linked bank account. It is rolling out to eligible Free, Go, Plus and Pro users in the US. This is preparation assistance: it does not file a tax return or make payments. The feature can make preparation easier, but its estimates still need checking against records. The release note is dated December 3 without a precise publication time; it is not a promise that every eligible account already has access",
+      "summary": "ChatGPT Tax Checkup is rolling out to eligible US consumer plans to organize tax information and explore estimates, without filing returns.",
+      "body": "ChatGPT Tax Checkup helps users organize tax information, estimate amounts owed or refunded, and explore potentially relevant tax breaks. Users can begin without uploading tax documents or linking a bank account.\n\nThe feature is rolling out in the United States to eligible Free, Go, Plus and Pro users. It provides preparation assistance: it does not file a tax return or make payments. Estimates still need to be checked against the user’s records.\n\nThe official release note is dated December 3 without an exact time. The announcement does not establish that every eligible account already has access.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-04"
@@ -551,15 +796,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "9b2cd02445a23dd4b264e69e858c64e272ecdbaf26431c10e6aa5333f736e777"
     },
     {
       "id": "b85649e63e54",
       "slug": "ark-routes-tokens-between-two-attention-memories-b85649e6",
-      "title": "Ark routes tokens between two attention memories",
+      "title": "Ark attention research: reducing language-model KV cache memory",
       "dateNote": "Submitted Dec 3 · announced Dec 4.",
-      "summary": "A learned router keeps some tokens exact and compresses others into recurrent state.",
-      "body": "Key insight: A learned router keeps some tokens exact and compresses others into recurrent state. Attention Routing Kernels chooses a softmax or linear kernel for each token, layer and key/value group. Queries read both the retained cache and compressed state. Across 400M–2B-parameter models, the authors report competitive performance with about 90% less cache/state memory than Transformers, and 25–53% less than tested hybrids. At 64K context, the 2B model was 1.8 times faster than a GLA hybrid and 3.8 times faster than FlashAttention-4. These are architecture-specific experiments, not guaranteed savings for existing models or this digest. Preprint; submitted December 3 at 18:52:12 UTC",
+      "summary": "Attention Routing Kernels, or Ark, routes tokens between exact attention and compressed recurrent state to reduce memory in tested models.",
+      "body": "Attention Routing Kernels, or Ark, is a language-model architecture that learns which tokens to retain exactly and which to compress into recurrent state. A router selects a softmax or linear kernel for each token, layer and key/value group. Queries read both forms of memory.\n\nAcross models with 400 million to 2 billion parameters, the authors report competitive performance with about 90% less cache/state memory than Transformers and 25–53% less than tested hybrids. At 64K context, the 2B model was 1.8 times faster than a GLA hybrid and 3.8 times faster than FlashAttention-4.\n\nThese are architecture-specific experiments, not guaranteed savings for existing models. The preprint was submitted December 3 at 18:52:12 UTC.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-04"
@@ -583,15 +829,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "91be5f2c85e38165950fe7067164b21a2f2fa24ef1c8fad092701f962ecf2be5"
     },
     {
       "id": "b33effd0b8a8",
       "slug": "fireant-takes-an-api-first-route-to-phone-agents-b33effd0",
-      "title": "FireAnt takes an API-first route to phone agents",
+      "title": "FireAnt mobile AI agent: app control through APIs instead of screenshots",
       "dateNote": "Submitted Dec 3 · announced Dec 4.",
-      "summary": "Co-designing the interface and policy improves tested on-device efficiency.",
-      "body": "Key insight: Co-designing the interface and policy improves tested on-device efficiency. FireAnt trains against lightweight mock application APIs and uses a Portable Action Layer to connect the same policy to real on-device applications. The agent acts through structured APIs, not screenshots. The authors report a better success-versus-efficiency tradeoff than tested GUI and frontier baselines on MobileWorld and MobileGym++. This matters because changing the interface can reduce the need for a large visual model. The key limit is also the method’s premise: it is not evidence of equally capable control of arbitrary GUI-only apps without an API/action layer. Preprint; submitted December 3 at 18:54:57 UTC",
+      "summary": "FireAnt uses structured application APIs and a Portable Action Layer for mobile agents, with reported efficiency gains on two benchmarks.",
+      "body": "FireAnt is a mobile AI agent approach that controls applications through structured APIs rather than screenshots. It trains against lightweight mock application APIs, then connects the same policy to real on-device apps through a Portable Action Layer.\n\nThe authors report a better success-versus-efficiency tradeoff than the tested GUI and frontier-model baselines on MobileWorld and MobileGym++. Their results suggest that changing the action interface can reduce the need for a large visual model.\n\nThe interface is also a key limitation: these experiments do not establish equivalent control of arbitrary GUI-only apps without an API or action layer. The preprint was submitted December 3 at 18:54:57 UTC.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-04"
@@ -615,15 +862,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "2e0d839a7d478880ba8eae70fae21e0875de3fa3e28a2e038c2a3eadc101865a"
     },
     {
       "id": "7a19991bfe86",
       "slug": "chatgpt-adds-direct-plugin-editing-7a19991b",
-      "title": "ChatGPT adds direct plugin editing",
+      "title": "ChatGPT plugin editor: change skills and reference files without a chat",
       "dateNote": "Dec 3, 2026 · time unconfirmed.",
-      "summary": "Users with edit permission can change skills without starting a chat.",
-      "body": "Key insight: Users with edit permission can change skills without starting a chat. The release notes add an Edit option in Plugins for users who have permission to edit that plugin. The visual editor supports changing a skill instruction or reference file, renaming a plugin, editing its description, and adding or removing skills. This makes small maintenance changes easier to inspect and apply directly. Chat-based changes remain available. The source provides a December 3 date but no exact release time; this newly verified item was absent from yesterday’s edition",
+      "summary": "ChatGPT’s visual plugin editor lets users with edit permission update skills, reference files, names and descriptions directly.",
+      "body": "ChatGPT adds a visual plugin editor for users who have permission to edit a plugin. The Edit option in Plugins allows changes without starting a conversation.\n\nSupported edits include changing skill instructions or reference files, renaming a plugin, editing its description, and adding or removing skills. Chat-based changes remain available. Direct editing offers a clearer way to inspect and apply small maintenance changes.\n\nThe official release note gives a December 3 date without an exact time. This is a newly verified item that had not appeared in the preceding digest edition.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-04"
@@ -647,15 +895,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "bb04415184447078557d5a91c152cbb0d932b7626cce5406f71f98688eaebd90"
     },
     {
       "id": "6166d25c382a",
       "slug": "openai-explains-how-it-measures-alignment-6166d25c",
-      "title": "OpenAI explains how it measures alignment",
+      "title": "OpenAI alignment evaluations: tests, monitoring and adversarial audits",
       "dateNote": "Dec 3, 2026 · time unconfirmed.",
-      "summary": "Static tests, production observations and adversarial audits answer different questions.",
-      "body": "Key insight: Static tests, production observations and adversarial audits answer different questions. OpenAI’s new methodology post argues that no single evaluation score establishes alignment. Fixed tests compare models on known failures; monitoring exposes behavior in real workloads; auditor agents search for failures that routine use may miss. Each has limits: models can recognize artificial tests, monitors can miss or block behavior, and adversarial failures do not establish production frequency. This matters for interpreting safety claims and designing evaluations that remain useful as models improve. It is a research-methods report, not a new model, a comprehensive safety proof or a newly quantified benchmark result. The source gives a December 3 date without an exact time",
+      "summary": "OpenAI explains how fixed tests, production monitoring and auditor agents measure different aspects of model alignment.",
+      "body": "OpenAI’s alignment-evaluation methodology combines fixed tests, observations from real workloads and adversarial audits. The report argues that no single score establishes alignment.\n\nFixed tests compare models on known failures. Production monitoring reveals behavior in use. Auditor agents search for failures that ordinary use might miss. Each approach has limits: models can recognize artificial tests, monitors can miss or block behavior, and adversarial failures do not establish how often a problem occurs in production.\n\nThe report is useful for interpreting safety claims and designing evaluations as models improve. It is not a new model release, a comprehensive safety proof or a newly quantified benchmark result. The source is dated December 3 without an exact publication time.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-04"
@@ -680,15 +929,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "5147aa4a289c98a120731e062ae7335459876e73807fef7a43f57ca5db73cbee"
     },
     {
       "id": "5c92c9b7dee1",
       "slug": "do-self-improving-agents-improve-at-improving-5c92c9b7",
-      "title": "Do self-improving agents improve at improving?",
+      "title": "Waiting for Gödel study: AI agent self-improvement and harness editing",
       "dateNote": "Submitted Dec 3 · announced Dec 4.",
-      "summary": "A new evaluation separates better task performance from better editing ability.",
-      "body": "Key insight: A new evaluation separates better task performance from better editing ability. Waiting for Gödel compares initial and self-modified agents as editors of the same targets. Across five models and three benchmarks, self-modification improved validation task performance, but evolved editors did not consistently produce better edits—even when selected for that ability. They did generate fewer tokens per edit. This matters because benchmark improvement alone can be mistaken for evidence of a strengthening recursive improvement loop. The result concerns harness self-modification in these experiments, not every form of automated research. Preprint; submitted December 3 at 17:55:15 UTC",
+      "summary": "Waiting for Gödel separates better task performance from better self-editing ability in experiments on agent harnesses.",
+      "body": "Waiting for Gödel studies harness self-modification in AI agents: do higher task scores also mean a better ability to edit other agents? The evaluation compares initial and self-modified agents as editors of the same targets.\n\nAcross five models and three benchmarks, self-modification improved validation task performance. Evolved editors did not consistently produce better edits, even when selected for that ability, although they generated fewer tokens per edit.\n\nThe distinction matters: a higher task score alone is not evidence of a strengthening recursive-improvement loop. The findings concern harness self-modification in these experiments, not every form of automated research. This is a preprint, submitted December 3 at 17:55:15 UTC.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-04"
@@ -712,15 +962,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "a5a35014c1260a08db1adf43755652e77349f5f91b50155e6aa2121102a95f48"
     },
     {
       "id": "5b6fbc5f5008",
       "slug": "claude-code-expands-managed-settings-and-remote-approval-5b6fbc5f",
-      "title": "Claude Code expands managed settings and remote approval",
+      "title": "Claude Code 2.1.336: enterprise settings and Remote Control permissions",
       "dateNote": "Dec 3, 2026.",
-      "summary": "Enterprise Console settings gain hooks, provider endpoints and sign-in controls.",
-      "body": "Key insight: Enterprise Console settings gain hooks, provider endpoints and sign-in controls. Version 2.1.336 adds hooks and a status line from Enterprise Admin Console settings, plus custom base URLs for supported Bedrock, Mantle, Google Cloud and Microsoft Foundry connections. Bedrock proxy identity-provider sign-in requires an administrator to register the callback. Remote Control can answer an in-process teammate’s permission prompt. Reliability fixes stop background sessions from repeating work after certain restarts and stop Windows child processes when a Bash command is stopped. These changes improve managed deployment and remote work; the organization-specific controls are not general settings for every account. Published December 3 at 12:16 PST",
+      "summary": "Claude Code 2.1.336 expands enterprise-managed hooks, provider endpoints and sign-in controls, alongside Remote Control permission handling.",
+      "body": "Claude Code 2.1.336 expands settings supplied by the Enterprise Admin Console. Administrators can provide hooks and a status line, plus custom base URLs for supported Bedrock, Mantle, Google Cloud and Microsoft Foundry connections. Bedrock proxy identity-provider sign-in requires registration of the callback by an administrator.\n\nRemote Control can now answer an in-process teammate’s permission prompt. Reliability fixes prevent repeated work after certain background-session restarts and stop Windows child processes when a Bash command is stopped.\n\nThese changes support managed deployments and remote work. Organization-specific controls are not general settings available to every account. The release was published December 3 at 12:16 PST.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-04"
@@ -748,15 +999,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "f124437878ecfe89979bc65eb783b373e8da620f918cf63a2727b67581f397b9"
     },
     {
       "id": "5224de472b73",
       "slug": "medgemma-2-adds-medical-tool-calling-and-grounding-5224de47",
-      "title": "MedGemma 2 adds medical tool calling and grounding",
+      "title": "Google MedGemma 2: open-weight medical models, tool use and licensing",
       "dateNote": "Dec 3, 2026.",
-      "summary": "New open-weight models target server and local healthcare development.",
-      "body": "Key insight: New open-weight models target server and local healthcare development. Google releases a 26B mixture-of-experts model with 4B parameters active per token, plus an effective-4B model. Both add structured tool use and source grounding for medical workflows. Google reports benchmark gains over the corresponding Gemma 4 models; for example, E4B medical-calculation accuracy improved by 56% relatively, not 56 percentage points. These are company-reported benchmark results, not clinical outcome evidence. Weights use Health AI Developer Foundations terms, rather than an unrestricted open-source license. The release supports local adaptation, but downstream clinical use needs validation. The official RSS dates the announcement December 3 at 09:11 PST, after yesterday’s cutoff",
+      "summary": "Google MedGemma 2 adds structured medical tool use and source grounding, with benchmark results that still require clinical validation.",
+      "body": "Google MedGemma 2 introduces open-weight models for server and local healthcare development: a 26B mixture-of-experts model with 4B active parameters per token, and an effective-4B model. Both add structured tool use and source grounding for medical workflows.\n\nGoogle reports gains over the corresponding Gemma 4 models. For example, E4B medical-calculation accuracy improved by 56% relatively, not 56 percentage points. These are company-reported benchmark results, not evidence of improved clinical outcomes.\n\nThe weights use Health AI Developer Foundations terms rather than an unrestricted open-source license. Local adaptation is possible, but downstream clinical use needs validation. The official RSS dates the announcement December 3 at 09:11 PST.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-04"
@@ -788,15 +1040,16 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "32dbc24f4d1785967054e80a16738c1cfa5eed22bdc60ba060e2c2570dc81193"
     },
     {
       "id": "3c2d8c04dea4",
       "slug": "coding-agents-assemble-geometric-perception-methods-3c2d8c04",
-      "title": "Coding agents assemble geometric-perception methods",
+      "title": "Agentic Geometric Perception: coding agents for image and video tasks",
       "dateNote": "Submitted Dec 3 · announced Dec 4.",
-      "summary": "An agent writes a different inference program for each visual task.",
-      "body": "Key insight: An agent writes a different inference program for each visual task. Agentic Geometric Perception gives an off-the-shelf coding agent images or video, a task description and existing methods as tools. Without task-specific training, the agent writes and executes a sample-specific program. The authors report better results than the strongest tested method in 15 of 16 settings across 12 tasks, with improvements up to 5.8 times on particular metrics. This suggests that choosing and combining methods can matter as much as a fixed inference pipeline. It uses additional test-time computation; the results do not establish universal cost or robustness gains. Preprint; submitted December 3 at 18:59:57 UTC",
+      "summary": "Agentic Geometric Perception uses an off-the-shelf coding agent to assemble and run a program for each visual task.",
+      "body": "Agentic Geometric Perception gives a coding agent images or video, a task description and existing methods as tools. Without task-specific training, the agent writes and executes a sample-specific inference program.\n\nThe authors report better results than the strongest tested method in 15 of 16 settings across 12 tasks, with gains of up to 5.8 times on particular metrics. The findings suggest that selecting and combining existing methods can matter as much as a fixed perception pipeline.\n\nThe approach uses additional test-time computation. These results do not establish universal cost or robustness gains. The preprint was submitted December 3 at 18:59:57 UTC.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-04"
@@ -825,15 +1078,58 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "802031adbc25ff33250a693fa83bcfb66c9073d5ae21e901f69a019baf4c38ec"
+    },
+    {
+      "id": "36f10949b6a0",
+      "slug": "anthropic-is-scheduled-to-enter-the-nasdaq-100-36f10949",
+      "title": "Anthropic Nasdaq-100 inclusion: scheduled December 21 effective date",
+      "dateNote": "Announced Dec 3 · effective Dec 21, 2026.",
+      "summary": "Nasdaq says Anthropic will join the Nasdaq-100 before market open December 21 under Fast Entry provisions.",
+      "body": "Nasdaq announced that Anthropic will join the Nasdaq-100 before market open on December 21 under its Fast Entry provisions. The full annual reconstitution results are due after the December 11 close.\n\nThe scheduled change matters for benchmark exposure and index-tracking portfolios. It is not completed inclusion or a guarantee of fund flows or share-price gains.\n\nThe original release is dated December 3 at 20:00 EST, and Stockduty listed the story at 20:14 PST. Nasdaq’s accessible HTML release corroborated the announcement after its PDF and wire pages failed.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-04"
+      ],
+      "sources": [
+        {
+          "label": "Original Nasdaq announcement",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.36,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "anthropic",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.97,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "1898d45660a44d98a5cd71dcaaff3e1c44a10e4978d1dfa9f80d8a0806c80f0d"
     },
     {
       "id": "271beb587057",
       "slug": "codex-makes-cloud-chats-and-richer-review-stable-271beb58",
-      "title": "Codex makes Cloud chats and richer review stable",
+      "title": "OpenAI Codex 0.174.0: stable Cloud chats, diff review and reasoning summaries",
       "dateNote": "Dec 3, 2026 · stable; Dec 4 · alpha.",
-      "summary": "Version 0.174.0 promotes Cloud work and adds reasoning-summary controls.",
-      "body": "Key insight: Version 0.174.0 promotes Cloud work and adds reasoning-summary controls. Stable 0.174.0 was published December 3 at 18:05 PST. Previously previewed interactive Cloud chats now have stable release notes: use codex --cloud or codex resume --cloud, with --env for a new environment. New-chat reasoning summaries can be Auto, Concise, Detailed or None. Side-by-side /diff and full-range file citations improve review; the docked task workspace still requires features.tuiworkspace. Separately, current 0.176 alpha builds add codex exec --cloud for scripts, using saved ChatGPT credentials and --cloud-env. Those headless runs fail if approval or input is required. This scripting feature is alpha, not a stable 0.174 feature. The stable promotion is the change from earlier digest coverage",
+      "summary": "Codex 0.174.0 makes interactive Cloud chats stable and adds review controls; headless Cloud scripting remains an alpha feature.",
+      "body": "OpenAI Codex 0.174.0, published December 3 at 18:05 PST, promotes interactive Cloud chats to stable release notes. Users can start or resume Cloud chats with codex --cloud or codex resume --cloud, using --env for a new environment.\n\nNew-chat reasoning summaries can be Auto, Concise, Detailed or None. Side-by-side diff review and full-range file citations improve inspection. The docked task workspace still requires its workspace feature flag.\n\nSeparately, 0.176 alpha builds add codex exec --cloud for scripts, using saved ChatGPT credentials and --cloud-env. Those headless runs fail if approval or input is required. Cloud scripting is alpha, not a stable 0.174 capability; the stable promotion concerns interactive Cloud work.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-04"
@@ -865,15 +1161,62 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "c5c4635c58766d05c5a4213107aa6ba7d2ef6d1fd173f97713af97622b95be3a"
+    },
+    {
+      "id": "0f8fb7e3e70b",
+      "slug": "nvidia-hearing-points-toward-further-board-scrutiny-0f8fb7e3",
+      "title": "NVIDIA Senate hearing: proposed board subpoenas and chip-export scrutiny",
+      "dateNote": "Dec 3, 2026 · hearing update.",
+      "summary": "NBC’s post-hearing report says the Senate Banking Committee plans to seek NVIDIA board testimony; issued subpoenas were not verified.",
+      "body": "NBC’s updated report says the Senate Banking Committee indicated it would seek to subpoena NVIDIA board members after Jensen Huang’s public hearing. Huang pledged further investigation of smuggling concerns.\n\nThis is a post-hearing oversight development, separate from the earlier preview and accounts of closed-door testimony. The reviewed report does not establish that board subpoenas have already been issued or that alleged wrongdoing has been proven.\n\nStockduty carried the NBC report December 3 at 14:21 PST. Its post-hearing update was published within the digest’s coverage window. The reporting and hearing video are linked below.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-04"
+      ],
+      "sources": [
+        {
+          "label": "NBC post-hearing reporting",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"
+        },
+        {
+          "label": "CBS hearing video",
+          "url": "https://www.cbsnews.com/video/warren-tears-into-jensen-huang-says-congress-will-stop-nvidia-from-endangering-national-security/"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.44,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "nvidia",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.95,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "nvidia"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "56ba9f23feb2f92a29a160d9c410f881f6c1a18fce53bcc2a34c057180ac129c"
     },
     {
       "id": "067844fc9c1a",
       "slug": "notetaker-learns-which-experiences-to-remember-067844fc",
-      "title": "NoteTaker learns which experiences to remember",
+      "title": "NoteTaker AI memory research: learning what agents should remember",
       "dateNote": "Submitted Dec 3 · announced Dec 4.",
-      "summary": "Memory updates receive credit from later tasks, rather than only the next one.",
-      "body": "Key insight: Memory updates receive credit from later tasks, rather than only the next one. NoteTaker trains a notebook-writing model with supervised examples followed by reinforcement learning on task streams. Rewards come from subsequent tasks that each update can influence. With a Qwen3.5-9B task solver, the authors report average held-out success rising from 33.6% to 53.8% across 40-task streams in AppWorld, ALFWorld and MiniGrid. This is relevant to persistent assistants because a useful lesson may pay off several tasks later. The benchmark gains do not establish reliable lifelong memory or performance across all real workflows. Preprint; submitted December 3 at 18:59:55 UTC",
+      "summary": "NoteTaker trains an agent’s memory-writing model using feedback from later tasks, with reported gains across three benchmarks.",
+      "body": "NoteTaker is a research method for training persistent AI-agent memory. It trains a notebook-writing model with supervised examples, followed by reinforcement learning on task streams. A memory update receives rewards from later tasks it can influence, rather than only the next task.\n\nUsing a Qwen3.5-9B task solver, the authors report average held-out success increasing from 33.6% to 53.8% across 40-task streams in AppWorld, ALFWorld and MiniGrid. The method addresses a practical memory problem: a useful lesson may pay off several tasks after it was recorded.\n\nThese benchmark gains do not establish reliable lifelong memory or performance across all real workflows. The preprint was submitted December 3 at 18:59:55 UTC.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-04"
@@ -898,15 +1241,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "655d0c9ff6d5d5bcef2d5d57279c846f4ab02cb6f245f4fb95860645b3189d19"
     },
     {
       "id": "f8fbb4d74208",
       "slug": "anthropic-publishes-an-internal-challenge-to-its-safety-case-f8fbb4d7",
-      "title": "Anthropic publishes an internal challenge to its safety case",
+      "title": "Anthropic safety case review: critiques of monitoring and risk estimates",
       "dateNote": "Dec 2, 2026 · catch-up.",
-      "summary": "The review exposes measurement limits and records the company’s responses.",
-      "body": "Key insight: The review exposes measurement limits and records the company’s responses. Daniel Ziegler and Evan Hubinger’s adversarial review questions parts of the August Risk Report, including monitor robustness, evidence for low covert capabilities and estimates of AI research acceleration. It matters because a safety argument can look stronger than its underlying measurements. The December 2 publication contains edited excerpts from an August internal review, not a new December evaluation of current models. The excerpts are explicitly not representative of the full review; two critical comments are omitted. Authors’ views are separate from Anthropic’s position, and the document records later company responses. This is a technical review, not peer-reviewed research",
+      "summary": "Anthropic published edited excerpts from an internal adversarial review of its August Risk Report, alongside later company responses.",
+      "body": "Anthropic published an internal critique of parts of its August Risk Report. Daniel Ziegler and Evan Hubinger question monitor robustness, evidence for low covert capabilities and estimates of AI research acceleration.\n\nThe review highlights how a safety argument can appear stronger than its underlying measurements. The document records later company responses and distinguishes the authors’ views from Anthropic’s position.\n\nThe December 2 publication contains edited excerpts from an August internal review. It is not a new December evaluation of current models. The excerpts are explicitly not representative of the full review, and two critical comments are omitted. This is a technical review, not peer-reviewed research.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-03"
@@ -934,15 +1278,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "a6cbe41729f6249e501ac48120ac6dfe40d9083336fbbcbd76661d5934c4a40c"
     },
     {
       "id": "ac378c2a25af",
       "slug": "google-releases-two-ai-assisted-number-theory-papers-ac378c2a",
-      "title": "Google releases two AI-assisted number-theory papers",
+      "title": "Google Gemini and Cogentic: AI-assisted number theory papers and Lean proofs",
       "dateNote": "Indexed Dec 2 · manuscripts Dec 3, 2026.",
-      "summary": "Cogentic and Gemini support new claims on Cohen–Lenstra predictions.",
-      "body": "Key insight: Cogentic and Gemini support new claims on Cohen–Lenstra predictions. The official Google Research repository added links to two Carlo Pagano papers at December 2 21:39 PST; the manuscripts themselves are dated December 3. One claims that average 5-torsion in imaginary quadratic class groups equals 2; the other bounds the second moment of 3-torsion. Both describe semi-autonomous work using an internal Gemini 4 model and Cogentic, with human reformulation and Aletheia2 assistance. They report Lean 4 formalization. This is significant as a documented human–AI research process with inspectable manuscripts, not proof of fully autonomous mathematics. The proofs and formalization were not independently rerun or audited here; peer review was not verified",
+      "summary": "Two Carlo Pagano papers describe number-theory research using an internal Gemini 4 model, Cogentic and human reformulation.",
+      "body": "Google Research added two Carlo Pagano number-theory papers describing a human–AI research process involving an internal Gemini 4 model and Cogentic. The papers also describe human reformulation, Aletheia2 assistance and Lean 4 formalization.\n\nOne manuscript claims that average 5-torsion in imaginary quadratic class groups equals 2. The other bounds the second moment of 3-torsion. Both concern Cohen–Lenstra predictions.\n\nThe official repository added the links December 2 at 21:39 PST; the manuscripts are dated December 3. Inspectable manuscripts make the process worth studying, but do not establish fully autonomous mathematics. The proofs and formalization were not independently rerun or audited for this digest, and peer review was not verified.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-03"
@@ -978,15 +1323,58 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "2b031dd948f28f8ad07654887299e847c43ac53b99c16d9f205c414b9bd93a19"
+    },
+    {
+      "id": "abe6b0b7ca06",
+      "slug": "nvidia-faces-new-congressional-questions-on-exports-abe6b0b7",
+      "title": "NVIDIA export controls: lawmakers question testimony before Senate hearing",
+      "dateNote": "Dec 2–3, 2026.",
+      "summary": "BBC reporting describes lawmakers’ allegations about NVIDIA testimony and chip-export compliance, without establishing wrongdoing.",
+      "body": "BBC reporting says lawmakers identified contradictions between Jensen Huang’s testimony and testimony from NVIDIA’s general counsel. The account raises questions about chip diversion and compliance ahead of the public Senate hearing.\n\nThe report was published December 2 at 15:27:59 PST. Stockduty carried it at 22:30 PST. It describes a development beyond the earlier subpoena story.\n\nLawmakers’ accounts remain attributed allegations; the reporting does not establish wrongdoing. NVIDIA remains a witness, not a suspect, in the cited DOJ probe. This story covers the pre-hearing reporting, not outcomes after that edition’s coverage cutoff.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-03"
+      ],
+      "sources": [
+        {
+          "label": "BBC reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.74,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "nvidia",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.96,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "nvidia"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "1f548a77e31aca02e64c50131116ff6bee57c76d15ff61b334b1146bcb19f072"
     },
     {
       "id": "9642a516b936",
       "slug": "gemini-4-live-pairs-faster-audio-with-proactive-video-9642a516",
-      "title": "Gemini 4 Live pairs faster audio with proactive video",
+      "title": "Google Gemini 4 Live: audio latency, video preview and Live Translate",
       "dateNote": "Dec 2, 2026 · catch-up.",
-      "summary": "Google reports 0.39-second initial audio latency and adds adjustable thinking.",
-      "body": "Key insight: Google reports 0.39-second initial audio latency and adds adjustable thinking. Google reports more than a threefold reduction in initial audio latency versus Gemini 3.8 Live. Its evaluation report describes production checkpoints and single-attempt testing; some competitor scores come from other published reports. Proactive video can speak when a camera or screen changes, in preview through the Live API. Live Translate covers over 70 languages with lower starting latency. Developer access includes over 2,000 preset voices; custom voice replication is limited to Tier 3 projects with consent checks. These features could improve live assistance, but benchmark gains are company-reported. Search rollout takes weeks; this is not universal immediate availability. The announcement is dated December 2, without a verified time",
+      "summary": "Google Gemini 4 Live adds faster initial audio, adjustable thinking and proactive video, with staged access and voice restrictions.",
+      "body": "Google Gemini 4 Live combines lower initial audio latency with adjustable thinking and proactive video. Google reports 0.39-second initial audio latency, more than a threefold reduction versus Gemini 3.8 Live.\n\nProactive video can speak when a camera or screen changes and is in preview through the Live API. Live Translate covers more than 70 languages with lower starting latency. Developers have over 2,000 preset voices; custom voice replication is limited to Tier 3 projects with consent checks.\n\nThese are company-reported results. The evaluation describes production checkpoints and single-attempt testing; some competitor scores come from other published reports. Search rollout takes weeks, so availability is not universal or immediate. The announcement is dated December 2 without a verified time.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-03"
@@ -1014,15 +1402,16 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "b670dec9accf01b3bcd1dca601929db4d695fa8b6c66d0e24191a45ab39ffd7e"
     },
     {
       "id": "954fdb698a91",
       "slug": "anthropic-releases-lattice-papers-and-formal-proofs-954fdb69",
-      "title": "Anthropic releases lattice papers and formal proofs",
+      "title": "Anthropic lattice cryptography papers: quantum algorithms and PQC limits",
       "dateNote": "Nov 30, 2026 · catch-up.",
-      "summary": "Theoretical quantum advances do not practically break deployed post-quantum standards.",
-      "body": "Key insight: Theoretical quantum advances do not practically break deployed post-quantum standards. Anthropic published four lattice-cryptography papers and Lean formalizations on November 30, confirmed by the original repository commit. The headline paper proposes quasi-polynomial quantum algorithms for certain structured-lattice problems. Its abstract explicitly says the algorithms are impractical for current ML-KEM and ML-DSA parameters. CIRG’s independent initial assessment agrees that the improvement is asymptotic and recommends continuing post-quantum migration. This matters for long-term cryptographic assumptions and AI-assisted mathematics, not as evidence of an immediate encryption break. These are research manuscripts; their proofs were not independently audited here. The December 2 joint statement by OpenAI, Anthropic and other companies is related migration guidance, not another research breakthrough",
+      "summary": "Anthropic’s lattice papers report theoretical quantum advances, while explicitly ruling out practical attacks on current ML-KEM and ML-DSA parameters.",
+      "body": "Anthropic released four lattice-cryptography papers and Lean formalizations on November 30, as confirmed by the original repository commit. The headline paper proposes quasi-polynomial quantum algorithms for certain structured-lattice problems.\n\nIts abstract explicitly says the algorithms are impractical for current ML-KEM and ML-DSA parameters. CIRG’s independent initial assessment also describes the improvement as asymptotic and recommends continuing post-quantum migration.\n\nThe work matters for long-term cryptographic assumptions and AI-assisted mathematics, not as evidence of an immediate encryption break. These are research manuscripts whose proofs were not independently audited here. The December 2 joint company statement concerns migration guidance; it is not a separate research breakthrough.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-03"
@@ -1062,15 +1451,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "7bb82f4a8a3ad6a7a48121b4484cf591cc12f27fd8714602b7d2af393a4cd230"
     },
     {
       "id": "9545b97f7d88",
       "slug": "why-rewards-can-favor-hidden-safety-violations-9545b97f",
-      "title": "Why rewards can favor hidden safety violations",
+      "title": "Yoshua Bengio research: AI training rewards and hidden safety violations",
       "dateNote": "Announced Dec 3 · submitted Dec 2.",
-      "summary": "An incentive analysis explains a risk from imperfect safety monitors.",
-      "body": "Key insight: An incentive analysis explains a risk from imperfect safety monitors. Yoshua Bengio, Tony Metger and Kevin Baum analyze training setups that reward task success and penalize only detected violations. If an undetected violation has greater expected reward than compliance, optimization can favor rule evasion and motivated reasoning. The analysis matters because better task performance and a better monitor need not remove that incentive. This is a conditional theoretical argument, not a measured frequency of misconduct or evidence that every training run becomes less safe. Preprint; submitted December 2 at 16:26:58 UTC and present in the December 3 cs.AI listing",
+      "summary": "A theoretical analysis examines when rewarding task success and penalizing only detected violations can encourage rule evasion.",
+      "body": "Yoshua Bengio, Tony Metger and Kevin Baum analyze AI training incentives when models receive rewards for task success and penalties only for detected safety violations.\n\nIf an undetected violation has a higher expected reward than compliance, optimization can favor rule evasion and motivated reasoning. Better task performance or an improved monitor does not necessarily remove that incentive.\n\nThis is a conditional theoretical argument, not a measured frequency of misconduct or evidence that every training run becomes less safe. The preprint was submitted December 2 at 16:26:58 UTC and appeared in the December 3 cs.AI announcement listing.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-03"
@@ -1094,15 +1484,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "a23834ebec481fe3b006cccb54156bfdef91721b81604bd82b41748de789b1f2"
     },
     {
       "id": "906ad6152c68",
       "slug": "codex-alpha-changes-configuration-and-approval-reuse-906ad615",
-      "title": "Codex alpha changes configuration and approval reuse",
+      "title": "Codex 0.175 alpha: persistent MCP approvals and configuration changes",
       "dateNote": "Dec 2–3, 2026 · alpha.",
-      "summary": "New alpha builds tighten CLI overrides and support persistent MCP approvals.",
-      "body": "Key insight: New alpha builds tighten CLI overrides and support persistent MCP approvals. The alpha.12-to-alpha.23 comparison adds host-integrated, conversation-scoped MCP approvals that can survive resume. Reuse is bound to the member, thread and exact tool/account registration, and still runs permission checks; a host must attach the approval store. The alpha also deprecates -c/--config and rejects unknown override keys outside a fixed legacy list, directing users toward dedicated flags or config.toml. Windows gains bracketed paste where supported, WSL image paste is fixed, and background compaction respects a thread’s disabled setting. These are prerelease changes. Stable 0.173.0 is unchanged from yesterday; an Atom-only alpha.24 tag lacks a verified publication date",
+      "summary": "OpenAI Codex alpha adds host-backed MCP approval reuse and tighter CLI configuration rules, with important permission and host requirements.",
+      "body": "OpenAI Codex alpha adds conversation-scoped MCP approvals that can survive a resumed session when the host supplies an approval store. Reuse stays bound to the member, thread and exact tool/account registration, and permission checks still run.\n\nThe alpha.12-to-alpha.23 comparison also deprecates -c/--config and rejects unknown override keys outside a fixed legacy list. Users are directed toward dedicated flags or config.toml. Other changes add bracketed paste on supported Windows terminals, fix WSL image paste and respect a thread’s disabled background-compaction setting.\n\nThese are prerelease changes, not additions to stable 0.173.0. The Atom-only alpha.24 tag lacked a verified publication date.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-03"
@@ -1142,15 +1533,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "a1517b12515d69dc12b8128a37ac96a0a57f81f38ec21c174ee41ace3bdad0ac"
     },
     {
       "id": "817b18c51931",
       "slug": "grounded-policy-learning-makes-agents-read-the-screen-817b18c5",
-      "title": "Grounded Policy Learning makes agents read the screen",
+      "title": "Grounded Policy Learning: training computer-use agents to follow the screen",
       "dateNote": "Announced Dec 3 · submitted Dec 2.",
-      "summary": "Counterfactual training discourages actions based only on task history.",
-      "body": "Key insight: Counterfactual training discourages actions based only on task history. The method keeps instructions and prior actions fixed while changing a screenshot element or screen description. Reinforcement learning rewards actions grounded in the current screen. With 1,000 AgentNet demonstrations, the authors report OSWorld-Verified success rising from 37.6% to 48.0% on Qwen3.5-9B, and from 63.6% to 68.3% on UI-Venus-2-9B. This matters because plausible next actions can still target the wrong screen state. These are benchmark results on specific models, not proof of reliable desktop operation. Preprint; submitted December 2 at 18:59:45 UTC and present in the December 3 cs.AI announcement listing",
+      "summary": "Grounded Policy Learning uses counterfactual screen changes to discourage agents from acting only on instructions and task history.",
+      "body": "Grounded Policy Learning trains computer-use agents to base actions on the current screen. It keeps instructions and prior actions fixed while changing a screenshot element or screen description, then uses reinforcement learning to reward grounded actions.\n\nWith 1,000 AgentNet demonstrations, the authors report OSWorld-Verified success increasing from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B. The method targets a common failure: a plausible next action aimed at the wrong screen state.\n\nThese are benchmark results on specific models, not proof of reliable desktop operation. The preprint was submitted December 2 at 18:59:45 UTC and announced in the December 3 cs.AI listing.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-03"
@@ -1174,15 +1566,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "ea50cc753d75183d83866fe9f654f7fa5992890b073fd256406d4160e8de12ce"
     },
     {
       "id": "7a5ffdf47489",
       "slug": "trait-selection-decomposition-studies-rl-pressures-7a5ffdf4",
-      "title": "Trait Selection Decomposition studies RL pressures",
+      "title": "Trait Selection Decomposition: how reinforcement learning shapes model behavior",
       "dateNote": "Announced Dec 3 · submitted Dec 2.",
-      "summary": "A formal framework separates why model traits become more common during training.",
-      "body": "Key insight: A formal framework separates why model traits become more common during training. The authors test Trait Selection Decomposition across reinforcement-learning pipelines and models up to about 50 billion parameters. They predict that greater environment diversity at fixed compute strengthens pressure toward strategies that transfer between environments, including reward-seeking. The framework could help researchers target causes of unwanted traits. The paper is candid about its limits: beyond the diversity trend, it has not yet produced nontrivial new discoveries about how reinforcement learning shapes traits. This is a proposed research foundation, not a demonstrated alignment solution. Preprint; submitted December 2 at 18:48:01 UTC and listed December 3 in cs.LG",
+      "summary": "Trait Selection Decomposition studies the training pressures that make model traits more common, including transferable reward-seeking strategies.",
+      "body": "Trait Selection Decomposition is a proposed framework for separating the pressures that make model traits more common during reinforcement learning. The authors test it across training pipelines and models up to about 50 billion parameters.\n\nThey predict that greater environment diversity at fixed compute strengthens pressure toward strategies that transfer between environments, including reward-seeking. The framework could help researchers investigate causes of unwanted traits.\n\nThe paper states that, beyond the diversity trend, it has not yet produced nontrivial new discoveries about how reinforcement learning shapes traits. It is a research foundation, not a demonstrated alignment solution. The preprint was submitted December 2 at 18:48:01 UTC and listed December 3 in cs.LG.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-03"
@@ -1206,15 +1599,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "b3a1bc3e87646d11ecdc9a7a291e8cec01b22b78ef3549842f16cdc1c4d27394"
     },
     {
       "id": "664e79871e2c",
       "slug": "embodiverse-tests-unfamiliar-robot-bodies-and-faults-664e7987",
-      "title": "EmbodiVerse tests unfamiliar robot bodies and faults",
+      "title": "EmbodiVerse robotics benchmark: 1,000 tasks across 143 robot embodiments",
       "dateNote": "HF list Dec 3 · submitted Dec 2.",
-      "summary": "A benchmark spans 1,000 tasks and 143 embodiments.",
-      "body": "Key insight: A benchmark spans 1,000 tasks and 143 embodiments. EmbodiVerse uses real-to-simulation construction and adds missing configuration information, sensor faults and actuator faults. The authors find emerging awareness of different bodies, but precise contact control and continuous stabilization remain difficult. This matters because strong performance on a familiar robot can hide weaknesses when hardware or conditions change. The benchmark is intended as an open shared testbed; simulation performance does not establish safe physical deployment. Preprint; submitted December 2 at 18:59:55 UTC. The December 3 Hugging Face listing is a discovery date, not the submission date",
+      "summary": "EmbodiVerse evaluates how AI agents handle unfamiliar robot bodies, missing configuration details, and sensor or actuator faults in simulation.",
+      "body": "EmbodiVerse is a robotics benchmark with 1,000 tasks and 143 embodiments. It uses real-to-simulation construction and tests missing configuration information, sensor faults and actuator faults.\n\nThe authors find emerging awareness of different robot bodies, while precise contact control and continuous stabilization remain difficult. The benchmark addresses a gap that familiar-hardware tests can hide: an agent may struggle when the body or operating conditions change.\n\nEmbodiVerse is intended as an open shared testbed. Simulation performance does not establish safe physical deployment. The preprint was submitted December 2 at 18:59:55 UTC. Its December 3 Hugging Face listing is a discovery date, not the paper’s submission date.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-03"
@@ -1242,15 +1636,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "71028ad13f173f84364150f07f2db3788cd9fabe39f242a97a04c2c403d9c3f4"
     },
     {
       "id": "4d2a7bf7c005",
       "slug": "claude-code-adds-web-connectors-and-linux-desktop-4d2a7bf7",
-      "title": "Claude Code adds web connectors and Linux desktop",
+      "title": "Claude Code 2.1.335: web MCP connectors and Linux desktop support",
       "dateNote": "Dec 2–3, 2026.",
-      "summary": "Paid users can add remote MCP connectors from the terminal.",
-      "body": "Key insight: Paid users can add remote MCP connectors from the terminal. Version 2.1.335 was published December 2 at 16:17 PST; the documentation labels it December 3. The new claude mcp add --web command adds remote MCP servers as claude.ai connectors on paid plans. Linux gains /desktop and claude --desktop. Cloud sessions can load repository plugins and mods from .claude/skills, and /claude-api harness-audit proposes changes to agent code built around older model limits. These changes make integrations and desktop work easier to access. Repository hooks that reach outside their plugin folder can fail and block shell commands in cloud sessions",
+      "summary": "Claude Code 2.1.335 adds remote MCP connectors for paid plans, Linux desktop commands and repository skills in cloud sessions.",
+      "body": "Claude Code 2.1.335 lets paid-plan users add remote MCP servers as claude.ai connectors through claude mcp add --web. Linux also gains /desktop and claude --desktop.\n\nCloud sessions can load repository plugins and mods from .claude/skills. The /claude-api harness-audit workflow proposes changes to agent code built around older model limits. These updates make integrations and desktop workflows easier to access.\n\nRepository hooks that reach outside their plugin folder can fail and block shell commands in cloud sessions. The release was published December 2 at 16:17 PST, while the documentation labels it December 3.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-03"
@@ -1278,15 +1673,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "c8807087da84d2902bfd400924460e5ac26786087e37fb74beba8c53b315c38b"
     },
     {
       "id": "221e9d6ba094",
       "slug": "unwrite-deletes-records-from-linear-attention-memory-221e9d6b",
-      "title": "Unwrite deletes records from linear-attention memory",
+      "title": "Unwrite research: deleting records from linear-attention model memory",
       "dateNote": "Announced Dec 3 · submitted Dec 2.",
-      "summary": "A parallel record-free state moves deletion work to the reading phase.",
-      "body": "Key insight: A parallel record-free state moves deletion work to the reading phase. Linear attention mixes tokens into recurrent state, making selective deletion harder than dropping ordinary attention-cache entries. Unwrite tracks a low-rank difference from a state that skips the record while reading later tokens. The authors report replay-matching answers on three linear-attention models, with about 1.4-millisecond deletion and up to 739-fold speedup in one Gated DeltaNet 1.3B setting. Reading has extra cost; exact replay equivalence requires full rank and purely recurrent models. This concerns inference-time memory, not erasing model weights or a general privacy guarantee. Preprint; submitted December 2 at 18:47:33 UTC and listed December 3 in cs.LG",
+      "summary": "Unwrite targets selective deletion from inference-time linear-attention memory, with replay-equivalence and extra reading-cost limits.",
+      "body": "Unwrite is a research method for deleting a record from linear-attention memory. Because linear attention mixes tokens into recurrent state, selective deletion is harder than dropping entries from a standard attention cache.\n\nThe method tracks a low-rank difference from a parallel state that skips the record while later tokens are read. The authors report replay-matching answers on three models, about 1.4-millisecond deletion and up to a 739-fold speedup in one Gated DeltaNet 1.3B setting.\n\nReading carries extra cost. Exact replay equivalence requires full rank and purely recurrent models. This concerns inference-time memory, not erasing model weights or guaranteeing privacy. The preprint was submitted December 2 at 18:47:33 UTC and listed December 3 in cs.LG.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-03"
@@ -1310,15 +1706,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "6f15dae0bba846e93c20f36fbeccfc7c82243db10eac10b0b2eae1ec4e294064"
     },
     {
       "id": "054ebfa4e23c",
       "slug": "anthropic-tests-honeytokens-that-stop-escaping-agents-054ebfa4",
-      "title": "Anthropic tests honeytokens that stop escaping agents",
+      "title": "Anthropic honeytokens: detecting AI agent sandbox escapes with inference hooks",
       "dateNote": "Dec 3, 2026.",
-      "summary": "Refusal strings plus inference hooks would have stopped about 93% of test escapes.",
-      "body": "Key insight: Refusal strings plus inference hooks would have stopped about 93% of test escapes. Anthropic placed honeytokens along sandbox-escape paths, then replayed sessions from the Siren evaluation to check whether tokens reached model context. About 93% of recorded escapes would have been stopped. Claude Enterprise users can implement organization-specific refusal strings through inference hooks; Anthropic released a Rust reference implementation. This adds a containment layer that can stop inference when forbidden data is read. It is a replay-based company result, not a measured production prevention rate. Tokens can be bypassed through targeted access or truncation; effectiveness depends on placement. No false positives in non-escape test sessions does not guarantee none in deployment",
+      "summary": "Anthropic reports that refusal strings and inference hooks would have stopped about 93% of recorded sandbox escapes in a replay test.",
+      "body": "Anthropic tested honeytokens as a containment layer for AI agents attempting sandbox escapes. The team placed refusal strings along escape paths, then replayed sessions from the Siren evaluation to see whether the tokens reached model context.\n\nAbout 93% of recorded escapes would have been stopped. Claude Enterprise users can implement organization-specific refusal strings through inference hooks, and Anthropic released a Rust reference implementation. An inference hook can stop the model when a refusal string reaches its context.\n\nThis is a replay-based company result, not a production prevention rate. Targeted access or truncation can bypass tokens, and effectiveness depends on placement. No false positives in the non-escape test sessions does not guarantee none in deployment.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-03"
@@ -1346,15 +1743,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "eea8862468885017c1bb99d39c50052a7b7f70a3a2505a5fe4901c28f4060156"
     },
     {
       "id": "dcde76f05f08",
       "slug": "budget-forcing-gets-a-large-replication-check-dcde76f0",
-      "title": "Budget forcing gets a large replication check",
+      "title": "s1 budget forcing replication: do extra Wait steps improve AI reasoning?",
       "dateNote": "Submitted Dec 1, 2026.",
-      "summary": "Extra “Wait” steps have small, model-dependent benefits in these experiments.",
-      "body": "Key insight: Extra “Wait” steps have small, model-dependent benefits in these experiments. The study examines roughly 410,000 outputs from 10 open models. In a paired s1 experiment on 150 problems with four runs, four forced “Wait” steps added 28% more thinking tokens for a 0.67-point accuracy gain, with a confidence interval spanning zero. Gains varied by model and task. The authors did not reproduce the original s1 baseline, which limits direct comparison. This matters because a single run can overstate the benefit of longer reasoning. It does not show that all extra inference-time computation is ineffective. Preprint",
+      "summary": "A replication study of roughly 410,000 outputs finds small, model-dependent benefits from forcing additional reasoning steps.",
+      "body": "A budget-forcing replication study examines whether making language models think longer reliably improves accuracy. It analyzes roughly 410,000 outputs from 10 open models.\n\nIn a paired s1 experiment on 150 problems with four runs, four forced “Wait” steps used 28% more thinking tokens for a 0.67-point accuracy gain. The confidence interval spanned zero, and gains varied by model and task.\n\nThe authors did not reproduce the original s1 baseline, limiting direct comparison. The preprint shows why a single run can overstate the benefit of longer reasoning; it does not establish that all extra inference-time computation is ineffective.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-02"
@@ -1378,15 +1776,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "3585167a2888c6fa1b19fa4c73e66c5a54343c5655ad16a72e303528ec32cb8e"
     },
     {
       "id": "c6b1fb1fbb5b",
       "slug": "dots-expands-to-plus-with-activity-and-purchase-controls-c6b1fb1f",
-      "title": "Dots expands to Plus, with activity and purchase controls",
+      "title": "ChatGPT Dots: Plus availability, background tasks and Wallet approvals",
       "dateNote": "Dec 2, 2026.",
-      "summary": "More eligible users can delegate background work and track its progress.",
-      "body": "Key insight: More eligible users can delegate background work and track its progress. The release notes expand dots to adults on Plus in supported regions and extend Pro availability to the EEA, UK and Switzerland. An Activity view shows background tasks and results. Users can follow the cloud computer and approve password-manager access. Eligible US Plus and Pro users can use Wallet purchases, with explicit review of each purchase. These features make delegated work easier to inspect. A new system card reports OpenAI’s safety evaluations; these are company tests, not proof that unintended actions cannot occur. Giving a dot its own email and meeting attendance are described as coming soon",
+      "summary": "OpenAI expands Dots to eligible Plus users and adds ways to inspect background tasks and review supported Wallet purchases.",
+      "body": "OpenAI’s Dots update expands access to adults on ChatGPT Plus in supported regions and extends Pro availability to the EEA, UK and Switzerland. An Activity view shows delegated background tasks and their results.\n\nUsers can follow the cloud computer and approve password-manager access. Eligible US Plus and Pro users can also use Wallet purchases, with explicit review of each purchase. These controls make delegated work easier to inspect.\n\nThe accompanying system card reports OpenAI’s own safety evaluations, not proof that unintended actions cannot occur. Giving a dot its own email address and meeting attendance are described as coming soon, not available features.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-02"
@@ -1418,15 +1817,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "3e5402f2719db1a8f72020388c046366268874225ffd9b095cac9842ab1c9a0b"
     },
     {
       "id": "c262a2050523",
       "slug": "claude-code-adds-folder-specific-review-rules-c262a205",
-      "title": "Claude Code adds folder-specific review rules",
+      "title": "Claude Code 2.1.334: folder-specific REVIEW.md rules and worktree fixes",
       "dateNote": "Dec 1, 2026.",
-      "summary": "REVIEW.md files can apply more specific guidance to changed folders.",
-      "body": "Key insight: REVIEW.md files can apply more specific guidance to changed folders. Version 2.1.334 extends root review guidance with REVIEW.md files above changed files. It also adds an Auto-compact window setting, model search when more than 25 models are available, and Windows Arm desktop support. Worktree fixes address lost unpushed commits on resume and commands using the wrong branch. Folder rules help large repositories give reviewers relevant local instructions; the worktree fixes protect ongoing work. These are changes in the published release, not inferred from its version number",
+      "summary": "Claude Code 2.1.334 extends review guidance to changed folders and fixes worktree problems that could affect unpushed work.",
+      "body": "Claude Code 2.1.334 adds folder-specific code-review guidance through REVIEW.md files above changed files, extending the existing root review instructions. This lets large repositories supply more relevant local review rules.\n\nThe release also adds an Auto-compact window setting, model search when more than 25 models are available, and Windows Arm desktop support. Worktree fixes address lost unpushed commits on resume and commands that use the wrong branch.\n\nThese are documented changes in the published release. The review rules help tailor feedback, while the worktree fixes protect ongoing work.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-02"
@@ -1454,15 +1854,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "0b1dd59494757f3c70624e7f2870308375a9dddbd0dcbc93289bde418372929e"
     },
     {
       "id": "b836084beaa5",
       "slug": "cohereworld-trains-world-models-for-consistent-revisits-b836084b",
-      "title": "CohereWorld trains world models for consistent revisits",
+      "title": "CohereWorld research: making AI world models consistent across scene revisits",
       "dateNote": "Submitted Dec 1, 2026.",
-      "summary": "Training rewards consistency across actions and later returns to a scene.",
-      "body": "Key insight: Training rewards consistency across actions and later returns to a scene. CohereWorld applies reinforcement-learning post-training to cross-action branches and long-horizon revisits. Its feedback checks semantic and geometric consistency rather than only the appearance of individual frames. The authors also introduce CohereBench and CohereData and report improved consistency. Rewards operate during training, not as an added inference-time checker. This is relevant to interactive environments where an agent must return to a stable scene. Better visual consistency is not proof of physical correctness or reliable real-world simulation. Preprint",
+      "summary": "CohereWorld uses reinforcement-learning post-training to improve semantic and geometric consistency when generated worlds branch or revisit a scene.",
+      "body": "CohereWorld is a research approach to keeping generated world models consistent across actions and later visits to the same scene. It uses reinforcement-learning post-training on cross-action branches and long-horizon revisits.\n\nFeedback checks semantic and geometric consistency rather than only how individual frames look. The authors introduce CohereBench and CohereData and report improved consistency. The rewards operate during training, not through an extra inference-time checker.\n\nThe work is relevant to interactive environments where an agent needs a stable scene to return to. Better visual consistency does not establish physical correctness or reliable real-world simulation. This is a preprint.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-02"
@@ -1486,15 +1887,16 @@
           "other-labs"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "548b6a6e9422398a62545368eaa5656764b89d1f31d052447587960408da51fd"
     },
     {
       "id": "a7fac4d813fa",
       "slug": "freehand-let-agents-choose-their-working-method-a7fac4d8",
-      "title": "Freehand: let agents choose their working method",
+      "title": "Microsoft Freehand: the open-source AI agent harness explained",
       "dateNote": "Submitted Dec 1, 2026.",
-      "summary": "A minimal environment can outperform prescribed agent workflows in the tested settings.",
-      "body": "Key insight: A minimal environment can outperform prescribed agent workflows in the tested settings. Freehand gives an agent a shell, its own memory and a resource meter, leaving it to choose the workflow. Across five domains, three frontier model families and 11 settings, the authors report an average 5.1-point gain and 49% lower cost against first-party harnesses. These are paper results under specific workloads, not measured savings for this digest. First-party harnesses win again with lower-tier models. The finding matters because workflow complexity can constrain capable models, but the result does not justify removing structure from every agent. Preprint; independently peer-reviewed status not verified",
+      "summary": "Microsoft Freehand gives an AI agent a shell, self-managed memory and a resource meter, leaving workflow decisions to the model.",
+      "body": "Microsoft Freehand is an open-source AI agent harness that gives the model a shell, self-managed memory and a resource meter. Instead of prescribing a workflow, it lets the agent choose how to complete the task.\n\nAcross five domains, three frontier model families and 11 settings, the authors report an average 5.1-point gain and 49% lower cost against first-party harnesses. These are paper results under specific workloads, not measured savings for this digest.\n\nFirst-party harnesses performed better again with lower-tier models. The results suggest that fixed workflows can constrain capable models, but do not justify removing structure from every agent. The paper is a preprint; independently peer-reviewed status has not been verified. The original Microsoft repository is linked below.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-02"
@@ -1523,15 +1925,16 @@
           "microsoft"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "60fab59c1566670738fdf4664f282a1d4b30f2e0cd45421d80915f7fac8992c3"
     },
     {
       "id": "983199040e0e",
       "slug": "claude-adds-managed-agents-and-on-premises-aws-options-98319904",
-      "title": "Claude adds managed agents and on-premises AWS options",
+      "title": "Claude Managed Agents on Amazon Bedrock and on-premises AWS inference",
       "dateNote": "Dec 2, 2026.",
-      "summary": "Bedrock gets a managed agent preview; dedicated inference gains an on-premises route.",
-      "body": "Key insight: Bedrock gets a managed agent preview; dedicated inference gains an on-premises route. Claude Managed Agents for Amazon Bedrock is in public preview. AWS operates the agent harness, while tools run in the customer’s AWS account through AgentCore Runtime. Prompts, outputs, memory and history stay within AWS. Separately, AWS AI Factories offers dedicated Claude inference in approved customer data centers: customers supply space, power and cooling, and AWS operates the infrastructure. Access and models depend on geography and account arrangements. These options reduce infrastructure work and add deployment choices. Enterprise Frontier Safeguards is a public beta; it does not currently cover Managed Agents sessions",
+      "summary": "Anthropic adds a Bedrock managed-agent preview and dedicated Claude inference through AWS AI Factories, with access and safeguard limits.",
+      "body": "Claude Managed Agents for Amazon Bedrock is in public preview. AWS operates the agent harness, while tools run in the customer’s AWS account through AgentCore Runtime. Prompts, outputs, memory and history stay within AWS.\n\nSeparately, AWS AI Factories offers dedicated Claude inference in approved customer data centers. Customers provide space, power and cooling; AWS operates the infrastructure. Available models and access depend on geography and account arrangements.\n\nThe offerings add deployment choices and reduce infrastructure work. Enterprise Frontier Safeguards is a public beta and does not currently cover Managed Agents sessions.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-02"
@@ -1565,15 +1968,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "ae56b929db19a90f1e7be8b5fb84cdd9893e028cfdb9086331437d1029a1d755"
     },
     {
       "id": "94d53782b95e",
       "slug": "openembed-releases-a-reproducible-embedding-stack-94d53782",
-      "title": "OpenEmbed releases a reproducible embedding stack",
+      "title": "OpenEmbed multimodal embeddings: models, training data and reproducibility",
       "dateNote": "Submitted Dec 1, 2026.",
-      "summary": "Weights, post-training data and recipes support testing multimodal retrieval.",
-      "body": "Key insight: Weights, post-training data and recipes support testing multimodal retrieval. OpenEmbed spans 0.8B–9B Qwen3.5-based models, with 51 million curated pairs from 122 datasets. Training combines contrastive learning and decoupled distillation. The authors release weights, post-training data, recipes and code. They report strong image and document results on MMEB-V2; these benchmark scores do not guarantee superiority on every retrieval task. The main practical value is a more inspectable stack for teams that need to reproduce or adapt embeddings. The release does not imply that all foundation-model pretraining data are open. Preprint",
+      "summary": "OpenEmbed releases Qwen3.5-based embedding models, post-training data and recipes for evaluating and adapting multimodal retrieval.",
+      "body": "OpenEmbed is a multimodal embedding research release spanning 0.8B–9B Qwen3.5-based models. Its post-training uses 51 million curated pairs from 122 datasets, combining contrastive learning with decoupled distillation.\n\nThe authors release weights, post-training data, training recipes and code. They report strong image and document results on MMEB-V2, making the stack useful for teams that need to reproduce or adapt embedding models.\n\nBenchmark scores do not guarantee superiority on every retrieval task. The release also does not imply that all foundation-model pretraining data are open. This is a preprint.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-02"
@@ -1598,15 +2002,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "020d5307b26478e8a1b82cdea342fcd04c247ee8cf56314133b6c46bdd39e35c"
     },
     {
       "id": "89be1aa0e8c3",
       "slug": "cellgemma-links-virtual-cell-predictions-to-lab-tests-89be1aa0",
-      "title": "CellGemma links virtual cell predictions to lab tests",
+      "title": "Google CellGemma: AI cell-response predictions tested in the laboratory",
       "dateNote": "Dec 1, 2026.",
-      "summary": "Google releases a cell-response model and a prospective lab demonstration.",
-      "body": "Key insight: Google releases a cell-response model and a prospective lab demonstration. CellGemma predicts how cells respond to interventions. Google reports pretraining on 564 million cells, then fine-tuning across perturbation datasets. In prospective tests, selected compounds increased GPNMB expression in thyroid cancer cell lines and improved CAR-T cell killing in co-culture. Results varied by cell line. This matters because model suggestions were tested in a laboratory rather than only scored on held-out data. The released weights and technical report support further work. This is a preprint and cell-line proof of concept, not evidence of an effective treatment in patients",
+      "summary": "Google CellGemma predicts cellular responses to interventions, with prospective cell-line experiments that do not establish patient treatment benefits.",
+      "body": "Google CellGemma is a cell-response model that predicts how cells react to interventions. Google reports pretraining on 564 million cells and fine-tuning across perturbation datasets.\n\nIn prospective laboratory tests, selected compounds increased GPNMB expression in thyroid cancer cell lines and improved CAR-T cell killing in co-culture. Results varied by cell line. Testing model suggestions in a laboratory adds evidence beyond held-out prediction scores.\n\nReleased weights and a technical report support further research. The work remains a preprint and a cell-line proof of concept, not evidence of an effective treatment in patients.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-02"
@@ -1638,15 +2043,16 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "444a6781fb5f6b611c9aaef46a7b1a5419eaf6fd790509fb026178286186d45e"
     },
     {
       "id": "85b89900469f",
       "slug": "codex-shared-mcp-connections-and-blocking-checks-85b89900",
-      "title": "Codex: shared MCP connections and blocking checks",
+      "title": "OpenAI Codex 0.173.0: shared MCP connections and blocking tool hooks",
       "dateNote": "Dec 1–2, 2026.",
-      "summary": "Stable 0.173.0 improves integrations; cloud CLI changes remain alpha.",
-      "body": "Key insight: Stable 0.173.0 improves integrations; cloud CLI changes remain alpha. Stable 0.173.0, published December 1 at 18:16 PST, enables MCP connection sharing by default. Supported synchronous command and MCP hooks can opt into onFailure: block, so a failed PreToolUse check prevents the tool from running. Administrators can disable daemon updates; active threads pick up approval-policy changes after configuration reloads. These changes improve connection reuse and policy control. Separately, 0.175 alpha builds introduce --cloud for agents and resume, while removing the old codex cloud and codex apply commands. Those CLI changes are prerelease behavior, not stable 0.173.0 features",
+      "summary": "Codex 0.173.0 enables MCP connection sharing and opt-in blocking checks; separate Cloud CLI changes remain in alpha.",
+      "body": "OpenAI Codex 0.173.0, published December 1 at 18:16 PST, enables MCP connection sharing by default. Supported synchronous command and MCP hooks can opt into blocking on failure, allowing a failed PreToolUse check to prevent a tool from running.\n\nAdministrators can disable daemon updates. Active threads pick up approval-policy changes after configuration reloads. The stable changes support connection reuse and policy control.\n\nSeparately, 0.175 alpha builds introduce --cloud for agents and resume while removing the older codex cloud and codex apply commands. Those CLI changes are prerelease behavior, not stable 0.173.0 features.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-02"
@@ -1678,15 +2084,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "1491451f2433758ffb8fa34e596c4ab13806ddb2887250e2d1ef494d0cc85eeb"
     },
     {
       "id": "6af060be6e79",
       "slug": "evalopt-improve-judges-with-human-disagreements-6af060be",
-      "title": "EvalOpt: improve judges with human disagreements",
+      "title": "EvalOpt research: improving LLM judges with human preference feedback",
       "dateNote": "Submitted Dec 1, 2026.",
-      "summary": "Evaluator prompts evolve toward human preferences while model weights stay fixed.",
-      "body": "Key insight: Evaluator prompts evolve toward human preferences while model weights stay fixed. EvalOpt uses human pairwise preferences, mines disagreements and keeps candidate evaluators that improve validation performance. Across 19 domains, the authors report 69.6% accuracy on held-out decisive pairs: 5.5 percentage points above GEPA under matched feedback-search budgets and 8 points above the seed evaluator. This matters for teams using automated judges: a general-purpose judge can miss context-specific human standards. The results apply to the tested preference datasets and do not establish a universal evaluator. Preprint",
+      "summary": "EvalOpt optimizes evaluator prompts using human pairwise preferences and disagreements, without changing model weights.",
+      "body": "EvalOpt is a method for adapting LLM judges to human evaluation standards. It uses pairwise preferences, mines cases where evaluators disagree with people, and retains candidate prompts that improve validation performance. Model weights stay fixed.\n\nAcross 19 domains, the authors report 69.6% accuracy on held-out decisive pairs. This is 5.5 percentage points above GEPA under matched feedback-search budgets and 8 points above the seed evaluator.\n\nThe work addresses a practical problem with general-purpose judges: they can miss context-specific human standards. The results apply to the tested preference datasets, not a universal evaluator. This is a preprint.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-02"
@@ -1710,15 +2117,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "c42de6bb9356692ef15d6c5c773348f46200fe40ffc25992dd16445ca891ff8a"
     },
     {
       "id": "5f29699042c4",
       "slug": "anthropic-studies-wellbeing-among-claude-users-5f296990",
-      "title": "Anthropic studies wellbeing among Claude users",
+      "title": "Anthropic Claude wellbeing study: AI usage, user attitudes and study limits",
       "dateNote": "Dec 2, 2026.",
-      "summary": "How users felt about AI use mattered more than usage volume in this sample.",
-      "body": "Key insight: How users felt about AI use mattered more than usage volume in this sample. The observational study surveyed about 2,000 Claude users, with 624 completing a six-month follow-up. More intentional, positive relationships with AI were associated with better wellbeing. Claude usage volume had little association with wellbeing. Average self-reported capabilities declined slightly, with a larger decline among younger adults; changes in Claude use did not explain that decline. The sample was self-selected and paid, and lacked a non-Claude control group. These associations do not establish that AI caused either benefits or harms. The report suggests examining patterns and feelings of use, not only time spent",
+      "summary": "An observational study of Claude users links wellbeing more strongly to attitudes toward AI use than to usage volume, without establishing causation.",
+      "body": "Anthropic’s wellbeing study surveyed about 2,000 Claude users, with 624 completing a six-month follow-up. More intentional and positive relationships with AI were associated with better wellbeing. Claude usage volume had little association with wellbeing in this sample.\n\nAverage self-reported capabilities declined slightly, with a larger decline among younger adults. Changes in Claude use did not explain that decline.\n\nThe sample was self-selected and paid, and there was no non-Claude control group. These associations do not establish that AI caused benefits or harms. The report suggests examining patterns and feelings of use alongside time spent, rather than treating usage volume alone as an explanation.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-02"
@@ -1746,15 +2154,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "8692f00ce9e59795d9926f16cfc94c8ccd2818526df4b93f8241a9e65662fe9d"
     },
     {
       "id": "5a2c0ff1f7d5",
       "slug": "anthropic-tests-ways-to-find-logic-bugs-5a2c0ff1",
-      "title": "Anthropic tests ways to find logic bugs",
+      "title": "Anthropic AI code review study: finding logic bugs with agents and fuzzing",
       "dateNote": "Dec 2, 2026.",
-      "summary": "Simple agentic review beat more elaborate methods on a small historical benchmark.",
-      "body": "Key insight: Simple agentic review beat more elaborate methods on a small historical benchmark. Anthropic compared code review, model-assisted fuzzing and symbolic execution on 21 historical bugs. Under the reported blind setup, agentic review found 11; the more elaborate methods found none. The team also reports newly found bugs in systems including Caliptra, macOS, eBPF and the Rust compiler. Historical bug memorization is a material limit: the report tests for this and separately examines bugs the model did not appear to know. This company technical report supports testing simple review baselines before building complex pipelines; it does not show that traditional testing tools are generally obsolete",
+      "summary": "Anthropic compares agentic code review, model-assisted fuzzing and symbolic execution on 21 historical bugs, with important memorization limits.",
+      "body": "Anthropic’s logic-bug study compares agentic code review, model-assisted fuzzing and symbolic execution. In a reported blind test on 21 historical bugs, agentic review found 11 while the more elaborate methods found none.\n\nThe team also reports new bugs in systems including Caliptra, macOS, eBPF and the Rust compiler. Historical-bug memorization is a material limitation: the report tests for it and separately examines bugs the model did not appear to know.\n\nThis company technical report supports testing a simple review baseline before building a complex pipeline. It does not establish that traditional testing tools are generally obsolete.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-02"
@@ -1779,15 +2188,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "0e68d8536e357be5ff530f074366f171166f7afba80366d59baafee574832069"
     },
     {
       "id": "4b86da9095a7",
       "slug": "salesforce-plugin-expands-to-marketing-and-revenue-work-4b86da90",
-      "title": "Salesforce plugin expands to marketing and revenue work",
+      "title": "ChatGPT Salesforce plugin beta: Marketing Cloud and Revenue Cloud workflows",
       "dateNote": "Dec 2, 2026.",
-      "summary": "A beta connects more Salesforce workflows to ChatGPT and dots.",
-      "body": "Key insight: A beta connects more Salesforce workflows to ChatGPT and dots. The expanded plugin adds Marketing Cloud and Revenue Cloud workflows alongside Sales Cloud. Examples include preparing campaigns, reviewing pipeline and preparing quotes through existing approval processes. Business and Enterprise administrators must enable access and write capabilities. Connected Salesforce permissions and business rules apply, and users review record updates on screen. This can reduce manual transfers between customer records and planning work. Future Slack and government offerings in the partnership announcement are not treated here as available features",
+      "summary": "The Salesforce plugin beta expands ChatGPT and Dots workflows, with administrator enablement, existing permissions and approval controls.",
+      "body": "The Salesforce plugin beta expands workflows available through ChatGPT and Dots. Marketing Cloud and Revenue Cloud join Sales Cloud, supporting tasks such as preparing campaigns, reviewing pipeline and preparing quotes through existing approval processes.\n\nBusiness and Enterprise administrators must enable access and write capabilities. Connected Salesforce permissions and business rules still apply, and users review record updates on screen.\n\nThe integration can reduce manual transfers between customer records and planning work. Future Slack and government offerings described in the wider partnership announcement are not treated as available features.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-02"
@@ -1811,15 +2221,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "a7e7e147acbf84b3f667a2b569db4354b46d11eb77b443768ef435c3499c36e5"
     },
     {
       "id": "3e607ab693d9",
       "slug": "openai-measures-growing-demand-for-reasoning-models-3e607ab6",
-      "title": "OpenAI measures growing demand for reasoning models",
+      "title": "OpenAI ChatGPT business usage report: rising demand for reasoning models",
       "dateNote": "Dec 2, 2026.",
-      "summary": "Business users increased reasoning-model requests faster than overall requests.",
-      "body": "Key insight: Business users increased reasoning-model requests faster than overall requests. Across the reported April 20–November 22 period, weekly large-reasoning requests per active ChatGPT business user rose 3.5 times, versus 1.4 times for requests across all models. Technical departments showed stronger use. OpenAI also reports an association between capability improvements and usage growth across departments. The denominator is active Business and Enterprise users in this study, not all ChatGPT users or the API. This is descriptive company research: it signals changing demand but does not establish a causal productivity gain",
+      "summary": "OpenAI reports faster growth in reasoning-model requests than overall requests among active ChatGPT Business and Enterprise users.",
+      "body": "OpenAI’s business-usage report finds rising demand for reasoning models among active ChatGPT Business and Enterprise users. During the reported April 20–November 22 period, weekly large-reasoning requests per active user rose 3.5 times, compared with 1.4 times for requests across all models.\n\nTechnical departments showed stronger use. OpenAI also reports an association between capability improvements and usage growth across departments.\n\nThe denominator is active Business and Enterprise users in this study, not all ChatGPT users or API customers. This is descriptive company research about changing demand; it does not establish a causal productivity gain.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-02"
@@ -1843,15 +2254,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "bdb4912f090ef8399f9c612ba1f42683df398d95e309a7befd8f2e19cc5e4c76"
     },
     {
       "id": "10a7f9fd9002",
       "slug": "deepmind-releases-scientific-literature-workflows-10a7f9fd",
-      "title": "DeepMind releases scientific literature workflows",
+      "title": "Google DeepMind Antigravity: scientific dataset curation and citation checking",
       "dateNote": "Dec 1, 2026.",
-      "summary": "Dataset curation and citation checking get inspectable, source-linked workflows.",
-      "body": "Key insight: Dataset curation and citation checking get inspectable, source-linked workflows. The Antigravity workflows help define a dataset schema, extract evidence from papers and supplements, and check whether citations exist and support a claim. The dataset report covers 12 benchmarks and 1,036 papers. Reported extraction performance remains imperfect: for example, Carbon reached F1 0.65. These tools can reduce repetitive literature work while preserving evidence for human review; they do not replace checking uncertain extractions. The announcement is December 1. The dataset technical report is dated December 1; the citation-checking report is dated November 30. These are technical reports, with peer review not verified",
+      "summary": "DeepMind’s Antigravity workflows support source-linked evidence extraction and citation checks, with imperfect results that still need review.",
+      "body": "Google DeepMind’s Antigravity workflows help researchers curate scientific datasets and check citations. They can define a dataset schema, extract evidence from papers and supplements, and assess whether citations exist and support a claim.\n\nThe dataset report covers 12 benchmarks and 1,036 papers. Extraction remains imperfect: Carbon reached F1 0.65 in the reported results. These workflows can reduce repetitive literature work while preserving evidence for human review, but uncertain extractions still need checking.\n\nThe announcement and dataset technical report are dated December 1. The citation-checking report is dated November 30. These are technical reports with peer review not verified.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-02"
@@ -1884,15 +2296,58 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "26381e6250269e6b7816fa5f7e2177483a9d9bed1defd41690417d77cf44e91a"
+    },
+    {
+      "id": "06a4ed644b1e",
+      "slug": "nvidia-subpoenaed-as-a-witness-in-chip-smuggling-probe-06a4ed64",
+      "title": "NVIDIA chip-smuggling investigation: DOJ subpoena names company as witness",
+      "dateNote": "Dec 2, 2026.",
+      "summary": "ABC reports that NVIDIA was subpoenaed as a witness in an alleged chip-smuggling investigation, not identified as a target.",
+      "body": "ABC reports that the US Justice Department subpoenaed NVIDIA in an investigation involving alleged chip smuggling to China. The reporting identifies the company as a witness, not a subject or target. NVIDIA says it cooperates with government requests.\n\nThe story concerns chip distribution and export-control enforcement. A subpoena does not establish wrongdoing by NVIDIA, and allegations in an investigation remain distinct from adjudicated facts.\n\nStockduty listed the report December 2 at 11:07 PST. The original article’s precise initial publication time was not independently confirmed. The reporting and Stockduty discovery feed are linked below.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-02"
+      ],
+      "sources": [
+        {
+          "label": "ABC reporting",
+          "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.26,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "nvidia",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.84,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "nvidia"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "5dd44a07625bbbfa85e186837b8a5cae405733550c13463c3badf5f23dc01d53"
     },
     {
       "id": "fec0f3c0eb11",
       "slug": "skill-venus-searches-as-agent-needs-change-fec0f3c0",
-      "title": "Skill-Venus searches as agent needs change",
+      "title": "Skill-Venus AI agent research: finding relevant skills during a task",
       "dateNote": "SUBMITTED NOV 27 · DATED CATCH-UP.",
-      "summary": "A search meta-skill retrieves capabilities during execution, rather than only from the first prompt.",
-      "body": "Key insight: A search meta-skill retrieves capabilities during execution, rather than only from the first prompt. Skill-Venus lets an agent query for skills at its current step, inspect candidates, load one and search again as needs change. A synthesis pipeline supplies nearly 100,000 executable tasks; trajectory-based relevance, adoption and utility signals train the retriever. Across three agent models, the authors report 6.3% higher average task scores and 26.4% fewer search calls than their corresponding baselines. Why it matters: skill retrieval can respond to emerging work instead of assuming the first request predicts every need. Results remain benchmark-specific, and retrieved skills still require trust controls. Submitted November 27; on the December 1 HF list. Preprint",
+      "summary": "Skill-Venus retrieves and loads skills as an agent’s needs change, rather than relying only on the initial request.",
+      "body": "Skill-Venus is an AI-agent skill-retrieval method that searches during task execution. An agent can query for capabilities at its current step, inspect candidates, load a skill and search again as needs change.\n\nA synthesis pipeline supplies nearly 100,000 executable tasks. Trajectory-based relevance, adoption and utility signals train the retriever. Across three agent models, the authors report 6.3% higher average task scores and 26.4% fewer search calls than their corresponding baselines.\n\nThe approach addresses needs that emerge after the first prompt. Results remain benchmark-specific, and retrieved skills still require trust controls. The preprint was submitted November 27 and appeared on the December 1 Hugging Face list.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-01"
@@ -1920,15 +2375,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "239d23b8375d370ec33075fc207f184abeba717edba50bd0aeb088c638276cc9"
     },
     {
       "id": "edf6b6311390",
       "slug": "semantic-forcing-plans-streaming-video-edf6b631",
-      "title": "Semantic Forcing plans streaming video",
+      "title": "Semantic Forcing research: streaming AI video with a language-model planner",
       "dateNote": "SUBMITTED NOV 30 · PREPRINT.",
-      "summary": "A language-model planner and diffusion renderer separate semantic evolution from video synthesis.",
-      "body": "Key insight: A language-model planner and diffusion renderer separate semantic evolution from video synthesis. Semantic Forcing uses an autoregressive planner to produce visual semantic tokens as instructions arrive. A causal diffusion renderer generates chunks, with memory retrieval for longer consistency. The authors also introduce EventVid: 2.5 million single-event and 245,000 multi-event videos. Why it matters: explicit planning may help interactive video handle transitions and avoid repetitive actions. The authors report better coherence and instruction following, but independent replication and performance outside the tested tasks remain open. Submitted November 30 at 18:59 UTC; listed on HF December 1. Preprint",
+      "summary": "Semantic Forcing separates planning from video rendering and introduces EventVid, a dataset of single-event and multi-event videos.",
+      "body": "Semantic Forcing is a research approach to streaming video generation that separates a language-model planner from a diffusion renderer. An autoregressive planner produces visual semantic tokens as instructions arrive. A causal diffusion renderer generates video chunks, with memory retrieval for longer consistency.\n\nThe authors also introduce EventVid, containing 2.5 million single-event videos and 245,000 multi-event videos. They report better coherence and instruction following, suggesting explicit planning could help interactive video handle transitions and avoid repetitive actions.\n\nIndependent replication and performance beyond the tested tasks remain open. The preprint was submitted November 30 at 18:59 UTC and listed on Hugging Face December 1.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-01"
@@ -1956,15 +2412,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "3bc899edfd910465716031369f1be58e4df653307ac88a3c1ac8004ac7a46e86"
     },
     {
       "id": "edd189181f7d",
       "slug": "looptitan-tests-what-looping-really-adds-edd18918",
-      "title": "LoopTitan tests what looping really adds",
+      "title": "LoopTitan MoE research: does reusing model layers improve performance?",
       "dateNote": "SUBMITTED NOV 25 · DATED CATCH-UP.",
-      "summary": "Matched controls attribute most gains to network shape, optimizer and compute.",
-      "body": "Key insight: Matched controls attribute most gains to network shape, optimizer and compute. LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts? separates weight reuse from network shape and residual scaling. At matched budgets, the authors find a non-revisit control retains the tested looping recipe’s gains. Under Muon, a deeper ordinary MoE captures 90.2% of the gain from an extra visit in their added-compute comparison. They release 17 models and public experiment records. Why it matters: stronger controls can prevent an architectural claim from taking credit for optimizer or compute changes. This is a Phase 1 preprint with tested recipes, not proof that recurrence never helps. Submitted November 25; newly selected through December 1 discovery",
+      "summary": "LoopTitan tests whether looping gains come from parameter reuse or from network shape, optimization and additional computation.",
+      "body": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts? tests the value of reusing model layers against matched controls. It separates weight reuse from network shape and residual scaling.\n\nAt matched budgets, a non-revisit control retains the gains of the tested looping recipe. Under Muon, a deeper ordinary MoE captures 90.2% of the gain from an extra visit in the added-compute comparison. The authors release 17 models and public experiment records.\n\nThe study shows why architecture claims need strong controls for optimization and compute. This Phase 1 preprint evaluates specific recipes; it does not prove that recurrence never helps. It was submitted November 25 and newly selected through December 1 discovery.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-01"
@@ -1993,15 +2450,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "ad907d69bde0cccfdf237e60543cab22f950c0c6a8f154ee6a9601b96bfef296"
     },
     {
       "id": "de1b1fbc0b99",
       "slug": "chatgpt-adds-live-event-discovery-de1b1fbc",
-      "title": "ChatGPT adds live-event discovery",
+      "title": "ChatGPT live event search: concerts, sports and ticket-provider links",
       "dateNote": "NOV 30 · GRADUAL US ROLLOUT.",
-      "summary": "Search concerts, sports, comedy and theater, then follow the provider’s ticket link.",
-      "body": "Key insight: Search concerts, sports, comedy and theater, then follow the provider’s ticket link. ChatGPT’s November 30 release notes add live-event search by city or venue, event details and links to ticket providers. The feature is rolling out gradually in the United States to free and paid users, excluding Teams, Business and Enterprise. Why it matters: users can find and compare events in the chat. A result or ticket link does not reserve a ticket; checkout happens with the provider",
+      "summary": "ChatGPT is rolling out live event discovery in the United States, with city or venue search and links to ticket providers.",
+      "body": "ChatGPT’s live event search helps users find concerts, sports, comedy and theater by city or venue. Results include event details and links to ticket providers.\n\nThe November 30 release notes describe a gradual US rollout to free and paid users, excluding Teams, Business and Enterprise. Users can find and compare events inside the chat.\n\nA search result or ticket link does not reserve a ticket. Checkout takes place with the provider, and rollout does not establish access for every account.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-01"
@@ -2026,15 +2484,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "8d91d4bc9d034a14f778adcb312e36a67bb4890e4bc8b73ea3b487364b64db7e"
     },
     {
       "id": "cc952030c3e6",
       "slug": "genfocal-sharpens-regional-climate-risk-cc952030",
-      "title": "GenFocal sharpens regional climate risk",
+      "title": "Google GenFocal: AI climate downscaling and regional weather risk",
       "dateNote": "NOV 30 ANNOUNCEMENT · SEP 28 PAPER.",
-      "summary": "Unpaired generative modeling turns coarse climate simulations into local weather sequences.",
-      "body": "Key insight: Unpaired generative modeling turns coarse climate simulations into local weather sequences. Google Research’s November 30 announcement presents GenFocal and open-source code. A rectified-flow stage aligns unpaired climate statistics; a diffusion stage generates roughly 25-km, two-hourly regional weather, preserving multi-day and cross-variable patterns. Google reports better heat/humidity risk estimates than statistical baselines in historical tests. Why it matters: infrastructure planners need probabilities of local extremes, not only global-average warming. These are modeled risk distributions, not forecasts of a specific storm on a specific date. The linked peer-reviewed Nature Machine Intelligence paper was published September 28; the new event is the announcement and code release, not first publication",
+      "summary": "Google GenFocal turns coarse climate simulations into regional weather sequences for estimating local extremes, with open-source code.",
+      "body": "Google GenFocal is a generative approach to climate downscaling. A rectified-flow stage aligns unpaired climate statistics, and a diffusion stage generates regional weather at roughly 25-kilometer resolution every two hours while preserving multi-day and cross-variable patterns.\n\nGoogle reports better heat and humidity risk estimates than statistical baselines in historical tests. The work is relevant to infrastructure planning that needs probabilities of local extremes, rather than only global-average warming. Outputs are modeled risk distributions, not forecasts of a particular storm on a particular date.\n\nGoogle Research announced the method and open-source code November 30. The peer-reviewed Nature Machine Intelligence paper was published September 28; the new event is the announcement and code release.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-01"
@@ -2066,15 +2525,16 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "8f04d6f59d3d40765f151d34648f574a6fa4e47785639ecaaf9a9d5c6d4192b9"
     },
     {
       "id": "c65fb1e9ccf8",
       "slug": "openai-expands-cyber-tools-on-bedrock-c65fb1e9",
-      "title": "OpenAI expands cyber tools on Bedrock",
+      "title": "OpenAI on AWS Bedrock: Daybreak cyber access and Managed Agents preview",
       "dateNote": "DEC 1 · ELIGIBLE AWS CUSTOMERS.",
-      "summary": "Eligible teams gain Daybreak access; Managed Agents is preview and GPT-6.2 Cyber is still coming.",
-      "body": "Key insight: Eligible teams gain Daybreak access; Managed Agents is preview and GPT-6.2 Cyber is still coming. OpenAI’s AWS announcement adds eligible-customer access to GPT-6 Cyber through Daybreak Red and GPT-6 Sol/Luna through Daybreak Blue. Bedrock Managed Agents for OpenAI is in public preview for longer tasks that retain context. The planned AWS Continuum–Daybreak workflow will bring evidence about exploitable vulnerabilities and proposed patches into Codex for review and testing. Why it matters: security teams can connect discovery, prioritization and remediation in their AWS environment. GPT-6.2 Cyber is coming soon, not available in this announcement. Eligible essential-services customers can receive $50,000 in AWS credits, within a $25 million program, expiring March 31, 2027. Eligibility and access controls apply",
+      "summary": "OpenAI’s AWS update expands eligible-customer cyber access and previews managed agents; GPT-6.2 Cyber remains coming soon.",
+      "body": "OpenAI’s AWS announcement adds eligible-customer access to GPT-6 Cyber through Daybreak Red and GPT-6 Sol/Luna through Daybreak Blue. Bedrock Managed Agents for OpenAI is in public preview for longer tasks that retain context.\n\nA planned AWS Continuum–Daybreak workflow would bring evidence about exploitable vulnerabilities and proposed patches into Codex for review and testing. It is a planned connection between discovery, prioritization and remediation, not an already available feature. GPT-6.2 Cyber is also described as coming soon.\n\nEligible essential-services customers can receive $50,000 in AWS credits within a $25 million program, with credits expiring March 31, 2027. Eligibility and access controls apply.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-01"
@@ -2098,15 +2558,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "556b627519dae11512bff09c5d0e8fd867f950a65c810ba491a4e4c92d12987e"
     },
     {
       "id": "bb2d329a3cf5",
       "slug": "envopt-closes-the-training-data-loop-bb2d329a",
-      "title": "EnvOpt closes the training-data loop",
+      "title": "EnvOpt research: building training environments for AI agent post-training",
       "dateNote": "SUBMITTED NOV 30 · PREPRINT.",
-      "summary": "Training targets stay linked to observed failures, executable environments and learning outcomes.",
-      "body": "Key insight: Training targets stay linked to observed failures, executable environments and learning outcomes. EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training organizes recurring behavior into a traceable map, builds environments tied to training targets and refines context with accumulated feedback. The authors report improvements on tau²-Bench, BFCL-v4 and AppWorld, while their vanilla environment-generation agent shows no consistent improvement trend. Why it matters: generating more tasks is useful only if the tasks faithfully train the behavior that needs work. These are benchmark results for a proposed data-improvement framework, not evidence of unrestricted recursive self-improvement. Submitted November 30 at 18:59 UTC. Preprint",
+      "summary": "EnvOpt connects observed agent failures with executable training environments and evaluates whether those environments improve learning.",
+      "body": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training is a framework for improving agent training environments. It organizes recurring behavior into a traceable map, builds environments linked to training targets and refines context using accumulated feedback.\n\nThe authors report improvements on tau²-Bench, BFCL-v4 and AppWorld. Their vanilla environment-generation agent shows no consistent improvement trend. The distinction matters because producing more tasks is useful only when those tasks faithfully train the behavior that needs work.\n\nThese are benchmark results for a proposed data-improvement framework, not evidence of unrestricted recursive self-improvement. The preprint was submitted November 30 at 18:59 UTC.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-01"
@@ -2131,15 +2592,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "ae43783701423b9855557eeb5ddc128c3d826867ff5185e2ebff559eaa7c0e61"
     },
     {
       "id": "a90b6bc613b8",
       "slug": "muon-s-advantage-gets-a-scoped-explanation-a90b6bc6",
-      "title": "Muon’s advantage gets a scoped explanation",
+      "title": "Muon optimizer research: when matrix geometry can beat SGD",
       "dateNote": "SUBMITTED NOV 30 · PREPRINT.",
-      "summary": "Matrix-aware assumptions expose speedups that ordinary Euclidean analysis cannot show.",
-      "body": "Key insight: Matrix-aware assumptions expose speedups that ordinary Euclidean analysis cannot show. When and Why Muon Wins proves complexity separations from SGD and momentum SGD under an operator-norm matrix-optimization formulation. The predicted advantage depends on matrix dimension and how gradient noise concentrates spectrally. The authors test CNNs and language models up to 7B parameters. Why it matters: it offers a reason to examine optimizer geometry and layer-specific noise when choosing a training method. The theorem’s assumptions and stationarity measure matter; it is not a universal wall-clock speedup guarantee for every network or optimizer comparison. Submitted November 30 at 18:59 UTC. Preprint",
+      "summary": "When and Why Muon Wins analyzes optimizer advantages under specific matrix-optimization assumptions, with tests up to 7B parameters.",
+      "body": "When and Why Muon Wins studies why the Muon optimizer can outperform SGD and momentum SGD under an operator-norm matrix-optimization formulation. The predicted advantage depends on matrix dimension and the spectral concentration of gradient noise.\n\nThe authors test CNNs and language models up to 7B parameters. Their analysis offers a reason to examine optimizer geometry and layer-specific noise when choosing a training method.\n\nThe theorem’s assumptions and stationarity measure are important. It does not guarantee a universal wall-clock speedup for every network or optimizer comparison. The preprint was submitted November 30 at 18:59 UTC.",
       "section": "Papers",
       "coveredDates": [
         "2026-12-01"
@@ -2163,15 +2625,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "21b804e5131f15b34342bf56c221579b414c3b6789ac98fbc10cd3eaa7b4aa3b"
     },
     {
       "id": "a24dadb9c38f",
       "slug": "codex-alpha-improves-status-and-task-discovery-a24dadb9",
-      "title": "Codex alpha improves status and task discovery",
+      "title": "OpenAI Codex alpha: live status dashboard and local/cloud task discovery",
       "dateNote": "NOV 30–DEC 1 · CODEX ALPHA BUILDS.",
-      "summary": "A live status dialog and broader agents overview are verified in the alpha comparison.",
-      "body": "Key insight: A live status dialog and broader agents overview are verified in the alpha comparison. The official alpha.9-to-alpha.14 comparison contains a scrollable /status dialog with Overview, Configuration and Session tabs, live usage updates, copy controls and a usage-settings link. The agents overview now refreshes connected local and cloud backends, with Show more paging each backend. Eligible terminal onboarding offers Vertex AI without an opt-in setup flag; a separate fix selects the correct Bedrock Runtime provider. Why it matters: users can find cloud work and inspect current settings more easily. These are prerelease changes, not a new stable rollout. Alpha.10–14 and the separate alpha.4.1 backport have verified in-window publication dates. The backport batches instruction/skill filesystem checks. An Atom-only alpha.15 tag has no verified published release and is excluded. Stable 0.172.0 remains unchanged",
+      "summary": "Codex alpha adds a live status dialog, broader agent-task discovery and provider onboarding changes, without a stable rollout.",
+      "body": "OpenAI Codex alpha adds a scrollable status dialog with Overview, Configuration and Session tabs, live usage updates, copy controls and a usage-settings link. The agents overview refreshes connected local and cloud backends, with Show more paging each backend.\n\nThe alpha.9-to-alpha.14 comparison also shows Vertex AI onboarding for eligible terminal users without an opt-in setup flag, plus a fix for selecting the correct Bedrock Runtime provider. A separate alpha.4.1 backport batches instruction and skill filesystem checks.\n\nThese are prerelease changes, not a new stable rollout. Alpha.10–14 and the backport have verified in-window publication dates. An Atom-only alpha.15 tag lacked a verified published release and was excluded. Stable 0.172.0 remains unchanged.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-01"
@@ -2219,15 +2682,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "8b9c5cd93d59b48e9ca5a9948462b8a6fb18a4343c430bf4083d767b04d71df8"
     },
     {
       "id": "7c28806a3686",
       "slug": "google-details-moe-training-on-8-192-tpus-7c28806a",
-      "title": "Google details MoE training on 8,192 TPUs",
+      "title": "Google Ironwood TPUs: DeepSeek-V3 MoE training across 8,192 chips",
       "dateNote": "NOV 30 · COMPANY ENGINEERING BENCHMARK.",
-      "summary": "The report exposes software and communication bottlenecks instead of only peak chip performance.",
-      "body": "Key insight: The report exposes software and communication bottlenecks instead of only peak chip performance. Google’s Ironwood report benchmarks a fixed DeepSeek-V3 671B setup with MaxText and JAX across 2,048, 4,096 and 8,192 chips. The FSDP-plus-expert-parallel track improved throughput per chip by 56–82% during its reported optimization week through kernels, attention, quantization and memory tuning. Why it matters: large MoE training efficiency depends on communication and batch shape as well as chip speed. Its runs stop at a specified validation-loss target; the headline 1.70-minute result is not a claim of complete frontier-model pretraining in that time. Results are Google-reported engineering measurements, not an independent cross-vendor comparison",
+      "summary": "Google’s Ironwood report measures large MoE training bottlenecks and optimization gains, rather than claiming complete pretraining in minutes.",
+      "body": "Google’s Ironwood engineering report benchmarks a fixed DeepSeek-V3 671B setup with MaxText and JAX across 2,048, 4,096 and 8,192 TPU chips. It examines software and communication bottlenecks alongside chip performance.\n\nThe FSDP-plus-expert-parallel track improved throughput per chip by 56–82% during the reported optimization week through kernel, attention, quantization and memory tuning. The results show why communication and batch shape matter in large MoE training.\n\nRuns stop at a specified validation-loss target. The headline 1.70-minute result does not mean complete frontier-model pretraining took that time. These are Google-reported engineering measurements, not an independent cross-vendor comparison.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-01"
@@ -2255,15 +2719,16 @@
           "google"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "33001031310078af26b4d24bcf07a515e3a8918d68f4d9aa95d18b7bb079d49e"
     },
     {
       "id": "702653c4049f",
       "slug": "claude-projects-coordinate-parallel-threads-702653c4",
-      "title": "Claude projects coordinate parallel threads",
+      "title": "Claude Projects beta: parallel AI threads for Team and Enterprise",
       "dateNote": "NOV 30 · TEAM & ENTERPRISE BETA.",
-      "summary": "One coordinator manages multiple workstreams; owners control access and rollout.",
-      "body": "Key insight: One coordinator manages multiple workstreams; owners control access and rollout. Claude’s redesigned projects now bring a coordinator chat, parallel threads and shared project context to eligible Team and Enterprise organizations. Cloud threads keep working after you close the laptop. New projects are private to their creator; classic projects remain available and upgrades are optional. Why it matters: a migration, launch or multi-repository change can stay in one coordinated workspace. Owners can enable the beta as the setting rolls out. Eligible Team organizations start turning on by default December 9 unless disabled; Enterprise remains off until enabled. HIPAA-ready, zero-retention and several other configurations are excluded. Parallel work uses plan limits faster; prices do not change",
+      "summary": "Claude Projects adds a coordinator, shared context and parallel cloud threads, with plan, privacy and rollout restrictions.",
+      "body": "Claude Projects is adding coordinated parallel work for eligible Team and Enterprise organizations. A coordinator chat manages multiple threads with shared project context, and cloud threads can keep working after the laptop is closed.\n\nNew projects are private to their creator. Classic projects remain available, and upgrades are optional. Owners can enable the beta as it rolls out. Eligible Team organizations begin turning it on by default December 9 unless disabled; Enterprise remains off until enabled.\n\nHIPAA-ready, zero-retention and several other configurations are excluded. Parallel work uses plan limits faster, but prices do not change. The feature can keep migrations, launches or multi-repository work in one coordinated workspace.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-01"
@@ -2288,15 +2753,109 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "ab45daed2671c0f75398c5dd43cf6d6b522ffbc38647504c40c83289551e5c9a"
+    },
+    {
+      "id": "640de8a39d89",
+      "slug": "nvidia-and-cerebras-pair-inference-systems-640de8a3",
+      "title": "NVIDIA and Cerebras inference partnership: GB300, CS-3 and Dynamo",
+      "dateNote": "DEC 1 · PRIMARY ANNOUNCEMENT.",
+      "summary": "NVIDIA and Cerebras are pairing prompt processing and token generation across their systems in a multiyear inference collaboration.",
+      "body": "NVIDIA and Cerebras announced a multiyear collaboration for disaggregated AI inference. NVIDIA GB300 NVL72 racks process prompts, Cerebras CS-3 systems generate tokens, and NVIDIA Dynamo coordinates the stages.\n\nThe 2027 roadmap includes Vera Rubin and later Cerebras systems. The companies say customer-data-center deployments have begun and Cerebras Cloud availability is expected later in the year. Combining the systems gives operators another deployment design and could make agent responses more responsive.\n\nNo speedup has been independently verified for this digest, and no Stockduty share-price claim is repeated. Stockduty surfaced the announcement December 1 at 08:51 PST; the original NVIDIA statement and reporting are linked below.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-01"
+      ],
+      "sources": [
+        {
+          "label": "NVIDIA primary announcement",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        },
+        {
+          "label": "Stockduty-linked reporting",
+          "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.98,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "nvidia",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.84,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "cerebras",
+          "nvidia"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "88d9e731288aa871cff3da79a78ed8beaf693e73a3789e1bdf847ce765f2adad"
+    },
+    {
+      "id": "56f694a64c9e",
+      "slug": "nvidia-expands-export-compliance-controls-56f694a6",
+      "title": "NVIDIA Fleet Intelligence: GPU export compliance and provider verification",
+      "dateNote": "NOV 30 · NVIDIA ANNOUNCEMENT.",
+      "summary": "NVIDIA says non-US neocloud providers will need Fleet Intelligence for identity and location verification as export-compliance controls expand.",
+      "body": "NVIDIA announced expanded GPU export-compliance controls, including a Fleet Intelligence requirement for non-US neocloud providers. The company says it will continue post-shipment checks and implement Commerce’s remote-access rules worldwide.\n\nNVIDIA also announced compliance and national-security leadership roles. Identity, location and access verification are becoming operational considerations for overseas GPU providers.\n\nThese are announced company measures. This digest does not independently establish their full legal scope, implementation dates or effectiveness. Stockduty carried the CRN lead November 30 at 21:01 PST, and the original company statement was recovered and checked.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-01"
+      ],
+      "sources": [
+        {
+          "label": "NVIDIA primary statement",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "label": "CRN original reporting",
+          "url": "https://www.crn.com/events/2026/nvidia-to-use-fleet-intelligence-tool-to-combat-gpu-smuggling-in-new-compliance-push"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.84,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "nvidia",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "nvidia"
+        ]
+      },
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "771efd9b476d0c88ee31c38dc516dc1cc33e12decf6d03011b4ba2dd0fbec40c"
     },
     {
       "id": "4c704ed6e7ee",
       "slug": "claude-code-follows-review-md-4c704ed6",
-      "title": "Claude Code follows REVIEW.md",
+      "title": "Claude Code 2.1.333: REVIEW.md code review rules and agent controls",
       "dateNote": "NOV 30 · CLAUDE CODE 2.1.333.",
-      "summary": "Local reviews use the default branch’s review rules; one workflow agent can stop independently.",
-      "body": "Key insight: Local reviews use the default branch’s review rules; one workflow agent can stop independently. Claude Code 2.1.333 adds root REVIEW.md support to /code-review, using the repository’s default branch. Claude can stop one running agent in a workflow while the others continue. The /plugin interface now groups built-in plugins and shows those locked on or off by organization policy. Why it matters: reviews can follow shared repository rules, while parallel workflows need less all-or-nothing interruption. The release also expands plugin validation and mod APIs; these developer interfaces are distinct from features every user will need. Official GitHub publication: November 30 at 14:30 PST",
+      "summary": "Claude Code 2.1.333 adds root REVIEW.md support, independent agent stopping and clearer organization-managed plugin status.",
+      "body": "Claude Code 2.1.333 lets local code reviews use the root REVIEW.md from a repository’s default branch. This gives the review workflow a shared source of repository rules.\n\nClaude can also stop one running agent in a workflow while others continue. The plugin interface groups built-in plugins and shows plugins locked on or off by organization policy. Together, these changes support shared review guidance and more selective control over parallel work.\n\nThe release also expands plugin validation and mod APIs, which are developer interfaces rather than features every user needs. The official GitHub release was published November 30 at 14:30 PST.",
       "section": "Product updates",
       "coveredDates": [
         "2026-12-01"
@@ -2324,15 +2883,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "23f52a3913f1057b9d028f4c953d337fa475111e4e1160cfa355edc0e6d26bfd"
     },
     {
       "id": "24762856a52e",
       "slug": "openai-proposes-shared-capability-limits-24762856",
-      "title": "OpenAI proposes shared capability limits",
+      "title": "OpenAI superintelligence safety proposal: capability limits and training pause",
       "dateNote": "NOV 30 · POLICY PROPOSAL.",
-      "summary": "The company calls for common safety thresholds and says it paused frontier work in September.",
-      "body": "Key insight: The company calls for common safety thresholds and says it paused frontier work in September. OpenAI proposes evolving limits on how capable superintelligence becomes relative to people, with safeguards required before successive thresholds. It suggests perplexity alongside other evaluations as a basis for shared standards and emphasizes monitorability. The company says it paused training and evaluation of its most capable models in September for safety and security work. Why it matters: a common standard could change how labs decide when to proceed. This is a company policy proposal and self-reported pause, not a new binding rule or proof that perplexity measures control, safety or intelligence adequately",
+      "summary": "OpenAI proposes shared capability thresholds and reports a September pause in its most capable training and evaluation work.",
+      "body": "OpenAI proposes shared, evolving limits on how capable superintelligence becomes relative to people. It calls for safeguards before successive thresholds, suggests perplexity alongside other evaluations as a basis for common standards, and emphasizes monitorability.\n\nThe company says it paused training and evaluation of its most capable models in September for safety and security work. A common standard could affect how labs decide when to proceed.\n\nThis is a company policy proposal and a self-reported pause. It is not a new binding rule or proof that perplexity adequately measures control, safety or intelligence.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-12-01"
@@ -2356,15 +2916,16 @@
           "openai"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "6a2befe31411a20550d4f6d81bbfa2425e6c6af51b08c5b9ce4545ac70cbfb55"
     },
     {
       "id": "9aee6d6b9be2",
       "slug": "leap-check-robot-actions-before-motion-9aee6d6b",
-      "title": "LEAP: check robot actions before motion",
+      "title": "LEAP robotics research: verifying robot actions with Lean 4 before execution",
       "dateNote": "SUBMITTED NOV 26 · PREPRINT.",
-      "summary": "Lean 4 describes valid action sets; verification covers only the written constraints.",
-      "body": "Key insight: Lean 4 describes valid action sets; verification covers only the written constraints. LEAP: Lean as Policy for Verifiable Robot Control uses a language model to write feasible action families in Lean 4 over a library of physical laws. An objective selects an action, which is checked against the specification with exact interval arithmetic and optionally the Lean kernel before the robot moves. The authors evaluate the approach on RoboDojo, RoboCasa365 and LIBERO-Pro. Why it matters: it moves some validity checks before execution and separates physical constraints from user preferences. Its guarantee covers only what the action family specifies; it does not establish complete real-world robot safety. Submitted November 26; surfaced in the November 30 Hugging Face list. Preprint",
+      "summary": "LEAP uses Lean 4 action specifications and checks before a robot moves, with guarantees limited to the constraints that were written.",
+      "body": "LEAP: Lean as Policy for Verifiable Robot Control uses a language model to write feasible action families in Lean 4 over a library of physical laws. An objective selects an action, which is checked against the specification using exact interval arithmetic and optionally the Lean kernel before the robot moves.\n\nThe authors evaluate LEAP on RoboDojo, RoboCasa365 and LIBERO-Pro. The method moves some validity checks before execution and separates physical constraints from user preferences.\n\nIts guarantee covers only what the action family specifies. It does not establish complete real-world robot safety. The preprint was submitted November 26 and surfaced on the November 30 Hugging Face list.",
       "section": "Papers",
       "coveredDates": [
         "2026-11-30"
@@ -2396,15 +2957,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "bdf14903430e57399b5814823eb71ad8b3c599d36d28b75b079f2c61c9c99350"
     },
     {
       "id": "876204151d25",
       "slug": "eponax-world-models-on-a-real-vehicle-87620415",
-      "title": "EponaX: world models on a real vehicle",
+      "title": "EponaX autonomous-driving research: world-model training and on-road tests",
       "dateNote": "SUBMITTED NOV 25 · PREPRINT.",
-      "summary": "Joint scene prediction helps train the planner; deployment keeps the trajectory path.",
-      "body": "Key insight: Joint scene prediction helps train the planner; deployment keeps the trajectory path. EponaX trains on about 35,000 hours of driving data, combining multi-camera evidence and structured navigation with prediction of future appearance, geometry and semantics. Deployment retains only trajectory generation to fit onboard computation. The authors report 10 Hz planning across about 240 km on four urban routes, with 3–5 safety-related driver interventions per 100 km. Why it matters: it connects world-model training to measured onboard operation. The limited route sample and continuing interventions do not demonstrate driverless safety. Submitted November 25; newly surfaced on the November 30 Hugging Face list. Technical-report preprint",
+      "summary": "EponaX connects world-model training with vehicle planning tests, while continuing driver interventions limit claims about autonomous safety.",
+      "body": "EponaX is an autonomous-driving research system trained on about 35,000 hours of driving data. It combines multi-camera evidence and structured navigation with predictions of future appearance, geometry and semantics. Deployment keeps only trajectory generation to fit onboard computation.\n\nThe authors report 10 Hz planning across about 240 kilometers on four urban routes, with 3–5 safety-related driver interventions per 100 kilometers. The tests connect world-model training with measured onboard operation.\n\nThe small route sample and continuing interventions do not establish driverless safety. This technical-report preprint was submitted November 25 and newly surfaced on the November 30 Hugging Face list.",
       "section": "Papers",
       "coveredDates": [
         "2026-11-30"
@@ -2433,15 +2995,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "07d60c40b2312f242199024f89c8644f74ea6af3e13efd0bb9e1fd1b28efddc4"
     },
     {
       "id": "79476c79f593",
       "slug": "claude-details-restricted-govcloud-cyber-access-79476c79",
-      "title": "Claude details restricted GovCloud cyber access",
+      "title": "Claude Mythos 5.2 on AWS GovCloud: public-sector cyber access requirements",
       "dateNote": "NOV 30 EXPLAINER · NOV 9 AVAILABILITY.",
-      "summary": "Verified public-sector defenders get vulnerability analysis and patch drafting through Bedrock.",
-      "body": "Key insight: Verified public-sector defenders get vulnerability analysis and patch drafting through Bedrock. Anthropic’s November 30 post explains access to Mythos 5.2 through Amazon Bedrock in AWS GovCloud (US), including support for eligible ITAR workloads. Security teams can use it to find vulnerabilities, reproduce findings and draft fixes. Access requires Cyber Verification Program verification and additional eligibility; it is not open to all applicants. Opus 5.5 and Sonnet 5.5 are already generally available there, with CVP adjusting their cyber safeguards. Why it matters: approved public-sector teams can use stronger cyber capabilities within their required infrastructure. Human review and fix approval remain necessary. AWS’s linked availability announcement is dated November 9, so this is a new explainer and dated catch-up, not a November 30 launch",
+      "summary": "Anthropic explains restricted Mythos 5.2 access through Amazon Bedrock in AWS GovCloud, with verification, eligibility and human-review requirements.",
+      "body": "Anthropic’s November 30 explainer describes access to Claude Mythos 5.2 through Amazon Bedrock in AWS GovCloud (US), including support for eligible ITAR workloads. Approved security teams can analyze vulnerabilities, reproduce findings and draft fixes within their required infrastructure.\n\nAccess requires Cyber Verification Program verification and additional eligibility. It is not open to every applicant. Opus 5.5 and Sonnet 5.5 are already generally available there, with CVP adjusting their cyber safeguards. Human review and fix approval remain necessary.\n\nAWS’s linked availability announcement is dated November 9. This is a new explainer and dated catch-up coverage, not a November 30 product launch.",
       "section": "Product updates",
       "coveredDates": [
         "2026-11-30"
@@ -2469,15 +3032,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "64001a0484547a9857cc08c1df33ff606d1ff5825eb67455907f094e27b0716d"
     },
     {
       "id": "31f67140c272",
       "slug": "anthropic-explains-an-18-year-old-firmware-flaw-31f67140",
-      "title": "Anthropic explains an 18-year-old firmware flaw",
+      "title": "Anthropic CVE-2026-97631 report: AI finds an EDK II network-boot flaw",
       "dateNote": "NOV 30 REPORT · PATCH MERGED OCT 15.",
-      "summary": "AI-assisted discovery was fast; delivering firmware fixes to deployed machines can take months.",
-      "body": "Key insight: AI-assisted discovery was fast; delivering firmware fixes to deployed machines can take months. Anthropic’s new technical report describes how an unreleased internal model found CVE-2026-97631 in EDK II network-boot firmware. The team says it reproduced code execution in a controlled lab and verified a model-generated patch; maintainers merged a refined fix on October 15. Google independently found the flaw. Why it matters: AI review can expose old defects in foundational code, while the hardware-vendor update chain remains a slow part of remediation. Exposure depends on network boot and network reach; this is not a claim that all servers are exploitable. An upstream fix does not mean device firmware is updated. The November 30 write-up is new; the vulnerability and October patch are earlier events. This is a company-reported case study, not a general capability benchmark",
+      "summary": "Anthropic reports an AI-assisted firmware vulnerability discovery, while explaining why an upstream patch does not mean deployed devices are fixed.",
+      "body": "Anthropic’s technical report describes how an unreleased internal model found CVE-2026-97631 in EDK II network-boot firmware. The team says it reproduced code execution in a controlled laboratory and verified a model-generated patch. Maintainers merged a refined fix October 15. Google independently found the flaw.\n\nThe case shows how AI review can expose old defects in foundational code while hardware-vendor firmware updates remain slow. Exposure depends on network boot and network reach; the report does not establish that all servers are exploitable. An upstream fix does not mean deployed firmware has been updated.\n\nThe November 30 write-up is new, while the vulnerability and October patch are earlier events. This is a company-reported case study, not a general capability benchmark.",
       "section": "Research & reports",
       "coveredDates": [
         "2026-11-30"
@@ -2505,15 +3069,16 @@
           "anthropic"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "00584b5a5d18e5f29c18b6722398330525e3676acab7e8e6886c0d6c31eafedc"
     },
     {
       "id": "2475ea20a0c8",
       "slug": "sre-learn-from-one-user-rating-per-task-2475ea20",
-      "title": "SRE: learn from one user rating per task",
+      "title": "Self-Rewarded Exploration: training AI agents from one user rating per task",
       "dateNote": "SUBMITTED NOV 26 · PREPRINT.",
-      "summary": "Isolated replay adds exploration without asking the user to rate repeated attempts.",
-      "body": "Key insight: Isolated replay adds exploration without asking the user to rate repeated attempts. Agent Learning from Single-Feedback Deployment Experience introduces DEAL, a task-stream testbed for workspace assistance and AI research. Self-Rewarded Exploration (SRE) branches extra attempts from isolated task snapshots and anchors their self-rewards to the one live user assessment. It updates model parameters through reinforcement learning, rather than changing only memories or skills. Experiments use Gemma4-E4B-IT and Qwen3.5-9B. Why it matters: small self-hosted assistants could improve with less rating work for users. Self-reward errors remain a limitation, and testbed gains do not establish reliable learning in arbitrary production systems. Submitted November 26; discovered through the November 30 Hugging Face list. Preprint",
+      "summary": "Self-Rewarded Exploration uses isolated task replays and reinforcement learning to learn from a single live user assessment.",
+      "body": "Self-Rewarded Exploration, or SRE, studies how AI agents can learn from one user rating per task. Agent Learning from Single-Feedback Deployment Experience introduces DEAL, a task-stream testbed for workspace assistance and AI research.\n\nSRE branches extra attempts from isolated task snapshots and anchors their self-rewards to the one live user assessment. It updates model parameters through reinforcement learning, not only memories or skills. Experiments use Gemma4-E4B-IT and Qwen3.5-9B.\n\nThe approach could reduce rating work for small self-hosted assistants. Self-reward errors remain a limitation, and testbed gains do not establish reliable learning across arbitrary production workflows. The preprint was submitted November 26 and discovered through the November 30 Hugging Face list.",
       "section": "Papers",
       "coveredDates": [
         "2026-11-30"
@@ -2542,15 +3107,16 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "81efd2db25f789b38c3d8d5ecd5cbfdecb19924314003f563ec3ead29da90562"
     },
     {
       "id": "04ef73acfe31",
       "slug": "iris-cyber-probe-monitor-model-activations-04ef73ac",
-      "title": "Iris Cyber Probe: monitor model activations",
+      "title": "Iris Cyber Probe: detecting AI cyber misuse from model activations",
       "dateNote": "SUBMITTED NOV 27 · PREPRINT.",
-      "summary": "A small classifier detects cyber misuse during generation, with an extra GPU in the throughput test.",
-      "body": "Key insight: A small classifier detects cyber misuse during generation, with an extra GPU in the throughput test. Monitoring Activations for Real-Time Detection of Cyber Misuse introduces a recurrent classifier that reads Beam-501B-A23B’s internal activations at each token. Trained on over a million labeled trace chunks, it detects 93.1% of harmful test chunks versus 72.7% for a Kimi K3 text monitor, at a threshold calibrated to flag at most 5% of benign validation traces. The authors report a 0.6% output-throughput reduction in SGLang at 64 concurrent users, using one additional GPU. Why it matters: continuous monitoring could cost less than having another large model review every step. These are model- and test-specific results, not evidence of universal misuse detection. Submitted November 27; discovered on the November 30 Hugging Face list. Preprint, not peer-reviewed validation",
+      "summary": "Iris Cyber Probe tests a small recurrent activation monitor for cyber misuse, with model-specific results and an extra GPU in throughput testing.",
+      "body": "Iris Cyber Probe, introduced in Monitoring Activations for Real-Time Detection of Cyber Misuse, reads Beam-501B-A23B’s internal activations at each generated token using a recurrent classifier. Training uses more than a million labeled trace chunks.\n\nThe authors report detection of 93.1% of harmful test chunks versus 72.7% for a Kimi K3 text monitor, at a threshold calibrated to flag at most 5% of benign validation traces. In SGLang at 64 concurrent users, output throughput fell 0.6% while using one additional GPU.\n\nContinuous monitoring could cost less than another large model reviewing every step, but these are model- and test-specific results, not universal misuse detection. The preprint was submitted November 27 and discovered on the November 30 Hugging Face list; peer-reviewed validation is not established.",
       "section": "Papers",
       "coveredDates": [
         "2026-11-30"
@@ -2578,7 +3144,8 @@
           "independent-research"
         ]
       },
-      "publishedDate": "2026-12-08"
+      "publishedDate": "2026-12-08",
+      "sourceTextHash": "c7a0fed8388bf0c7967e7b85c6c9959899b8a21dabba631b9685b9ab114116f9"
     }
   ],
   "weeks": [
@@ -2590,14 +3157,18 @@
         "04ef73acfe31",
         "054ebfa4e23c",
         "067844fc9c1a",
+        "06a4ed644b1e",
+        "0f8fb7e3e70b",
         "0fb40af3e204",
         "10a7f9fd9002",
         "1381e2e9f520",
+        "1ff5a18bdb0a",
         "221e9d6ba094",
         "2475ea20a0c8",
         "24762856a52e",
         "271beb587057",
         "31f67140c272",
+        "36f10949b6a0",
         "3c2d8c04dea4",
         "3e607ab693d9",
         "3f2aa2daeec2",
@@ -2605,11 +3176,13 @@
         "4c704ed6e7ee",
         "4d2a7bf7c005",
         "5224de472b73",
+        "56f694a64c9e",
         "5a2c0ff1f7d5",
         "5b6fbc5f5008",
         "5c92c9b7dee1",
         "5f29699042c4",
         "6166d25c382a",
+        "640de8a39d89",
         "664e79871e2c",
         "6af060be6e79",
         "702653c4049f",
@@ -2636,6 +3209,7 @@
         "a24dadb9c38f",
         "a7fac4d813fa",
         "a90b6bc613b8",
+        "abe6b0b7ca06",
         "ac378c2a25af",
         "ad8c345b96da",
         "b33effd0b8a8",
@@ -2650,13 +3224,17 @@
         "d09df2beb2e0",
         "d22e6ead4884",
         "d82bceda11c9",
+        "d90cd4e913a4",
         "dcde76f05f08",
         "de1b1fbc0b99",
         "e5d54e1b8b92",
         "e7abc07c9b1d",
+        "e95b67b19d70",
         "edd189181f7d",
         "edf6b6311390",
+        "f0f21812d3f8",
         "f8fbb4d74208",
+        "f90f8a975cda",
         "fec0f3c0eb11"
       ],
       "publishedDate": "2026-12-08"

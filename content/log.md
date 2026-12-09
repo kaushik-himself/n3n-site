@@ -1,5 +1,12 @@
 # Build log
 
+## 2026-12-08 · Search-focused AI news copy and AI-only Stockduty coverage
+Rewrote all 71 published titles, summaries and full article bodies; added 11 AI-related Stockduty stories from 33 selected daily-digest candidates. The archive now has 82 stories and 110 static news pages. Existing 71 URLs, original citations and publication dates are unchanged. General market stories stay excluded.
+Decision: Keep reviewed copy by stable story ID and source-text hash; the weekly job requires it before publishing. Name the company/product or research method in natural titles and openings, while preserving factual caveats. New business/policy and Baseten/Cerebras/TSMC groups make the added AI coverage browsable. Structured article headlines now exactly match the visible title.
+Proof: ai-news-editorial.json, scripts/sync_ai_news.py, ai-news-search-copy-verification.json and check-search-copy-flow.js in assets/2026-12-08. Passed: 18 Python tests, 4 Worker tests, build, discovery checks, Wrangler dry run and 26 headless browser assertions. Jev reviewed copy; remaining flags were checked against source text with reasons recorded in the verification file. Jev screenshot review passed (jev-1.14.0, confidence 0.77). No search-volume, traffic or ranking improvement measured.
+Media: Before assets/2026-12-08/ai-news-story.png; after ai-news-search-story.png, ai-news-search-desktop.png and ai-news-search-mobile.png in the same folder.
+Angle: [equip] Name the product and what changed in news titles without losing the conditions that make the story accurate.
+
 ## 2026-12-08 · AI news becomes a browsable public archive
 Decision: Publish static AI news pages from allowlisted editorial sections in the private digest archive. Keep operational coverage notes and non-AI Stockduty stories private. Use Jev for company/topic classification, with explicit review for uncertain labels.
 Proof: scripts/sync_ai_news.py, scripts/test_ai_news.py, src/pages/ai-news/[...path].astro. Verification and captured UI evidence will be added before delivery.

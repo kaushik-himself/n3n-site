@@ -83,7 +83,7 @@ canonical/social metadata, breadcrumbs and article or item-list structured data;
 the sitemap and `/ai-news/rss.xml` are built from the checked-in public snapshot.
 
 The private `neha-nupoor/daily-ai-digest` GitHub archive is the input. Only numbered
-stories in Product updates, Research & reports, and Papers are exported. Stockduty,
+stories in Product updates, Research & reports, and Papers are exported, plus substantive AI-related Stockduty stories after a relevance screen. General market stories,
 coverage notes, agent selections and operational logs are excluded. Summaries retain
 rollout limits, claim attribution, preprint labels and original citations. Dates on
 cards are coverage dates; the original date note is preserved on each story.
@@ -91,7 +91,7 @@ cards are coverage dates; the original date note is preserved on each story.
 Run the importer from the configured Infisical directory, with the website path:
 
 ```sh
-infisical run --env=dev --silent -- python3 /Users/neha/Neha/Devpod/n3n-site/scripts/sync_ai_news.py --review-file /Users/neha/Neha/Devpod/n3n-site/content/ai-news-label-reviews.json
+infisical run --env=dev --silent -- python3 /Users/neha/Neha/Devpod/n3n-site/scripts/sync_ai_news.py --review-file /Users/neha/Neha/Devpod/n3n-site/content/ai-news-label-reviews.json --include-stockduty-ai --require-editorial
 ```
 
 Default: the preceding complete Monday–Sunday week in America/Los_Angeles.
@@ -130,3 +130,27 @@ GitHub-to-Cloudflare connection from publishing in the correct account. Do not
 change account IDs, domains or credentials to bypass local access failures. Use
 local `wrangler deploy --keep-vars` only when an already-authorized fallback is
 needed; a failed connected deployment must remain explicit until verified fixed.
+
+### Search-focused editorial copy
+
+`content/ai-news-editorial.json` contains reviewed titles, summaries and full article
+text keyed by stable story ID. Each record includes a hash of the archived source
+text. The importer applies this copy after classification, preserving story IDs,
+slugs, source links, coverage dates and publication dates. A mismatched source hash
+requires review. Run with `--require-editorial` so new stories cannot be published
+without reviewed copy; missing items are listed in
+`src/generated/ai-news-editorial-review.json`. Titles identify the actual company,
+product or research method and its concrete contribution. Article openings answer
+that subject directly. These are editorial choices, not measured keyword-volume
+claims. Preserve rollout restrictions, attribution, uncertainty and limitations;
+do not add unsupported claims to make a headline more attractive.
+
+`--include-stockduty-ai` screens the Stockduty stories already selected for the
+private daily digest. Jev excludes unrelated market news; uncertain relevance is
+held in `src/generated/ai-news-stockduty-review.json`. Explicit inclusion/exclusion
+reviews use `includeInAINews` and a reason in `ai-news-label-reviews.json`. Relevant
+AI-company business, funding, chip infrastructure and policy stories may qualify;
+a passing AI reference in general markets does not. Duplicate official-source
+coverage is combined by source, keeping its existing URL and copy. Included stories
+retain the Stockduty feed and original reporting/announcement citations. This does
+not claim to scan every story on Stockduty itself.

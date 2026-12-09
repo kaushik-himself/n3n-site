@@ -91,6 +91,7 @@ const itemList = {
 <NewsLayout
   title={`${story ? story.title : kind === "home" ? "AI News Weekly" : heading} — Neha Nupoor | n3n`}
   description={description}
+  headline={story?.title}
   publishedTime={
     story ? new Date(story.publishedDate + "T12:00:00-08:00") : undefined
   }
@@ -143,9 +144,20 @@ const itemList = {
           <small>
             Coverage dates are separate from original announcement dates.
           </small>
+          {story.discovery && (
+            <small>
+              Discovery: {story.discovery}. Original reporting and announcements
+              are linked below.
+            </small>
+          )}
         </div>
         <div class="news-body">
-          <p>{story.body.replace(/^Key insight:\s*/, "")}</p>
+          {story.body
+            .replace(/^Key insight:\s*/, "")
+            .split(/\n\n+/)
+            .map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
         </div>
         <section class="news-sources" aria-labelledby="sources">
           <h2 id="sources">Read the sources</h2>

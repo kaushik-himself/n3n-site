@@ -21,6 +21,10 @@ export const companies: Record<string, string> = {
   stepfun: "StepFun",
   "boson-ai": "Boson AI",
   "together-ai": "Together AI",
+  baseten: "Baseten",
+  cerebras: "Cerebras",
+  tsmc: "TSMC",
+  industry: "AI industry",
   "independent-research": "Research teams",
   "other-labs": "Other labs",
 };
@@ -35,6 +39,7 @@ export const topics: Record<string, string> = {
   "audio-and-speech": "Audio & speech",
   robotics: "Robotics",
   "research-and-evaluation": "Research & evaluation",
+  "business-and-policy": "Business & policy",
 };
 export const stories = snapshot.stories;
 export const weeks = snapshot.weeks;
