@@ -173,3 +173,16 @@ test('entry point still delegates static pages and the fixed public feed', async
     assert.equal(await (await worker.fetch(new Request('https://n3n.lol/api/substack.xml'), env, {})).text(), xml);
   } finally {globalThis.caches = previous;}
 });
+
+test('MCP is rate limited per IP', async () => {
+  const seen = [];
+  const env = {MCP_LIMITER: {limit: async ({key}) => { seen.push(key); return {success: seen.length < 2}; }}};
+  const call = () => worker.fetch(new Request('https://n3n.lol/mcp', {method: 'POST',
+    headers: {...mcpHeaders, 'CF-Connecting-IP': '203.0.113.9'},
+    body: JSON.stringify({jsonrpc: '2.0', id: 1, method: 'ping'})}), env, {});
+  assert.equal((await call()).status, 200);
+  const limited = await call();
+  assert.equal(limited.status, 429);
+  assert.equal(limited.headers.get('Retry-After'), '60');
+  assert.deepEqual(seen, ['203.0.113.9', '203.0.113.9']);
+});
