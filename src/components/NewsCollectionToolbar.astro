@@ -1,0 +1,178 @@
+---
+const { kind, routeKey, filters } = Astro.props;
+const links = [
+  { href: "/ai-news/", label: "Weekly news", current: false },
+  { href: "/ai-news/archive/", label: "All news", current: kind === "archive" },
+  { href: "/ai-news/companies/", label: "Companies", current: ["company", "companies"].includes(kind) },
+  { href: "/ai-news/topics/", label: "Topics", current: ["topic", "topics"].includes(kind) },
+  { href: "/ai-news/archive/#months", label: "By month", current: kind === "month" },
+  { href: "/ai-news/archive/#archive", label: "Weekly archive", current: kind === "week" },
+  { href: "/ai-news/section/hardware/", label: "Hardware projects", current: kind === "section" && routeKey === "hardware" },
+  { href: "/ai-news/section/github/", label: "GitHub projects", current: kind === "section" && routeKey === "github" },
+  { href: "/ai-news/section/hacker-news/", label: "Hacker News", current: kind === "section" && routeKey === "hacker-news" },
+];
+---
+
+<div class="news-toolbar" data-news-toolbar>
+  <details class="news-browse-menu" id="news-browse-menu">
+    <summary class="news-tool-button" aria-label="Browse news">
+      <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="12" y="3" width="5" height="5" rx="1"/><rect x="3" y="12" width="5" height="5" rx="1"/><rect x="12" y="12" width="5" height="5" rx="1"/></svg>
+      Browse
+      <svg class="news-tool-chevron" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m6 8 4 4 4-4"/></svg>
+    </summary>
+    <nav class="news-browse-dropdown" aria-label="Browse AI news">
+      {links.map(link => <a href={link.href} aria-current={link.current ? "page" : undefined}>{link.label}</a>)}
+    </nav>
+  </details>
+  {filters && <>
+    <button class="news-tool-button" id="news-filter-open" type="button" aria-haspopup="dialog" aria-controls="news-filter-dialog" hidden>
+      <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg>
+      Search & filter
+      <span class="news-filter-badge" data-filter-badge hidden></span>
+    </button>
+    <div class="news-filter-feedback" data-filter-feedback hidden>
+      <p class="news-active-results" data-active-results></p>
+      <button class="news-clear-button" data-clear-filters type="button">Clear filters</button>
+    </div>
+    <dialog class="news-filter-dialog" id="news-filter-dialog" aria-labelledby="news-filter-title">
+      <header class="news-filter-dialog-header">
+        <h2 id="news-filter-title">Search & filter</h2>
+        <button class="news-dialog-close" type="button" data-close-filters aria-label="Close search and filters">
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 5 10 10M15 5 5 15"/></svg>
+        </button>
+      </header>
+      <form class="news-filters" id="news-filters" role="search" aria-label="Filter AI news" data-astro-reload>
+        <div class="news-filter-fields">
+          <div class="news-search">
+            <label for="news-search">Search this collection</label>
+            <input id="news-search" type="search" placeholder="Stories, companies, topics…" autocomplete="off" />
+          </div>
+          <div class="news-filter-row">
+            <div hidden={filters.companies.length < 2}>
+              <label for="filter-company">Company</label>
+              <select id="filter-company" name="company">
+                <option value="">All companies</option>
+                {filters.companies.map(g => <option value={g.slug}>{g.name}</option>)}
+              </select>
+            </div>
+            <div hidden={filters.topics.length < 2}>
+              <label for="filter-topic">Topic</label>
+              <select id="filter-topic" name="topic">
+                <option value="">All topics</option>
+                {filters.topics.map(g => <option value={g.slug}>{g.name}</option>)}
+              </select>
+            </div>
+            <div hidden={filters.types.length < 2}>
+              <label for="filter-type">News type</label>
+              <select id="filter-type" name="type">
+                <option value="">All news types</option>
+                {filters.types.map(type => <option value={type}>{type}</option>)}
+              </select>
+            </div>
+            <div hidden={filters.months.length < 2}>
+              <label for="filter-month">Month</label>
+              <select id="filter-month" name="month">
+                <option value="">All months</option>
+                {filters.months.map(g => <option value={g.slug}>{g.name}</option>)}
+              </select>
+            </div>
+          </div>
+          <p id="news-search-status" role="status" aria-live="polite">{filters.count} stories found</p>
+        </div>
+        <footer class="news-filter-dialog-footer">
+          <button class="news-reset-filters" type="reset">Clear all</button>
+          <button class="news-show-results" type="submit" data-show-results>Show {filters.count} stories</button>
+        </footer>
+      </form>
+    </dialog>
+    <noscript><p class="news-filter-nojs">Search needs JavaScript. All stories and browse links are available below.</p></noscript>
+  </>}
+</div>
+
+<script>
+  import { matchesNewsFilters } from "../lib/news-browse.js";
+  const savedFilters = new Map<string, Record<string, string>>();
+  function setupNewsToolbar() {
+    const toolbar = document.querySelector<HTMLElement>("[data-news-toolbar]");
+    if (!toolbar || toolbar.dataset.bound) return;
+    toolbar.dataset.bound = "true";
+    const browse = toolbar.querySelector<HTMLDetailsElement>("#news-browse-menu")!;
+    const lifecycle = new AbortController();
+    document.addEventListener("click", event => {
+      if (!browse.contains(event.target as Node)) browse.open = false;
+    }, {signal: lifecycle.signal});
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && browse.open) {
+        browse.open = false;
+        browse.querySelector<HTMLElement>("summary")!.focus();
+      }
+    }, {signal: lifecycle.signal});
+    const dialog = toolbar.querySelector<HTMLDialogElement>("#news-filter-dialog");
+    document.addEventListener("astro:before-swap", () => {
+      dialog?.close();
+      browse.open = false;
+      lifecycle.abort();
+    }, {once: true});
+    const form = toolbar.querySelector<HTMLFormElement>("#news-filters");
+    if (!form || !dialog) return;
+    form.dataset.bound = "true";
+    const trigger = toolbar.querySelector<HTMLButtonElement>("#news-filter-open")!;
+    const clear = toolbar.querySelector<HTMLButtonElement>("[data-clear-filters]")!;
+    const input = form.querySelector<HTMLInputElement>("#news-search")!;
+    const cards = [...document.querySelectorAll<HTMLElement>(".news-collection [data-news-story]")];
+    const fields = ["company", "topic", "type", "month"];
+    const controls = fields.map(field => form.querySelector<HTMLSelectElement>(`#filter-${field}`)!);
+    const route = location.pathname;
+    const saved = savedFilters.get(route);
+    if (saved) {
+      input.value = saved.query || "";
+      controls.forEach((control, i) => control.value = saved[fields[i]] || "");
+    }
+    const update = () => {
+      const filters = Object.fromEntries(fields.map((field, i) => [field, controls[i].value]));
+      filters.query = input.value;
+      savedFilters.set(route, filters);
+      let count = 0;
+      for (const card of cards) {
+        card.hidden = !matchesNewsFilters(card.dataset, filters);
+        if (!card.hidden) count++;
+      }
+      for (const group of document.querySelectorAll<HTMLElement>("[data-month-group]")) {
+        const shown = group.querySelectorAll("[data-news-story]:not([hidden])").length;
+        group.hidden = shown === 0;
+        group.querySelector("[data-month-count]")!.textContent = `${shown} ${shown === 1 ? "story" : "stories"}`;
+      }
+      document.querySelector("#news-empty")?.toggleAttribute("hidden", count > 0);
+      const active = fields.filter(field => Boolean(filters[field])).length + Number(Boolean(filters.query.trim()));
+      const badge = toolbar.querySelector<HTMLElement>("[data-filter-badge]")!;
+      badge.hidden = !active;
+      badge.textContent = String(active);
+      trigger.setAttribute("aria-label", active ? `Search and filter news, ${active} active, ${count} results` : "Search and filter news");
+      toolbar.querySelector<HTMLElement>("[data-filter-feedback]")!.hidden = !active;
+      const status = toolbar.querySelector<HTMLElement>("[data-active-results]")!;
+      status.textContent = `${count} of ${cards.length} ${cards.length === 1 ? "story" : "stories"}`;
+      form.querySelector("#news-search-status")!.textContent = `${count} ${count === 1 ? "story" : "stories"} found`;
+      form.querySelector("[data-show-results]")!.textContent = count ? `Show ${count} ${count === 1 ? "story" : "stories"}` : "Show results";
+    };
+    trigger.hidden = false;
+    trigger.addEventListener("click", () => {
+      browse.open = false;
+      dialog.showModal();
+      input.focus({preventScroll: true});
+    });
+    toolbar.querySelector("[data-close-filters]")!.addEventListener("click", () => dialog.close());
+    dialog.addEventListener("close", () => {if (trigger.isConnected) trigger.focus({preventScroll: true});});
+    dialog.addEventListener("click", event => {
+      const bounds = dialog.getBoundingClientRect();
+      if (event.target === dialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) dialog.close();
+    });
+    form.addEventListener("submit", event => {event.preventDefault(); dialog.close();});
+    form.addEventListener("input", update);
+    form.addEventListener("change", update);
+    form.addEventListener("reset", () => requestAnimationFrame(update));
+    clear.addEventListener("click", () => form.reset());
+    update();
+  }
+  document.addEventListener("astro:page-load", setupNewsToolbar);
+  setupNewsToolbar();
+</script>

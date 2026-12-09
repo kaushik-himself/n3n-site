@@ -1,0 +1,34 @@
+{
+  "objective": "Replace bulky Browse/Search disclosure rows and remove the misleading Stories heading while retaining all articles and groupings.",
+  "localBrowserAssertions": 61,
+  "unitTests": {
+    "python": 22,
+    "node": 7
+  },
+  "buildPages": 149,
+  "staticNewsPages": 142,
+  "discovery": "passed",
+  "wranglerDryRun": "passed",
+  "beforeMobile": {
+    "viewport": [
+      390,
+      700
+    ],
+    "firstHeadlineTop": 417.703125
+  },
+  "afterMobile": {
+    "viewport": [
+      390,
+      700
+    ],
+    "firstHeadlineTop": 323.015625,
+    "toolbarHeight": 44,
+    "lastHardwareHeadlineBottom": 468.90625
+  },
+  "firstHeadlineMovedUpPx": 94.6875,
+  "scope": "No story copy, IDs, sources, weekly picks, or automation changes.",
+  "notTested": [
+    "Native iOS keyboard and native select UI"
+  ],
+  "contentLogDecision": "Routine component changes do not require a social-content entry; evidence is technical verification."
+}
