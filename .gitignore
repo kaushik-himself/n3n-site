@@ -8,3 +8,8 @@ node_modules/
 src/generated/
 __pycache__/
 .wrangler/
+
+# Local browser evidence and import intermediates
+output/
+.playwright-cli/
+content/ai-news.json.tmp

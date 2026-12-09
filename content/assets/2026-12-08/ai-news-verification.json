@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "publicStories": 71,
+  "weeklyEdition": "2026-week-49",
+  "newsPages": 92,
+  "pythonTests": 13,
+  "workerTests": 4,
+  "browser": {
+    "status": "pass",
+    "checks": [
+      "one visible H1",
+      "all 71 weekly stories present",
+      "production canonical",
+      "search filters to Freehand",
+      "search empty state",
+      "clearing search restores all stories",
+      "company directory navigation",
+      "Microsoft company route",
+      "Freehand grouped under Microsoft",
+      "story detail sources",
+      "original source preserved",
+      "story article schema",
+      "direct topic route and stories",
+      "direct weekly edition",
+      "mobile no horizontal overflow",
+      "mobile company/topic navigation visible",
+      "company mobile no overflow",
+      "story mobile no overflow",
+      "all weekly stories readable without JavaScript",
+      "story citations work without JavaScript",
+      "no JavaScript errors"
+    ],
+    "errors": [],
+    "realBackend": "local built static site",
+    "externalWrites": false
+  },
+  "jevVisualReview": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "pass",
+        "confidence": 0.82,
+        "probabilities": {
+          "pass": 0.88,
+          "fail": 0.11,
+          "insufficient_evidence": 0.01
+        }
+      }
+    }
+  },
+  "discovery": "PASS 92 static news pages, citations, unique titles, breadcrumbs, no-JS weekly links, RSS and public-only HTML",
+  "build": "99 static pages; passed",
+  "deployDryRun": "passed",
+  "production": "blocked: pinned Cloudflare account is not available to the saved login (10000)",
+  "searchEngineIndexing": "unverified"
+}

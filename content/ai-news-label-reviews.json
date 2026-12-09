@@ -1,0 +1,88 @@
+{
+  "2475ea20a0c8": {
+    "company": "independent-research",
+    "topic": "agents-and-automation",
+    "reason": "SRE changes how a deployed agent learns from task feedback; no primary company is identified."
+  },
+  "876204151d25": {
+    "company": "independent-research",
+    "topic": "robotics",
+    "reason": "EponaX concerns onboard vehicle planning and measured interventions; it is embodied autonomy, with no company named in the digest."
+  },
+  "702653c4049f": {
+    "company": "anthropic",
+    "topic": "agents-and-automation",
+    "reason": "Claude Projects coordinates persistent parallel workstreams; this is a workflow release, not a new language model."
+  },
+  "de1b1fbc0b99": {
+    "company": "openai",
+    "topic": "agents-and-automation",
+    "reason": "ChatGPT event discovery adds a search-and-provider workflow, not a model launch."
+  },
+  "bb2d329a3cf5": {
+    "company": "independent-research",
+    "topic": "research-and-evaluation",
+    "reason": "EnvOpt proposes environment generation and evaluation for post-training; the main contribution is a research framework."
+  },
+  "edd189181f7d": {
+    "company": "independent-research",
+    "topic": "language-models",
+    "reason": "LoopTitan tests recurrence and mixture-of-experts model architecture against compute-matched controls."
+  },
+  "983199040e0e": {
+    "company": "anthropic",
+    "topic": "infrastructure",
+    "reason": "The Claude release concerns Bedrock-managed deployment and on-premises inference infrastructure; Anthropic is the subject and AWS the delivery partner."
+  },
+  "5a2c0ff1f7d5": {
+    "company": "anthropic",
+    "topic": "safety-and-security",
+    "reason": "The primary study compares methods of finding security-relevant logic bugs, including review and fuzzing."
+  },
+  "10a7f9fd9002": {
+    "company": "google",
+    "topic": "research-and-evaluation",
+    "reason": "The DeepMind technical reports concern evidence extraction, citation checking and scientific dataset quality."
+  },
+  "94d53782b95e": {
+    "company": "independent-research",
+    "topic": "research-and-evaluation",
+    "reason": "OpenEmbed is an embedding research release; a Qwen backbone alone does not make Alibaba its publisher."
+  },
+  "6166d25c382a": {
+    "company": "openai",
+    "topic": "safety-and-security",
+    "reason": "The OpenAI report explicitly concerns alignment measurement and limitations of safety evaluation."
+  },
+  "d82bceda11c9": {
+    "company": "anthropic",
+    "topic": "research-and-evaluation",
+    "reason": "This is a descriptive usage analysis, not a safety incident or causal election study."
+  },
+  "067844fc9c1a": {
+    "company": "independent-research",
+    "topic": "agents-and-automation",
+    "reason": "NoteTaker concerns learning persistent memory updates for task-solving assistants."
+  },
+  "3c2d8c04dea4": {
+    "company": "independent-research",
+    "topic": "image-and-vision",
+    "reason": "The main contribution solves geometric visual-perception tasks by composing methods; coding is the mechanism."
+  },
+  "99aa71525469": {
+    "company": "anthropic",
+    "topic": "safety-and-security",
+    "reason": "The Anthropic study focuses on transfer of safety behavior from text to simulated robot actions."
+  },
+  "a7fac4d813fa": {
+    "company": "microsoft",
+    "topic": "agents-and-automation",
+    "reason": "Verified the original microsoft/FreeHand GitHub repository, whose description matches the digest paper; Microsoft is the releasing organization.",
+    "sources": [
+      {
+        "label": "Official Microsoft FreeHand repository",
+        "url": "https://github.com/microsoft/FreeHand"
+      }
+    ]
+  }
+}

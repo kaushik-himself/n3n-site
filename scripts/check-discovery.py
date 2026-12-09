@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 
 class Page(HTMLParser):
     def __init__(self):
-        super().__init__(); self.meta={}; self.links=[]; self.canonical=None; self.h1=0; self.refresh=False; self.schema=[]; self.json_buffer=None
+        super().__init__(); self.meta={}; self.links=[]; self.canonical=None; self.h1=0; self.refresh=False; self.schema=[]; self.json_buffer=None; self.text=[]
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if tag=='meta':
@@ -19,6 +19,7 @@ class Page(HTMLParser):
         if tag=='script' and a.get('type')=='application/ld+json': self.json_buffer=''
     def handle_data(self, data):
         if self.json_buffer is not None: self.json_buffer+=data
+        else: self.text.append(data)
     def handle_endtag(self, tag):
         if tag=='script' and self.json_buffer is not None:
             self.schema.append(json.loads(self.json_buffer)); self.json_buffer=None
@@ -76,3 +77,45 @@ for path,view in desktop_routes.items():
 assert (root/'art-assets/fonts/manrope-latin-400.woff2').exists()
 assert 'https://reading.nehanupoor.com/#journey' in (root/'reading/index.html').read_text()
 print('PASS production desktop, deterministic initial routes, local fonts, and public Reading Room')
+
+# News must be discoverable in the initial HTML, with stable public-only details.
+news=json.loads(Path('content/ai-news.json').read_text())
+news_index=Page();news_index.feed((root/'ai-news/index.html').read_text())
+assert base+'/ai-news/' in urls
+home=Page();home.feed((root/'index.html').read_text())
+assert '/ai-news/' in home.links, 'News route is orphaned from homepage'
+news_paths={urlparse(url).path for url in urls if '/ai-news/' in url}
+titles=set()
+descriptions=set()
+for path in news_paths:
+    source=(root/path.lstrip('/')/'index.html').read_text()
+    page=Page();page.feed(source)
+    assert len(page.schema)>=2, (path,'Missing breadcrumb data')
+    assert page.schema[1]['@type']=='BreadcrumbList', path
+    title=source.split('<title>')[1].split('</title>')[0]
+    assert title not in titles, (path,'Duplicate title')
+    titles.add(title)
+    assert page.meta['description'] not in descriptions, (path,'Duplicate description')
+    descriptions.add(page.meta['description'])
+    assert '/Users/' not in source and 'localhost' not in source and '127.0.0.1' not in source, (path,'Private local data in public HTML')
+    for href in page.links:
+        if href.startswith('/ai-news/') and not href.endswith('.xml'):
+            assert href.split('#')[0] in news_paths, (path,'Broken news link',href)
+for story in news['stories']:
+    path='/ai-news/story/'+story['slug']+'/'
+    assert path in news_paths, (path,'Missing story sitemap entry')
+    source=(root/path.lstrip('/')/'index.html').read_text()
+    page=Page();page.feed(source)
+    assert all(citation['url'] in page.links for citation in story['sources']), path
+    assert ' '.join(story['body'].removeprefix('Key insight: ').split()) in ' '.join(' '.join(page.text).split()), (path,'Full story missing from initial HTML')
+    assert any(item['@type']=='BlogPosting' for item in page.schema[0]['@graph']), path
+    assert path in news_index.links or any(story['id'] in w['storyIds'] for w in news['weeks']), path
+for week in news['weeks']:
+    path='/ai-news/'+week['slug']+'/'
+    source=(root/path.lstrip('/')/'index.html').read_text()
+    page=Page();page.feed(source)
+    expected={'/ai-news/story/'+s['slug']+'/' for s in news['stories'] if s['id'] in week['storyIds']}
+    assert expected.issubset(set(page.links)), (path,'Weekly stories absent without JavaScript')
+feed=ET.parse(root/'ai-news/rss.xml')
+assert feed.findall('./channel/item'), 'Empty news RSS'
+print(f'PASS {len(news_paths)} static news pages, citations, unique titles, breadcrumbs, no-JS weekly links, RSS and public-only HTML')

@@ -1,0 +1,34 @@
+---
+import { companies, topics, storyPath, date } from "../lib/ai-news";
+const { story } = Astro.props;
+---
+
+<article
+  class="news-card"
+  data-news-story
+  data-search={`${story.title} ${story.summary} ${companies[story.classification.company]} ${topics[story.classification.topic]}`.toLowerCase()}
+>
+  <div class="news-card-meta">
+    <a href={`/ai-news/company/${story.classification.company}/`}>
+      {companies[story.classification.company]}
+    </a>
+    <span>·</span>
+    <span>{story.section}</span>
+  </div>
+  <h3>
+    <a href={storyPath(story)}>
+      {story.title}
+      <span class="news-arrow" aria-hidden="true">
+        {" "}
+        ↗
+      </span>
+    </a>
+  </h3>
+  <p>{story.summary}</p>
+  <div class="news-card-foot">
+    <a href={`/ai-news/topic/${story.classification.topic}/`}>
+      {topics[story.classification.topic]}
+    </a>
+    <span>Covered {date(story.coveredDates[0])}</span>
+  </div>
+</article>
