@@ -1,5 +1,7 @@
 # Decisions
 
+2026-12-09 · Reuse the reviewed public AI-news export as the MCP boundary. Neha chose public data only, with no authentication or private editions. Bundle the snapshot into the existing Worker so all five read-only tools share the website's publication boundary and need no GitHub/Jev credentials at runtime. Exclude classifier/editorial metadata from tool results and label returned news as untrusted data. Alternative rejected: runtime private-repo access with a second authorization and publication path. Proof: worker/mcp.js, worker/index.test.js, docs/mcp.md.
+
 2026-12-09 · Keep only weekly highlights on the landing, followed by the actual daily newsletter edition. Separate daily membership from complete weekly membership; retain editorial source order and honest stale/quiet states. Put collection filters and browse navigation in closed native disclosures, retaining active-state summaries and app-history restoration. Proof: scripts/sync_ai_news.py, WeeklyNewsHome.astro and today-verification.json.
 
 2026-12-09 · Style the real AI news route with a separate data-site-link marker, sharing sidebar CSS with data-site-page controls. Do not assign a fake desktop panel ID merely to inherit styling: it would change click behaviour. Proof: src/components/desktop/shell.html and src/styles/desktop*.css.
