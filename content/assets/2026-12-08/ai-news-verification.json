@@ -52,6 +52,7 @@
   "discovery": "PASS 92 static news pages, citations, unique titles, breadcrumbs, no-JS weekly links, RSS and public-only HTML",
   "build": "99 static pages; passed",
   "deployDryRun": "passed",
-  "production": "blocked: pinned Cloudflare account is not available to the saved login (10000)",
-  "searchEngineIndexing": "unverified"
+  "production": "Published through the existing GitHub-to-Cloudflare connection; see ai-news-production-verification.json.",
+  "searchEngineIndexing": "unverified",
+  "localDeploymentAccess": "Unavailable to saved login (10000); connected GitHub publishing does not require it."
 }
