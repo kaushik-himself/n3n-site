@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-09T22:42:40.845Z",
+  "endpoint": "https://n3n.lol/mcp",
+  "deployment": "blocked",
+  "blocker": "Wrangler OAuth login cannot access configured account 56f0fb415275dd4188e7a83c230c6bc0 (Cloudflare error 10000). Infisical credentials are unavailable inside this sandbox; escalation is disabled.",
+  "checks": [
+    {
+      "method": "initialize",
+      "status": 404,
+      "contentType": null,
+      "mcpResult": false
+    },
+    {
+      "method": "tools/list",
+      "status": 404,
+      "contentType": null,
+      "mcpResult": false
+    },
+    {
+      "method": "tools/call",
+      "status": 404,
+      "contentType": null,
+      "mcpResult": false
+    },
+    {
+      "url": "https://n3n.lol/ai-news",
+      "status": 200
+    },
+    {
+      "url": "https://n3n.lol/api/substack.xml",
+      "status": 200
+    },
+    {
+      "url": "https://nehanupoor.com/ai-news",
+      "status": 200
+    },
+    {
+      "url": "https://n3n.lol/ai-news/rss.xml",
+      "status": 200
+    }
+  ]
+}
