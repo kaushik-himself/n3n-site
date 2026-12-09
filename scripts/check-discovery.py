@@ -81,6 +81,7 @@ print('PASS production desktop, deterministic initial routes, local fonts, and p
 # News must be discoverable in the initial HTML, with stable public-only details.
 news=json.loads(Path('content/ai-news.json').read_text())
 news_index=Page();news_index.feed((root/'ai-news/index.html').read_text())
+news_archive=Page();news_archive.feed((root/'ai-news/archive/index.html').read_text())
 assert base+'/ai-news/' in urls
 home=Page();home.feed((root/'index.html').read_text())
 assert '/ai-news/' in home.links, 'News route is orphaned from homepage'
@@ -111,7 +112,7 @@ for story in news['stories']:
     assert any(item['@type']=='BlogPosting' for item in page.schema[0]['@graph']), path
     article=next(item for item in page.schema[0]['@graph'] if item['@type']=='BlogPosting')
     assert article['headline']==story['title'], (path,'Structured headline differs from edited story title')
-    assert path in news_index.links or any(story['id'] in w['storyIds'] for w in news['weeks']), path
+    assert path in news_archive.links, (path,'Story absent from complete archive')
 for week in news['weeks']:
     path='/ai-news/'+week['slug']+'/'
     source=(root/path.lstrip('/')/'index.html').read_text()
@@ -124,6 +125,12 @@ for month in {s['coveredDates'][0][:7] for s in news['stories']}:
     page=Page();page.feed((root/path.lstrip('/')/'index.html').read_text())
     expected={'/ai-news/story/'+s['slug']+'/' for s in news['stories'] if s['coveredDates'][0].startswith(month)}
     assert expected.issubset(set(page.links)), (path,'Monthly stories absent without JavaScript')
+for day in news.get('days', []):
+    path='/ai-news/day/'+day['date']+'/'
+    assert path in news_paths, (path,'Missing daily sitemap entry')
+    page=Page();page.feed((root/path.lstrip('/')/'index.html').read_text())
+    expected={'/ai-news/story/'+s['slug']+'/' for s in news['stories'] if s['id'] in day['storyIds']}
+    assert expected.issubset(set(page.links)), (path,'Daily stories absent without JavaScript')
 for slug,section in [('hardware','Hardware projects'),('github','Trending GitHub repos'),('hacker-news','Hacker News & launches')]:
     path='/ai-news/section/'+slug+'/'
     assert path in news_paths, (path,'Missing project/community sitemap entry')
@@ -135,6 +142,10 @@ landing=(root/'ai-news/index.html').read_text()
 assert 'Weekly AI News</h1>' in landing and 'id="top-news-title"' in landing
 assert 'AI news, worth your time' not in landing and 'class="news-breadcrumb"' not in landing
 assert '/ai-news/archive/' in news_index.links
+if news.get('days'):
+    assert 'data-daily-preview' in landing or not news['days'][0]['storyIds']
+    assert '/ai-news/day/'+news['days'][0]['date']+'/' in news_index.links
+    assert 'id="weekly-news-title"' not in landing, 'Extra weekly list remains below top weekly stories'
 for path in news_paths:
     assert 'name="astro-view-transitions-enabled"' in (root/path.lstrip('/')/'index.html').read_text(), (path,'Client router absent')
 highlights=json.loads(Path('content/ai-news-highlights.json').read_text())

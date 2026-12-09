@@ -3,7 +3,16 @@ import assert from "node:assert/strict";
 import {
   groupStoriesByMonth,
   matchesNewsFilters,
+  dailyLabel,
+  pacificDate,
 } from "../src/lib/news-browse.js";
+
+test("daily label never calls yesterday today and uses Pacific calendar boundaries", () => {
+  assert.equal(dailyLabel("2026-12-09", "2026-12-09"), "Today’s AI news");
+  assert.equal(dailyLabel("2026-12-09", "2026-12-10"), "Latest daily news");
+  assert.equal(pacificDate(new Date("2026-12-10T07:59:59Z")), "2026-12-09");
+  assert.equal(pacificDate(new Date("2026-12-10T08:00:00Z")), "2026-12-10");
+});
 
 test("coverage month stays stable across repeated coverage and year boundaries", () => {
   const groups = groupStoriesByMonth([

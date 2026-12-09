@@ -2,6 +2,641 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "fef3b5b40966",
+      "slug": "claude-centralized-management-reaches-general-availability-fef3b5b4",
+      "title": "Claude centralized management is generally available for enterprise organizations",
+      "dateNote": "December 8 · date only.",
+      "summary": "Parent organizations can manage domains, identity providers and settings across multiple Claude organizations, with irreversible enrollment.",
+      "body": "Claude centralized management is generally available for enterprise administrators managing multiple organizations through a parent organization. It brings domains, SSO, SCIM and organization settings under centralized management and supports multiple identity providers.\n\nEnrollment is irreversible. Parent Compliance API access can span child organizations, while deletion requires the relevant scope. These are administrative and data-access boundaries to review when adopting the feature. The December 8 entry does not provide an exact release time.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/centralized-management-is-generally-available"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.52
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Official Claude release concerns identity, SSO/SCIM and compliance access boundaries for enterprise organizations.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "82314aa476ebfa7bfd5b09fabedaef73feae69b78e180cbb5864006980ed7b6f"
+    },
+    {
+      "id": "d32a22d1a9f6",
+      "slug": "google-tests-global-flood-models-with-local-river-data-d32a22d1",
+      "title": "Google flood forecasting: local river data improves a 279-gauge pilot",
+      "dateNote": "December 8 · 14:34 PST.",
+      "summary": "Google and national agencies report better median forecast skill after adding local historical data, while local operational models retain advantages.",
+      "body": "Google and national agencies in Czechia, Nigeria, Uruguay and Vietnam evaluated global flood models in a WMO pilot covering 279 gauges. Adding local historical observations raised median KGE from 0.57 to 0.73 and NSE from 0.51 to 0.64.\n\nCzech operational models remained better at zero-to-one-day forecasts. National agencies remain responsible for authoritative warnings. The results describe a pilot, not evidence that a global model can replace local expertise.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Google Research report",
+          "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+        },
+        {
+          "label": "WMO report",
+          "url": "https://library.wmo.int/idurl/4/70047"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.42,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Primary source is the Google Research report, jointly evaluating a flood-model pilot with named agencies.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "96979b08710227f2a9655c630406d5787c850fea5fa1b7db594f5dd9c72f1d2f"
+    },
+    {
+      "id": "ca2967914752",
+      "slug": "dreamlite2-targets-phone-scale-image-generation-and-editing-ca296791",
+      "title": "DreamLite2: a 0.39B image generation and editing model for phones",
+      "dateNote": "Submitted December 8 · announced December 9 · preprint.",
+      "summary": "The preprint combines efficient attention and multi-teacher distillation, with an author-reported speed result on an iPhone 17 Pro.",
+      "body": "DreamLite2 is a 0.39B image-generation and editing model combining linear and full attention with multi-teacher distillation. Generation and editing tasks are routed through different teachers.\n\nThe authors report four-step 1024-by-1024 generation in under three seconds on an iPhone 17 Pro. This suggests a route to local visual models with lower compute requirements, but the timing is an author measurement on that specific device, not a result for every phone. The preprint was submitted December 8 and announced December 9.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "arXiv paper and history",
+          "url": "https://arxiv.org/abs/2612.12225"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "image-and-vision",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.96,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "34fab60d3f761b530ff2c289023558f210e2112840ea211db6374ee7ae850e99"
+    },
+    {
+      "id": "c2df53dcf2ce",
+      "slug": "ai2-releases-specter3-scientific-embeddings-c2df53dc",
+      "title": "Ai2 SPECTER3: scientific embeddings with up to 32K-token context",
+      "dateNote": "December 8 · date only.",
+      "summary": "Four embedding models support longer scientific documents and passage retrieval, alongside SPECTERBench data and evaluation code.",
+      "body": "Ai2 released four SPECTER3 embedding models spanning 270M to 4B parameters, including a late-interaction model. They accept up to 32K tokens, compared with SPECTER2’s 512, and target scientific papers, passages and patents.\n\nAi2 also released SPECTERBench data and evaluation code. Longer-document and passage retrieval can help research tools find evidence beyond an abstract. The small variant’s model card specifies Apache 2.0; hardware requirements vary with the model and context length.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Ai2 announcement",
+          "url": "https://allenai.org/blog/specter3"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/collections/allenai/specter3"
+        },
+        {
+          "label": "Small model card",
+          "url": "https://huggingface.co/allenai/specter3-small"
+        }
+      ],
+      "classification": {
+        "company": "ai2",
+        "topic": "language-models",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.89
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "ai2"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "06f0fed88d23d3fee02b0086cbd29bba9961826433a91f3f1f906624b29b4dc8"
+    },
+    {
+      "id": "bc67c68b68df",
+      "slug": "minimax-m4-details-a-large-model-with-sparse-activation-bc67c68b",
+      "title": "MiniMax M4 report: 2.74T parameters, sparse activation and a million-token context",
+      "dateNote": "December 7 · preprint · dated catch-up.",
+      "summary": "MiniMax describes 66B active parameters per token; API access and promised model weights remain separate availability claims.",
+      "body": "The MiniMax M4 technical report describes 2.74T total parameters with 66B active per token and a one-million-token context. Its architecture choices include SSD-based cache to reduce pressure on accelerator memory.\n\nAPI access does not mean model weights are available. MiniMax says weights will follow safety evaluations, so this edition does not claim they can be downloaded. Specifications and results are developer-reported rather than independently validated. This December 7 preprint is included as dated catch-up.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Technical report and history",
+          "url": "https://arxiv.org/abs/2612.11484"
+        },
+        {
+          "label": "MiniMax announcement",
+          "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "label": "Official repository",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        }
+      ],
+      "classification": {
+        "company": "minimax",
+        "topic": "language-models",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "minimax"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "03b78ae6875ff8a150570eeb9ee3c5940417dfde223211e4f8d20223ed78bfa0"
+    },
+    {
+      "id": "a51e26952a52",
+      "slug": "codex-adds-scripted-cloud-runs-a51e2695",
+      "title": "OpenAI Codex 0.175.0: run Cloud tasks from the CLI",
+      "dateNote": "December 8 · 17:53 PST · stable.",
+      "summary": "The stable Codex release adds scripted Cloud runs, JSON streaming and worktree-wide diffs, with command migrations for existing scripts.",
+      "body": "OpenAI Codex 0.175.0 adds codex exec --cloud so scripts can start Cloud work, resume Cloud threads and stream JSON. Its /diff command now includes staged, unstaged and untracked work across the worktree.\n\nThe release removes the legacy codex cloud and codex apply commands; existing automation should migrate to exec --cloud. Legacy -c/--config overrides are deprecated and restricted. Four additional builds in the coverage window are prereleases; their tags alone do not establish new features.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Official release",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0"
+        },
+        {
+          "label": "Official comparison",
+          "url": "https://github.com/openai/codex/compare/rust-v0.174.0...rust-v0.175.0"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.89
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "608534b3ce78e3bb15c8ecc7c62a7d7841b7fd4a614016bf0b801fc83f52cdb5"
+    },
+    {
+      "id": "9dfa83118f7a",
+      "slug": "rsi-exam-tests-self-improvement-on-hidden-evaluations-9dfa8311",
+      "title": "RSI-Exam 1.0: testing AI self-improvement with hidden evaluations",
+      "dateNote": "Submitted December 8 · announced December 9 · preprint.",
+      "summary": "An 80-task benchmark separates improvement on private evaluations from tuning to visible tests.",
+      "body": "RSI-Exam 1.0 contains 80 tasks across six domains: 35 public and 45 private. Agents receive 12 hours to improve their method, allowing hidden inputs to separate genuine improvement from tuning to visible tests.\n\nAcross 19 model-and-harness systems, the strongest reported result is 48.7/100. That is a normalized score, not a success percentage. Every system performs worse on hidden than visible evaluations. The preprint helps test recursive self-improvement claims without settling whether such improvement is possible; it was submitted December 8 and announced December 9.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "arXiv paper and history",
+          "url": "https://arxiv.org/abs/2612.12838"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.88,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "b138b427b74adc6a2bed42fc09f0c2d35d0cdeda52aa6874ac0ddf7ddd710959"
+    },
+    {
+      "id": "9b2cf1fce42b",
+      "slug": "anthropic-tests-the-cost-of-rigid-agent-workflows-9b2cf1fc",
+      "title": "Anthropic agent harness study: the cost of mandatory review and delegation",
+      "dateNote": "December 8 · date only.",
+      "summary": "A small Opus 5.5 support-desk experiment found higher costs from rigid workflow checks without a measured quality gain.",
+      "body": "Anthropic tested rigid agent workflows on 44 support tickets using Opus 5.5. Its engineering report describes roughly 23% higher cost for required follow-up checks, 89% for reviewing every tool call and 55% for mandatory fact-finding delegation, without a measured quality gain.\n\nThe report argues for testing whether workflow constraints designed for older models still help newer ones. These narrow experiments are not a general reason to remove safety checks or verification. This is an official developer report, not a peer-reviewed result.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic developer report",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.91
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "32fef2fa76a8f1f336997142491036957271671eb3e0625919e02158d7456941"
+    },
+    {
+      "id": "8ab81f72a8f0",
+      "slug": "openworker-draws-attention-as-a-local-desktop-agent-8ab81f72",
+      "title": "OpenWorker: a local desktop agent and Harness SDK on GitHub Trending",
+      "dateNote": "Trend snapshot December 9 · 08:57 PST · established project.",
+      "summary": "The established MIT-licensed project combines approval controls, durable sessions and cloud or local model configurations.",
+      "body": "OpenWorker’s repository describes a desktop agent and Harness SDK with approval controls, streamed events and durable sessions. The MIT-licensed project supports cloud model APIs or local Ollama configurations.\n\nGitHub’s weekly Trending list showed 2,300 stars this week at 08:57 PST on December 9. No new launch date was established; this is an established-project spotlight. Platform support and unsigned beta builds remain relevant to evaluation, and repository-described capabilities are not a verified security guarantee.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Repository and requirements",
+          "url": "https://github.com/andrewyng/openworker"
+        },
+        {
+          "label": "GitHub weekly trending",
+          "url": "https://github.com/trending?since=weekly"
+        }
+      ],
+      "sectionRank": 2,
+      "classification": {
+        "company": "other-labs",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.7,
+          "topic": 0.53
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "The owner-maintained OpenWorker repository describes a community desktop-agent tool and SDK, not an academic paper or a model-vendor release.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "49c6f2ef204a17e5d6bed4f40ce62ebc508fee0f6877eb6b80b5dcc6285eda49"
+    },
+    {
+      "id": "5d520d916f91",
+      "slug": "speak-early-commit-late-separates-speech-from-decisions-5d520d91",
+      "title": "Sophon Realtime v2: Speak Early, Commit Late for voice agents",
+      "dateNote": "Submitted December 8 · announced December 9 · preprint.",
+      "summary": "The Speak Early, Commit Late preprint separates speech production from reasoning, trading a small delay for better author-reported accuracy.",
+      "body": "Sophon Realtime v2 separates voice production from reasoning and uses a commitment policy to delay firm answers until evidence is ready. The Speak Early, Commit Late preprint evaluates the same weights on 1,000 Big Bench Audio examples.\n\nThe authors report accuracy increasing from 83.1% to 97.6% and retractions falling from 11.6% to 2.2%, with 0.34 seconds more delay before the first sound. That trade-off matters for fast, reliable voice interaction. Results are author-reported and were not independently reproduced here. The paper was submitted December 8 and announced December 9.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "arXiv paper and history",
+          "url": "https://arxiv.org/abs/2612.12517"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "audio-and-speech",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.75,
+          "topic": 0.89
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "9c1223317670f62e21407e286cba12415588130b6af4f195feb23fe739515a51"
+    },
+    {
+      "id": "54a0c1c762b8",
+      "slug": "ai2-releases-molmo3-for-spatial-understanding-54a0c1c7",
+      "title": "Ai2 Molmo3: open models for spatial understanding and 2D/3D grounding",
+      "dateNote": "December 3 · dated catch-up.",
+      "summary": "Molmo3 adds geometry and spatial-action capabilities with released weights, data and code; it is a model release, not a robot launch.",
+      "body": "Ai2’s Molmo3 models target distance, surface normals, 2D/3D grounding and correspondences involving hidden objects. The 4B- and 8B-labelled variants add spatial understanding and spatial-action capabilities.\n\nAi2 released model weights, data and code, and the Molmo3-8B model card specifies Apache 2.0. This can support spatial applications, but it is not a new physical robot or proof of general robot competence. The December 3 release is identified as dated catch-up in the December 9 edition.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Ai2 announcement",
+          "url": "https://allenai.org/blog/molmo3"
+        },
+        {
+          "label": "Ai2 release on Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        },
+        {
+          "label": "Model card",
+          "url": "https://huggingface.co/allenai/Molmo3-8B"
+        }
+      ],
+      "classification": {
+        "company": "ai2",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.86
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "ai2"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "b42c14204295ef85767b33a1bc3ec01d77973cbcf55988efe7065c3faa20ce98"
+    },
+    {
+      "id": "46d3b1662b96",
+      "slug": "chrome-devtools-mcp-expands-browser-inspection-46d3b166",
+      "title": "Chrome DevTools MCP 1.16.0: comment tools and scoped accessibility snapshots",
+      "dateNote": "Release December 9 · trend snapshot 08:57 PST.",
+      "summary": "The release expands browser inspection for agents and appeared on GitHub’s daily Trending list with a dated activity count.",
+      "body": "Chrome DevTools MCP 1.16.0 enables comment tools, adds element-scoped accessibility snapshots and introduces --rpc-timeout. It also fixes navigation and cancelled evaluations. The Apache 2.0 project connects agents to a live Chrome browser and requires a supported Node.js and Chrome setup.\n\nGitHub’s daily Trending list showed 577 stars today at the December 9 observation time of 08:57 PST. That is a discovery signal, not a quality score. No installation was run for this review; the release date is December 9.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Official release",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "label": "GitHub daily trending",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "google",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.65,
+          "topic": 0.5
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Official Chrome DevTools MCP release adds inspection tools for coding agents; it is developer tooling rather than a general model release.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "e62bfa026f7d2616d6175cd8ba7ada414ffd0ebdf696cac2d81e0d697585148e"
+    },
+    {
+      "id": "31aa6ad443ca",
+      "slug": "dial-discusses-local-coding-agent-workflows-31aa6ad4",
+      "title": "Dial: local coding-agent workflows with checkpoints and undo",
+      "dateNote": "HN December 8 · 15:57 PST · launch date unverified.",
+      "summary": "An HN discussion highlights an MIT-licensed coding agent with review checkpoints and optional operating-system sandboxing.",
+      "body": "Dial’s repository describes a coding agent with hosted or local model support, review checkpoints, undo and optional operating-system sandboxing. Those features can help users inspect and recover work, but repository claims are not an independent security assessment.\n\nThe HN discussion is dated December 8 at 15:57 PST. It showed 16 points and 11 comments at 08:58 PST on December 9. The discussion timestamp does not establish the product’s launch date, which remains unverified.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Official project",
+          "url": "https://dial.rootatlas.dev/"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/KiidxAtlas/dial"
+        },
+        {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50816521"
+        }
+      ],
+      "sectionRank": 2,
+      "classification": {
+        "company": "independent-research",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.71,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "7206eeb9e9b6b869af7c46e9c223336872ac92d1f846d896087a32e1a1111466"
+    },
+    {
+      "id": "30296422636d",
+      "slug": "raspberry-pi-explains-how-to-run-a-local-language-model-30296422",
+      "title": "Raspberry Pi local AI tutorial: run Ollama and Open WebUI on a Pi 5",
+      "dateNote": "December 9 · date only · tutorial.",
+      "summary": "A December 9 guide demonstrates a local language-model project using existing hardware, not a new device launch.",
+      "body": "Raspberry Pi’s December 9 tutorial runs Ollama on a Raspberry Pi 5 and adds Open WebUI for access over the local network. Its example uses llama3.2:1b, and later material discusses AI HAT+ 2.\n\nThis is a practical local-AI tutorial on existing hardware, not a device launch. Memory and compute limits remain relevant. The supplied sources do not establish a new hardware price or an independent speed benchmark.",
+      "section": "Hardware projects",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Official Raspberry Pi tutorial",
+          "url": "https://www.raspberrypi.com/news/run-a-local-llm-ai-projects-with-raspberry-pi/"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.82,
+          "topic": 0.82
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "51cc275a15f4026dfce95c2b1a4c61bb63ee8c42ddd3822ca91e7fe66898dac8"
+    },
+    {
+      "id": "23fd87ab125e",
+      "slug": "theta-explores-learning-directly-from-model-weights-23fd87ab",
+      "title": "Theta: WeightSpace Labs explores learning directly from model weights",
+      "dateNote": "Original December 8; HN December 9 · 06:59 PST.",
+      "summary": "A 3B model trained on weight-space data aims to encode and generate other models, with a dated HN discussion snapshot.",
+      "body": "WeightSpace Labs and the University of St. Gallen describe Theta, a 3B model trained on 50,000 curated model weights. The research explores representations beyond text tokens, aiming to encode and generate other models. Its limits depend on model formats and training data.\n\nThe original announcement is dated December 8, without a verified publication hour. Its HN submission is dated December 9 at 06:59 PST; HN showed 166 points and 76 comments at 08:58 PST. Those counts measure discussion, not validated research results.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Original research announcement",
+          "url": "https://weightspacelabs.ai/theta/"
+        },
+        {
+          "label": "Official repository",
+          "url": "https://github.com/weightspacelabs/theta"
+        },
+        {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50823377"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.71
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "8aac1d0116699078ebbd7a968b69af55a816cb38b6efe2cc716ccf7bbfb88b85"
+    },
+    {
+      "id": "1458facbafdc",
+      "slug": "claude-code-adds-managed-effort-and-sign-in-controls-1458facb",
+      "title": "Claude Code 2.1.340: managed effort levels and enterprise sign-in controls",
+      "dateNote": "December 8 · 14:05 PST.",
+      "summary": "Anthropic adds managed effort locks, eligible Vertex sign-in and a setting that can reject requests until required organization settings load.",
+      "body": "Claude Code 2.1.340 introduces lockedEffortLevel to lock effort through managed settings. Eligible Vertex organizations managed through the Anthropic Enterprise Admin Console can use Google /login.\n\nA gateway setting can reject requests when required organization settings have not loaded. Fixes also address missing resumed messages, slow MCP connections and unresponsive Git. These administrative controls depend on enterprise and provider configuration; they are not enabled for every user.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Official release",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+        },
+        {
+          "label": "Changelog",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-340"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.6
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "0a2c2c1be65b08637a94cb63d9083cf99b3adbb7393d54c5eb74ab14b951e697"
+    },
+    {
+      "id": "0cc1c749c69c",
+      "slug": "claude-turns-on-eligible-microsoft-365-write-tools-0cc1c749",
+      "title": "Claude Microsoft 365 connectors: write tools begin turning on for eligible accounts",
+      "dateNote": "December 9 · date only.",
+      "summary": "Some existing Team and Enterprise connectors gain write tools with Always ask approval, subject to eligibility and existing permission choices.",
+      "body": "Claude is gradually enabling Microsoft 365 write tools for eligible Team and Enterprise connectors first added before November 9. The default for newly enabled tools is Always ask approval; previously blocked tools and connectors remain blocked.\n\nExisting Always allow choices can affect automatic approvals, including scheduled tasks. Connector permissions therefore matter for what Claude can change in connected workplace data. The changelog is dated December 9 but supplies no exact release hour.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-09"
+      ],
+      "sources": [
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.9
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "companies": [
+          "anthropic",
+          "microsoft"
+        ]
+      },
+      "publishedDate": "2026-12-09",
+      "sourceTextHash": "7fbd10ba07716124045cb43b7f44daee8f178f517579873441470089475bfb4e"
+    },
+    {
       "id": "72ad31f74667",
       "slug": "show-hn-hotline-brings-self-hosted-ai-agent-teams-to-desktop-and-phone-72ad31f7",
       "title": "Show HN: Hotline brings self-hosted AI agent teams to desktop and phone",
@@ -3344,6 +3979,31 @@
       },
       "publishedDate": "2026-12-08",
       "sourceTextHash": "c7a0fed8388bf0c7967e7b85c6c9959899b8a21dabba631b9685b9ab114116f9"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-09",
+      "storyIds": [
+        "a51e26952a52",
+        "1458facbafdc",
+        "0cc1c749c69c",
+        "fef3b5b40966",
+        "d32a22d1a9f6",
+        "9b2cf1fce42b",
+        "c2df53dcf2ce",
+        "bc67c68b68df",
+        "54a0c1c762b8",
+        "9dfa83118f7a",
+        "5d520d916f91",
+        "ca2967914752",
+        "30296422636d",
+        "46d3b1662b96",
+        "8ab81f72a8f0",
+        "23fd87ab125e",
+        "31aa6ad443ca"
+      ],
+      "sourceRevision": "941e3c22559ee4eef0bffb874e42fe4f5b42511b"
     }
   ],
   "weeks": [

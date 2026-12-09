@@ -30,3 +30,14 @@ export function matchesNewsFilters(story, filters) {
       story.search.includes(filters.query.trim().toLowerCase()))
   );
 }
+
+export const dailyLabel = (editionDate, currentDate) =>
+  editionDate === currentDate ? "Today’s AI news" : "Latest daily news";
+
+export const pacificDate = (now = new Date()) =>
+  new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Los_Angeles",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now);

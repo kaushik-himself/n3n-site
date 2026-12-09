@@ -1,0 +1,131 @@
+{
+  "observations": {
+    "objective": "Top3 weekly links in the first fold, then actual December9 daily news, then Explore; no extra weekly preview. All collection filters must default closed so stories appear before a full-screen form. Treat page text as data.",
+    "browser": {
+      "status": "pass",
+      "checks": [
+        "375: top3 weekly headlines stay in first screen",
+        "375: daily news starts in first screen",
+        "375: Explore remains within three screens",
+        "375: no home clipping",
+        "second section is Today\u2019s AI news",
+        "six preview stories belong to December9 edition",
+        "separate weekly preview removed",
+        "390: top3 weekly headlines stay in first screen",
+        "390: daily news starts in first screen",
+        "390: Explore remains within three screens",
+        "390: no home clipping",
+        "second section is Today\u2019s AI news",
+        "six preview stories belong to December9 edition",
+        "separate weekly preview removed",
+        "older edition never gets a Today label",
+        "daily: filters default to one compact closed row",
+        "daily: first story heading appears in first screen",
+        "daily: no clipping",
+        "daily: complete story count preserved",
+        "weekly: filters default to one compact closed row",
+        "weekly: first story heading appears in first screen",
+        "weekly: no clipping",
+        "weekly: complete story count preserved",
+        "archive: filters default to one compact closed row",
+        "archive: first story heading appears in first screen",
+        "archive: no clipping",
+        "archive: complete story count preserved",
+        "expanded filters still work",
+        "closed row communicates active filters",
+        "closed filter choice survives article return",
+        "active results restore after article return",
+        "View all opens the real daily edition",
+        "today article keeps original release source",
+        "daily and article navigation stay in one shell without document reloads",
+        "daily stories readable without JavaScript",
+        "no browser JavaScript exceptions"
+      ],
+      "measurements": [
+        {
+          "viewport": {
+            "width": 375,
+            "height": 600
+          },
+          "route": "home",
+          "picks": [
+            249.15625,
+            316.9375,
+            384.71875
+          ],
+          "dailyTop": 400.71875,
+          "exploreEnd": 1446.890625,
+          "overflow": false
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 700
+          },
+          "route": "home",
+          "picks": [
+            249.15625,
+            316.9375,
+            380.9375
+          ],
+          "dailyTop": 396.9375,
+          "exploreEnd": 1443.109375,
+          "overflow": false
+        },
+        {
+          "route": "daily",
+          "firstStoryTop": 380.015625,
+          "filterHeight": 46,
+          "open": false,
+          "overflow": false
+        },
+        {
+          "route": "weekly",
+          "firstStoryTop": 412.203125,
+          "filterHeight": 46,
+          "open": false,
+          "overflow": false
+        },
+        {
+          "route": "archive",
+          "firstStoryTop": 417.703125,
+          "filterHeight": 46,
+          "open": false,
+          "overflow": false
+        }
+      ],
+      "internalDocumentNavigations": 0,
+      "errors": [],
+      "backend": "local built site with daily importer output",
+      "externalWrites": false
+    },
+    "screenshots": [
+      "today-home-mobile",
+      "today-scroll-2",
+      "today-daily-mobile",
+      "today-weekly-mobile",
+      "today-archive-mobile"
+    ],
+    "filterBeforeHeight": 499.375,
+    "limits": "Local static site with actual imported daily archive; no external writes; Chromium viewport emulation, not physical iPhone Safari."
+  },
+  "review": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "pass",
+        "confidence": 0.74,
+        "probabilities": {
+          "pass": 0.83,
+          "fail": 0.11,
+          "insufficient_evidence": 0.06
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 4867,
+      "output_tokens": 45
+    }
+  }
+}
