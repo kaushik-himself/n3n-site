@@ -1,5 +1,9 @@
 # Build log
 
+## 2026-12-09 · AI news follows the desktop sidebar layout
+The AI news anchor was missing the marker used by the sidebar CSS. At390px its text stayed visible in the icon rail while Home hid its text. Added a distinct navigation-link marker and included it in shared sizing, label and focus styles without letting the desktop-panel script intercept the route. Eleven browser checks pass at390px and1440px; the link opens /ai-news/ normally. Build and discovery pass. Evidence: assets/2026-12-09/sidebar-link-*.png, check-sidebar-link.js and sidebar-link-verification.json.
+Angle: [equip] An ordinary route link needs the same responsive styling as scripted navigation controls.
+
 ## 2026-12-09 · Top stories now fit in the first mobile screen
 Neha’s screenshot exposed a landing page that spent its first screen on branding, breadcrumbs, introduction and navigation. Replaced it with Weekly AI News, one coverage date, three compact linked headlines, then six additional weekly stories without repeating those picks. Full editions and the complete archive remain reachable; filters now live with the complete archive at /ai-news/archive/.
 Measured at390x700: first top story starts181px instead of676px (494px earlier); all three finish381px; weekly news starts397px instead of2163px (1766px earlier). Hardware/GitHub/HN browsing links finish1388px, within two viewport heights. All three priorities also pass375x600 and430x800. Primary headlines16px; main top-story targets64px or taller.
