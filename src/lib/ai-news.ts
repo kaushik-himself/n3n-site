@@ -1,4 +1,7 @@
 import snapshot from "../../content/ai-news.json";
+import highlights from "../../content/ai-news-highlights.json";
+import { groupStoriesByMonth } from "./news-browse.js";
+export { storyMonth, monthLabel, groupStoriesByMonth } from "./news-browse.js";
 
 export const companies: Record<string, string> = {
   openai: "OpenAI",
@@ -26,7 +29,7 @@ export const companies: Record<string, string> = {
   tsmc: "TSMC",
   industry: "AI industry",
   "independent-research": "Research teams",
-  "other-labs": "Other labs",
+  "other-labs": "Other labs & builders",
 };
 export const topics: Record<string, string> = {
   "coding-agents": "Coding agents",
@@ -43,6 +46,39 @@ export const topics: Record<string, string> = {
 };
 export const stories = snapshot.stories;
 export const weeks = snapshot.weeks;
+export const newsTypes: Record<string, string> = {
+  hardware: "Hardware projects",
+  github: "Trending GitHub repos",
+  "hacker-news": "Hacker News & launches",
+};
+export const sectionStories = (section: string) =>
+  stories
+    .filter((s) => s.section === section)
+    .sort(
+      (a, b) =>
+        b.coveredDates[0].localeCompare(a.coveredDates[0]) ||
+        ((a as any).sectionRank ?? 999) - ((b as any).sectionRank ?? 999),
+    );
+export const monthGroups = groupStoriesByMonth(stories);
+export function topStoriesForWeek(week: (typeof weeks)[number]) {
+  const picks =
+    (highlights as Record<string, { id: string; reason: string }[]>)[
+      week.slug
+    ] ?? [];
+  if (
+    picks.length > 3 ||
+    new Set(picks.map((p) => p.id)).size !== picks.length
+  ) {
+    throw new Error(`Invalid weekly highlights: ${week.slug}`);
+  }
+  return picks.map((pick) => {
+    const story = stories.find((s) => s.id === pick.id);
+    if (!story || !week.storyIds.includes(pick.id) || !pick.reason.trim()) {
+      throw new Error(`Highlight outside its weekly edition: ${pick.id}`);
+    }
+    return { story, reason: pick.reason };
+  });
+}
 export const storyPath = (story: (typeof stories)[number]) =>
   `/ai-news/story/${story.slug}/`;
 export const date = (value: string) =>
@@ -76,6 +112,16 @@ export function newsRoutes() {
     { path: undefined, kind: "home" },
     { path: "companies", kind: "companies" },
     { path: "topics", kind: "topics" },
+    ...Object.keys(newsTypes).map((slug) => ({
+      path: `section/${slug}`,
+      kind: "section",
+      key: slug,
+    })),
+    ...monthGroups.map((g) => ({
+      path: `month/${g.slug}`,
+      kind: "month",
+      key: g.slug,
+    })),
     ...weeks.map((w) => ({ path: w.slug, kind: "week", key: w.slug })),
     ...companyGroups.map((g) => ({
       path: `company/${g.slug}`,

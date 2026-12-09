@@ -52,7 +52,9 @@ TOPICS = {
     'research-and-evaluation': 'Benchmarks, scientific research, datasets and evaluation methods not covered by another topic',
     'business-and-policy': 'AI-company funding, index inclusion, reporting, export controls, industry regulation and business developments',
 }
-SECTIONS = {'product updates': 'Product updates', 'research & reports': 'Research & reports', 'papers': 'Papers'}
+SECTIONS = {'product updates': 'Product updates', 'research & reports': 'Research & reports', 'papers': 'Papers',
+            'hardware projects': 'Hardware projects', 'trending github repos': 'Trending GitHub repos',
+            'hacker news & launches': 'Hacker News & launches'}
 LINK = re.compile(r'\[([^\]]+)\]\(([^\s)]+)\)')
 
 
@@ -94,7 +96,7 @@ def source_identity(url, title):
 
 
 def parse_edition(markdown, date, include_stockduty=False):
-    """Only numbered stories from three public editorial sections can cross the boundary."""
+    """Only numbered stories from public editorial sections can cross the boundary."""
     section = None
     items = []
     for block in re.split(r'(?m)(?=^## |^\d+\. \*\*)', markdown):
@@ -135,7 +137,9 @@ def parse_edition(markdown, date, include_stockduty=False):
         slug = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')[:70].rstrip('-') + '-' + key[:8]
         items.append({'id': key, 'slug': slug, 'title': title, 'dateNote': date_note,
                       'summary': summary, 'body': text, 'section': section,
-                      'coveredDates': [date], 'sources': sources})
+                      'coveredDates': [date], 'sources': sources,
+                      **({'sectionRank': int(block.split('.', 1)[0])} if section in
+                         ('Hardware projects', 'Trending GitHub repos', 'Hacker News & launches') else {})})
     return items
 
 

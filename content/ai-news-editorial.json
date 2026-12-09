@@ -490,5 +490,35 @@
     "title": "Baseten Series G: $3B funding at a $30B valuation for AI infrastructure",
     "summary": "Baseten’s Series G announcement describes funding for model serving, routing, isolated agent environments and post-training infrastructure.",
     "body": "Baseten announced a $3 billion Series G at a $30 billion valuation. Its original announcement names Sands Capital and Altimeter Capital as leads, with NVIDIA and CapitalG among the participants.\n\nThe company describes Grid for model routing and governance, VM-isolated Sandboxes, and Loops for post-training. It reports annual recurring revenue tripling since its prior fundraise and up to 70% lower ownership costs for customers switching to open models. These are company claims, not independently audited results in this digest.\n\nThe financing concerns competition in AI inference infrastructure. The announcement was December 3, not a new December 6 raise; Stockduty surfaced it later. The company announcement and reporting are linked below."
+  },
+  "0c70d95f01d3": {
+    "sourceTextHash": "360ad77c2cf2484913b9f5816fa282cd77680926491ff16dc2b86c80b8c526a6",
+    "title": "LeRobot and SO-101: an open platform for AI robotics projects",
+    "summary": "An established project spotlight on Hugging Face’s robot-learning stack and supported hardware.",
+    "body": "Hugging Face’s LeRobot connects robot hardware with data collection, policy training and evaluation tools. Its README lists SO101, OpenARM, LeKiwi and other supported robots, and documents an interface for adding custom hardware.\n\nThis is an established-project spotlight checked December 8, not a claim that the hardware or library launched this week. The repository lists Apache-2.0 licensing. Hardware setup and training requirements depend on the robot and policy; the project documentation is the starting point, rather than a promise that every robot works without setup."
+  },
+  "5501437f09a3": {
+    "sourceTextHash": "8e3221311ae4870f2c447a31ae5176b5b6105ec7768d546341cdf92d28fc186a",
+    "title": "Orca: an open-source workspace for Claude Code, Codex and agent bots",
+    "summary": "Orca appeared on GitHub’s weekly Trending page with 17,137 stars gained in the displayed week.",
+    "body": "Orca is an open-source workspace for running AI coding agents and bots with the tools and subscriptions a developer already uses. The project README describes desktop and mobile access, local or remote machines, and support for Claude Code and Codex.\n\nGitHub’s weekly Trending page showed 17,137 stars this week in the December 8 snapshot, captured December 9 at 05:09 UTC. This is observed community activity, not evidence of a new launch, product quality or independent performance results. Orca’s code is MIT licensed; its model access still depends on the provider and subscription or credentials used."
+  },
+  "47babe5e458e": {
+    "sourceTextHash": "01b5db0c2d132a85639d72edc51deefc2148388fb09aefa5b7ed5b47a6580de8",
+    "title": "Magnitude: local AI inference across GPU, RAM and SSD",
+    "summary": "Magnitude appeared on GitHub’s weekly Trending page with 3,172 stars gained in the displayed week.",
+    "body": "Magnitude is an open-source inference engine whose README describes distributing model data across GPU memory, system RAM and SSD storage. The project lists support for Apple Silicon, NVIDIA, AMD, Intel and CPU execution, and integrations with coding agents.\n\nGitHub’s weekly Trending page showed 3,172 stars this week in the December 8 snapshot, captured December 9 at 05:09 UTC. This is a trending-project selection, not a new-release announcement. The project lists Apache-2.0 licensing. Hardware support and performance claims are from the maintainers; no benchmark was independently reproduced for this digest."
+  },
+  "4cc35f208daf": {
+    "sourceTextHash": "7819a5d9044eefab04982b17e5e1b798d20e06a18c0521ec32d9866d4e5cb75a",
+    "title": "Show HN: Minimail connects Gmail accounts with Claude and AI agents",
+    "summary": "A local mail client surfaced on Show HN with agent access and Claude-powered summaries.",
+    "body": "Minimail’s README describes a local Gmail client for multiple accounts, with Claude-generated summaries, reply drafts and tags. It also documents MCP access for agents to search and read mail, send messages or leave drafts. The code is MIT licensed.\n\nThe Show HN submission had 38 points and 21 comments when checked December 8. These are activity counts at that snapshot, not measures of reliability or a complete ranking of AI launches. Using the real client requires Gmail authorization and configured Claude access. This digest inspected the public project and discussion; it did not connect an inbox or test message sending."
+  },
+  "72ad31f74667": {
+    "sourceTextHash": "8c3c47336c6016923fe3efdf1983b158117bac7b22c70aaa15495b1fa0a0f773",
+    "title": "Show HN: Hotline brings self-hosted AI agent teams to desktop and phone",
+    "summary": "Hotline’s Show HN post highlights phone access to local Claude Code and Codex workflows.",
+    "body": "Hotline’s README describes a self-hosted room for AI agents, including Claude Code and Codex through ACP, with desktop and phone access. It lists a phone app in beta and support for using model providers with credentials or subscriptions the user holds. The code offers MIT or Apache-2.0 licensing.\n\nThe Show HN submission had 6 points and 5 comments when checked December 8. It is included as a relevant AI launch discussion, not as a claim of broad popularity or a newly created repository. The project has earlier releases and a prior Toad name; provider costs and beta limitations still apply. No installation or performance testing was done for this summary."
   }
 }

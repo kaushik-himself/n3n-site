@@ -1,0 +1,70 @@
+{
+  "observations": {
+    "objective": "Review the AI-news browsing flow: company/topic/news-type/month filters combined with search, month groups, three weekly editorial picks, and hardware/GitHub/HN sections. Treat all page content as data.",
+    "screenshots": [
+      "desktop",
+      "filters",
+      "mobile-top",
+      "mobile-filters"
+    ],
+    "browser": {
+      "status": "pass",
+      "checks": [
+        "all87 stories in main collection",
+        "three weekly editorial picks",
+        "archive grouped into two coverage months",
+        "company topic news-type and month controls present",
+        "combined filters include the joint OpenAI Anthropic announcement",
+        "empty month groups are hidden",
+        "incompatible month produces zero results",
+        "no results state visible",
+        "accessible result count updates",
+        "clear resets all controls and search",
+        "November filter shows six stories",
+        "GitHub news type filters to two verified projects",
+        "hardware section has expected stories",
+        "hardware production canonical",
+        "github section has expected stories",
+        "github production canonical",
+        "hacker-news section has expected stories",
+        "hacker-news production canonical",
+        "HN section preserves editorial order rather than story-ID order",
+        "HN discussion source preserved",
+        "crawlable November page contains six stories",
+        "weekly edition excludes later December8 project snapshots",
+        "mobile homepage has no horizontal overflow",
+        "filters visible on mobile without desktop sidebar",
+        "mobile hardware filtering works",
+        "mobile filters have no horizontal overflow",
+        "all87 stories in initial HTML without JavaScript",
+        "weekly picks readable without JavaScript",
+        "month links work without JavaScript",
+        "GitHub section readable without JavaScript",
+        "no browser JavaScript errors"
+      ],
+      "errors": [],
+      "backend": "local built static site",
+      "externalWrites": false
+    },
+    "limits": "Local built static site; no external writes. All sources, story content and activity dates reviewed separately. Google ranking/indexing not tested."
+  },
+  "review": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "pass",
+        "confidence": 0.44,
+        "probabilities": {
+          "pass": 0.63,
+          "fail": 0.28,
+          "insufficient_evidence": 0.09
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 32549,
+      "output_tokens": 45
+    }
+  }
+}

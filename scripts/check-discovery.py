@@ -118,6 +118,23 @@ for week in news['weeks']:
     page=Page();page.feed(source)
     expected={'/ai-news/story/'+s['slug']+'/' for s in news['stories'] if s['id'] in week['storyIds']}
     assert expected.issubset(set(page.links)), (path,'Weekly stories absent without JavaScript')
+for month in {s['coveredDates'][0][:7] for s in news['stories']}:
+    path='/ai-news/month/'+month+'/'
+    assert path in news_paths, (path,'Missing month sitemap entry')
+    page=Page();page.feed((root/path.lstrip('/')/'index.html').read_text())
+    expected={'/ai-news/story/'+s['slug']+'/' for s in news['stories'] if s['coveredDates'][0].startswith(month)}
+    assert expected.issubset(set(page.links)), (path,'Monthly stories absent without JavaScript')
+for slug,section in [('hardware','Hardware projects'),('github','Trending GitHub repos'),('hacker-news','Hacker News & launches')]:
+    path='/ai-news/section/'+slug+'/'
+    assert path in news_paths, (path,'Missing project/community sitemap entry')
+    page=Page();page.feed((root/path.lstrip('/')/'index.html').read_text())
+    assert all('/ai-news/story/'+s['slug']+'/' in page.links for s in news['stories'] if s['section']==section), path
+source=(root/'ai-news/index.html').read_text()
+assert all('id="'+field+'"' in source for field in ['filter-company','filter-topic','filter-type','filter-month','top-news-title'])
+highlights=json.loads(Path('content/ai-news-highlights.json').read_text())
+for pick in highlights.get(news['weeks'][0]['slug'],[]):
+    story=next(s for s in news['stories'] if s['id']==pick['id'])
+    assert story['id'] in news['weeks'][0]['storyIds'] and '/ai-news/story/'+story['slug']+'/' in news_index.links
 feed=ET.parse(root/'ai-news/rss.xml')
 assert feed.findall('./channel/item'), 'Empty news RSS'
 print(f'PASS {len(news_paths)} static news pages, citations, unique titles, breadcrumbs, no-JS weekly links, RSS and public-only HTML')

@@ -118,5 +118,25 @@
   "b6f089369814": {
     "includeInAINews": false,
     "reason": "A quantum-company shareholder resale filing has no substantive AI development in the reviewed story."
+  },
+  "5501437f09a3": {
+    "company": "other-labs",
+    "topic": "coding-agents",
+    "reason": "Original owner-maintained repository describes a community AI tool, not an academic paper or a product released by the model provider it uses. Group under other labs and builders."
+  },
+  "47babe5e458e": {
+    "company": "other-labs",
+    "topic": "infrastructure",
+    "reason": "Original owner-maintained repository describes a community AI tool, not an academic paper or a product released by the model provider it uses. Group under other labs and builders."
+  },
+  "4cc35f208daf": {
+    "company": "other-labs",
+    "topic": "agents-and-automation",
+    "reason": "Original owner-maintained repository describes a community AI tool, not an academic paper or a product released by the model provider it uses. Group under other labs and builders."
+  },
+  "72ad31f74667": {
+    "company": "other-labs",
+    "topic": "coding-agents",
+    "reason": "Original owner-maintained repository describes a community AI tool, not an academic paper or a product released by the model provider it uses. Group under other labs and builders."
   }
 }
