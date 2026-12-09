@@ -84,5 +84,39 @@
         "url": "https://github.com/microsoft/FreeHand"
       }
     ]
+  },
+  "06a4ed644b1e": {
+    "includeInAINews": true,
+    "reason": "The investigation concerns AI-chip distribution and export controls. Keep the witness-versus-target distinction and attributed reporting."
+  },
+  "abe6b0b7ca06": {
+    "includeInAINews": true,
+    "reason": "Congressional scrutiny of AI-chip export compliance is an AI-industry policy development. Allegations must remain attributed."
+  },
+  "0f8fb7e3e70b": {
+    "includeInAINews": true,
+    "reason": "The post-hearing update concerns oversight of an AI-compute supplier and possible board testimony, not proven wrongdoing."
+  },
+  "36f10949b6a0": {
+    "includeInAINews": true,
+    "reason": "Index inclusion is a material business development for an AI company. Keep the future effective date and avoid share-price or fund-flow promises."
+  },
+  "1ff5a18bdb0a": {
+    "includeInAINews": true,
+    "reason": "The AI-compute supplier reports a material disclosure/control development. Preserve the filing statement that prior financials were not misstated."
+  },
+  "f90f8a975cda": {
+    "includeInAINews": true,
+    "reason": "Advanced-chip manufacturing is AI infrastructure. Report only the confirmed ceremony; do not invent investment, capacity or production dates."
+  },
+  "e95b67b19d70": {
+    "includeInAINews": true,
+    "reason": "The signing update includes an explicit data-center generation/transmission funding requirement relevant to AI infrastructure. Attribute the fact sheet and do not claim a full statutory analysis.",
+    "company": "industry",
+    "topic": "business-and-policy"
+  },
+  "b6f089369814": {
+    "includeInAINews": false,
+    "reason": "A quantum-company shareholder resale filing has no substantive AI development in the reviewed story."
   }
 }

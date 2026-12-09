@@ -1,0 +1,65 @@
+{
+  "originalStories": 71,
+  "rewrittenOriginalStories": 71,
+  "stockdutyStories": 11,
+  "totalStories": 82,
+  "existingUrlsCitationsPublicationDatesPreserved": true,
+  "allOriginalTitlesSummariesBodiesRewritten": true,
+  "editorialCoverage": 82,
+  "tests": {
+    "python": 18,
+    "worker": 4,
+    "buildPages": 117,
+    "discoveryNewsPages": 110,
+    "wranglerDryRun": "pass"
+  },
+  "editorialReview": {
+    "model": "jev-1.14.0",
+    "initialStories": 71,
+    "revisedFlaggedOriginalStories": 5,
+    "followupStories": 16,
+    "remainingFlagsReviewed": {
+      "9545b97f7d88": "Clarity flag: headline names author and concrete AI training reward issue; original source confirms named authors and conditional theoretical analysis. Accepted without further changes.",
+      "054ebfa4e23c": "Faithfulness flag: checked source against rewrite sentence by sentence; replay-only 93% result, Enterprise refusal strings, Rust implementation, bypass and false-positive caveats all retained. Accepted.",
+      "e95b67b19d70": "Clarity flag: headline identifies US data-center permitting and power requirements, the reader topic. Full law title and attribution retained in body. Accepted."
+    }
+  },
+  "rankingOrSearchVolumeMeasured": false,
+  "automation": {
+    "id": "publish-ai-news-weekly-to-n3n-lol",
+    "schedule": "Monday 10am America/Los_Angeles",
+    "aiOnlyStockduty": true,
+    "requireReviewedCopy": true
+  },
+  "browser": {
+    "status": "pass",
+    "assertions": 26,
+    "consoleErrors": 0,
+    "desktop": "1440x1000",
+    "mobile": "390x844",
+    "noJavaScript": "pass",
+    "backend": "local built static site",
+    "externalWrites": false,
+    "harnessCorrection": "Changed the new Baseten test locator from h2 to the actual h3; reran all26 checks successfully."
+  },
+  "jevUIReview": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "pass",
+        "confidence": 0.77,
+        "probabilities": {
+          "pass": 0.85,
+          "fail": 0.13,
+          "insufficient_evidence": 0.02
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 29432,
+      "output_tokens": 45
+    },
+    "schemaCorrection": "First review request rejected with HTTP422 due to an unsupported options field; corrected to the existing adapter criteria map, then review passed."
+  }
+}

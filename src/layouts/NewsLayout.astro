@@ -1,7 +1,7 @@
 ---
 import SiteHead from "../components/SiteHead.astro";
 import "../styles/news.css";
-const { title, description, publishedTime, breadcrumbs = [] } = Astro.props;
+const { title, headline, description, publishedTime, breadcrumbs = [] } = Astro.props;
 const breadcrumbData = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -23,6 +23,7 @@ const breadcrumbData = {
   <head>
     <SiteHead
       title={title}
+      headline={headline}
       description={description}
       publishedTime={publishedTime}
     />

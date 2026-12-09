@@ -109,6 +109,8 @@ for story in news['stories']:
     assert all(citation['url'] in page.links for citation in story['sources']), path
     assert ' '.join(story['body'].removeprefix('Key insight: ').split()) in ' '.join(' '.join(page.text).split()), (path,'Full story missing from initial HTML')
     assert any(item['@type']=='BlogPosting' for item in page.schema[0]['@graph']), path
+    article=next(item for item in page.schema[0]['@graph'] if item['@type']=='BlogPosting')
+    assert article['headline']==story['title'], (path,'Structured headline differs from edited story title')
     assert path in news_index.links or any(story['id'] in w['storyIds'] for w in news['weeks']), path
 for week in news['weeks']:
     path='/ai-news/'+week['slug']+'/'
