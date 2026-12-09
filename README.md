@@ -72,3 +72,55 @@ phone layouts, and test window controls, app navigation, direct article URLs,
 and the embedded Reading Room. After deploying, verify the actual custom domains
 and the rendered homepage; a passing build alone does not prove the new design
 is live.
+
+## AI News Weekly
+
+`/ai-news/` is a clean, static reading section, separate from the desktop shell.
+Its latest-week index links to permanent weekly editions, company/topic collections,
+and individual source-linked stories. Normal links and complete HTML work without
+JavaScript. Search progressively filters the current collection. Pages include
+canonical/social metadata, breadcrumbs and article or item-list structured data;
+the sitemap and `/ai-news/rss.xml` are built from the checked-in public snapshot.
+
+The private `neha-nupoor/daily-ai-digest` GitHub archive is the input. Only numbered
+stories in Product updates, Research & reports, and Papers are exported. Stockduty,
+coverage notes, agent selections and operational logs are excluded. Summaries retain
+rollout limits, claim attribution, preprint labels and original citations. Dates on
+cards are coverage dates; the original date note is preserved on each story.
+
+Run the importer from the configured Infisical directory, with the website path:
+
+```sh
+infisical run --env=dev --silent -- python3 /Users/neha/Neha/Devpod/n3n-site/scripts/sync_ai_news.py --review-file /Users/neha/Neha/Devpod/n3n-site/content/ai-news-label-reviews.json
+```
+
+Default: the preceding complete Monday–Sunday week in America/Los_Angeles.
+For backfill, pass `--since YYYY-MM-DD --until YYYY-MM-DD`, using Mondays and an
+exclusive end. All daily editions must be available at one pinned Git revision;
+missing editions fail before replacing the public snapshot. The website build
+uses `content/ai-news.json` and requires no private archive or classifier credentials.
+
+Jev (`jev-latest`, currently resolved in the snapshot) classifies the primary
+organization and topic. Low-confidence results stop publication. Inspect
+`src/generated/ai-news-review.json`, verify the uncertainty against original
+sources, and add an explicit company/topic/reason resolution keyed by story ID to
+`content/ai-news-label-reviews.json`; then rerun with `--review-file`. Successful
+results are cached locally, so reruns do not repeat paid calls. Editorial resolutions
+can also correct a confident misclassification. Explicit joint announcements appear
+under every company named in their headline. Taxonomy labels are navigation aids,
+not independently verified authorship claims.
+
+The requested weekly publishing job runs Monday at 10 a.m. Pacific. It imports
+all completed weeks after the latest published one, checks the public-only diff,
+runs tests, build, discovery and browser checks, then commits and pushes a dedicated
+branch. It opens a draft PR, checks the scoped change, merges normally when checks
+pass, and deploys the merged source through the existing Cloudflare Worker. It never
+changes account IDs, domains or credentials to bypass access failures. Deployments
+must be verified on the real `/ai-news/`, weekly, company, topic and story URLs.
+A successful push or local build is not evidence that the website updated.
+
+Initial deployment is blocked: the saved Cloudflare login can access only account
+`ff9e65f2089337b3ca6ce3a54030de9a`; this site's configuration pins account
+`56f0fb415275dd4188e7a83c230c6bc0`. The latter returns authentication error 10000.
+No account or route was changed. Restore authorized access to the site's account
+before deploying this change or the scheduled weekly updates.

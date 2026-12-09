@@ -1,0 +1,77 @@
+---
+import SiteHead from "../components/SiteHead.astro";
+import "../styles/news.css";
+const { title, description, publishedTime, breadcrumbs = [] } = Astro.props;
+const breadcrumbData = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { name: "Home", url: "/" },
+    { name: "AI News", url: "/ai-news/" },
+    ...breadcrumbs,
+  ].map((b: any, i: number) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: b.name,
+    item: new URL(b.url, Astro.site).href,
+  })),
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <SiteHead
+      title={title}
+      description={description}
+      publishedTime={publishedTime}
+    />
+    <link
+      rel="preload"
+      href="/art-assets/fonts/manrope-latin-400.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="n3n AI News Weekly"
+      href="/ai-news/rss.xml"
+    />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(breadcrumbData).replace(/</g, "\\u003c")}
+    />
+  </head>
+  <body>
+    <a class="news-skip" href="#main">
+      Skip to content
+    </a>
+    <header class="news-header news-wrap">
+      <a class="news-wordmark" href="/">
+        n3n<span>.</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="/writing/">Writing</a>
+        <a href="/ai-news/" aria-current="page">
+          AI news
+        </a>
+        <a href="/reading/">Reading room</a>
+      </nav>
+    </header>
+    <main id="main" class="news-wrap">
+      <slot />
+    </main>
+    <footer class="news-footer news-wrap">
+      <p>
+        <a href="/">Neha Nupoor</a> · A working notebook on AI.
+      </p>
+      <nav aria-label="Footer">
+        <a href="/ai-news/rss.xml">RSS feed ↗</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+      </nav>
+    </footer>
+  </body>
+</html>
