@@ -1,0 +1,56 @@
+{
+  "trending": {
+    "url": "https://github.com/trending?since=weekly",
+    "observedAt": "2026-12-09T05:09:35.324Z",
+    "repos": [
+      {
+        "repo": "stablyai/orca",
+        "starsThisWeek": 17137
+      },
+      {
+        "repo": "magnitudedev/magnitude",
+        "starsThisWeek": 3172
+      }
+    ]
+  },
+  "projects": [
+    {
+      "url": "https://github.com/stablyai/orca",
+      "observedAt": "2026-12-09T05:46:09.525Z"
+    },
+    {
+      "url": "https://github.com/magnitudedev/magnitude",
+      "observedAt": "2026-12-09T05:10:24.882Z"
+    },
+    {
+      "url": "https://github.com/riseandignite/minimail",
+      "observedAt": "2026-12-09T05:02:38.371Z"
+    },
+    {
+      "url": "https://github.com/1broseidon/hotline",
+      "observedAt": "2026-12-09T06:12:42.906Z"
+    }
+  ],
+  "hardware": {
+    "url": "https://github.com/huggingface/lerobot",
+    "observedAt": "2026-12-09T02:25:22.747Z"
+  },
+  "hackerNews": {
+    "items": [
+      {
+        "id": 50807502,
+        "submittedAt": "2026-12-08T12:47:36Z",
+        "score": 38,
+        "comments": 21
+      },
+      {
+        "id": 50813415,
+        "submittedAt": "2026-12-08T19:39:22Z",
+        "score": 6,
+        "comments": 5
+      }
+    ],
+    "observedDatePacific": "2026-12-08",
+    "observationTimePrecision": "date"
+  }
+}

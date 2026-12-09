@@ -39,6 +39,15 @@ class NewsTests(unittest.TestCase):
         text = PUBLIC.replace('## Stockduty', '## Agent selections')
         self.assertEqual(len(news.parse_edition(text, '2026-12-01')), 2)
 
+    def test_project_and_community_sections_are_explicit_public_sections(self):
+        for section in ['Hardware projects', 'Trending GitHub repos', 'Hacker News & launches']:
+            text = PUBLIC.replace('## Product updates', '## ' + section)
+            stories = news.parse_edition(text, '2026-12-01')
+            self.assertEqual(len(stories), 2)
+            self.assertEqual(stories[0]['section'], section)
+            self.assertEqual(stories[0]['sectionRank'], 1)
+            self.assertNotIn('Private', json.dumps(stories))
+
     def test_unsafe_sources_and_private_text_fail_closed(self):
         for url in ['javascript:alert(1)', 'http://localhost/test', 'http://192.168.1.1/test',
                     'https://github.com/neha-nupoor/daily-ai-digest/blob/main/private.md']:

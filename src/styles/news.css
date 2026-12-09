@@ -596,3 +596,217 @@ h2 {
     font-size: 16px;
   }
 }
+
+/* Browse controls share the archive's quiet borders and blue links. */
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.news-top,
+.news-discover {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 36px;
+  margin-bottom: 40px;
+}
+.news-top .news-section-title {
+  margin-bottom: 12px;
+}
+.news-section-note {
+  font-size: 13px;
+  color: var(--muted);
+}
+.news-picks {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+.news-picks li {
+  display: flex;
+  gap: 14px;
+  min-width: 0;
+}
+.news-pick-number {
+  color: var(--accent);
+  font-size: 13px;
+  padding-top: 1px;
+}
+.news-picks h3 {
+  font-size: 19px;
+  line-height: 1.45;
+  letter-spacing: -0.4px;
+  margin-bottom: 12px;
+}
+.news-picks p:not(.news-card-meta) {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+.news-discover-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+.news-discover h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+.news-discover h3 a {
+  color: var(--accent);
+}
+.news-discover p {
+  font-size: 12px;
+  color: var(--muted);
+}
+.news-discover ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.news-discover li {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+.news-discover small {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.news-filters {
+  padding: 20px;
+  background: #fafafa;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-bottom: 32px;
+}
+.news-filters .news-search {
+  margin-bottom: 16px;
+}
+.news-filters label {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+}
+.news-filter-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+}
+.news-filter-row select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-height: 44px;
+  margin-top: 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: white;
+  color: #26232a;
+  font: inherit;
+  font-size: 13px;
+}
+.news-filter-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 14px;
+}
+.news-filter-footer p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+}
+.news-filter-footer button {
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: 12px;
+  min-height: 44px;
+  cursor: pointer;
+  padding: 4px 0 4px 12px;
+}
+.news-month-group + .news-month-group {
+  margin-top: 32px;
+}
+.news-month-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+.news-month-title h3 {
+  font-size: 18px;
+  margin-bottom: 0;
+}
+.news-month-title span {
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.news-months {
+  border-top: 1px solid var(--line);
+  margin-top: 60px;
+  padding-top: 32px;
+}
+.news-month-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.news-month-links a {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px;
+  display: grid;
+  gap: 6px;
+}
+.news-month-links strong {
+  font-size: 15px;
+}
+.news-month-links span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.news-month-links [aria-current] {
+  border-color: var(--accent);
+}
+@media (max-width: 800px) {
+  .news-picks,
+  .news-discover-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .news-month-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .news-filters {
+    padding: 16px;
+  }
+  .news-filters input,
+  .news-filter-row select {
+    font-size: 16px;
+  }
+  .news-filter-row,
+  .news-month-links {
+    grid-template-columns: 1fr;
+  }
+  .news-top .news-section-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .news-months .news-section-title {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}

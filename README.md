@@ -83,7 +83,7 @@ canonical/social metadata, breadcrumbs and article or item-list structured data;
 the sitemap and `/ai-news/rss.xml` are built from the checked-in public snapshot.
 
 The private `neha-nupoor/daily-ai-digest` GitHub archive is the input. Only numbered
-stories in Product updates, Research & reports, and Papers are exported, plus substantive AI-related Stockduty stories after a relevance screen. General market stories,
+stories in Product updates, Research & reports, Papers, Hardware projects, Trending GitHub repos, and Hacker News & launches are exported, plus substantive AI-related Stockduty stories after a relevance screen. General market stories,
 coverage notes, agent selections and operational logs are excluded. Summaries retain
 rollout limits, claim attribution, preprint labels and original citations. Dates on
 cards are coverage dates; the original date note is preserved on each story.
@@ -154,3 +154,29 @@ a passing AI reference in general markets does not. Duplicate official-source
 coverage is combined by source, keeping its existing URL and copy. Included stories
 retain the Stockduty feed and original reporting/announcement citations. This does
 not claim to scan every story on Stockduty itself.
+
+### Browsing, months and weekly picks
+
+The news homepage contains the full archive, grouped by the month of each story’s
+first coverage date. `/ai-news/month/YYYY-MM/` pages are static, canonical and
+included in the sitemap. Week pages still contain exactly their own edition.
+Search intersects company (including joint announcements), topic, news type and
+month filters. Clear filters resets all controls; empty groups disappear with no
+results. All stories remain readable without JavaScript, with direct company,
+topic, month and section links.
+
+`content/ai-news-highlights.json` stores three editorial picks and reasons per
+weekly slug. Picks must reference distinct story IDs in that edition; they are
+not an engagement ranking. Update this file with each complete weekly import.
+Project/community sections have dedicated `/ai-news/section/hardware/`,
+`/ai-news/section/github/` and `/ai-news/section/hacker-news/` routes. The public
+importer retains numbered `sectionRank` for these three sections so the most
+recent edition’s editorial order survives import.
+
+The December 8 starter selections were checked directly against official project
+repositories, GitHub’s weekly Trending page and HN item metadata. They are dated
+observations or established-project spotlights, not invented release dates. They
+are included in the full archive but not the earlier November 30–December 6 week.
+The daily newsletter automation now researches these three AI-only sections; the
+weekly publisher imports the same public headings. Source checks remain agent-run;
+this change does not add these sources to the separate newsletter candidate collector.

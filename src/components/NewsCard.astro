@@ -1,12 +1,16 @@
 ---
-import { companies, topics, storyPath, date } from "../lib/ai-news";
+import { companies, topics, storyPath, date, storyMonth } from "../lib/ai-news";
 const { story } = Astro.props;
 ---
 
 <article
   class="news-card"
   data-news-story
-  data-search={`${story.title} ${story.summary} ${companies[story.classification.company]} ${topics[story.classification.topic]}`.toLowerCase()}
+  data-companies={story.classification.companies.join(" ")}
+  data-topic={story.classification.topic}
+  data-type={story.section}
+  data-month={storyMonth(story)}
+  data-search={`${story.title} ${story.summary} ${story.classification.companies.map((c) => companies[c]).join(" ")} ${topics[story.classification.topic]} ${story.section}`.toLowerCase()}
 >
   <div class="news-card-meta">
     <a href={`/ai-news/company/${story.classification.company}/`}>
