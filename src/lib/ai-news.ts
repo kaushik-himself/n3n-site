@@ -62,9 +62,12 @@ export const sectionStories = (section: string) =>
 export const monthGroups = groupStoriesByMonth(stories);
 export function topStoriesForWeek(week: (typeof weeks)[number]) {
   const picks =
-    (highlights as Record<string, { id: string; reason: string }[]>)[
-      week.slug
-    ] ?? [];
+    (
+      highlights as Record<
+        string,
+        { id: string; reason: string; shortTitle?: string }[]
+      >
+    )[week.slug] ?? [];
   if (
     picks.length > 3 ||
     new Set(picks.map((p) => p.id)).size !== picks.length
@@ -76,7 +79,11 @@ export function topStoriesForWeek(week: (typeof weeks)[number]) {
     if (!story || !week.storyIds.includes(pick.id) || !pick.reason.trim()) {
       throw new Error(`Highlight outside its weekly edition: ${pick.id}`);
     }
-    return { story, reason: pick.reason };
+    return {
+      story,
+      reason: pick.reason,
+      title: pick.shortTitle || story.title,
+    };
   });
 }
 export const storyPath = (story: (typeof stories)[number]) =>
@@ -112,6 +119,7 @@ export function newsRoutes() {
     { path: undefined, kind: "home" },
     { path: "companies", kind: "companies" },
     { path: "topics", kind: "topics" },
+    { path: "archive", kind: "archive" },
     ...Object.keys(newsTypes).map((slug) => ({
       path: `section/${slug}`,
       kind: "section",

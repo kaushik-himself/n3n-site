@@ -129,8 +129,14 @@ for slug,section in [('hardware','Hardware projects'),('github','Trending GitHub
     assert path in news_paths, (path,'Missing project/community sitemap entry')
     page=Page();page.feed((root/path.lstrip('/')/'index.html').read_text())
     assert all('/ai-news/story/'+s['slug']+'/' in page.links for s in news['stories'] if s['section']==section), path
-source=(root/'ai-news/index.html').read_text()
-assert all('id="'+field+'"' in source for field in ['filter-company','filter-topic','filter-type','filter-month','top-news-title'])
+source=(root/'ai-news/archive/index.html').read_text()
+assert all('id="'+field+'"' in source for field in ['filter-company','filter-topic','filter-type','filter-month'])
+landing=(root/'ai-news/index.html').read_text()
+assert 'Weekly AI News</h1>' in landing and 'id="top-news-title"' in landing
+assert 'AI news, worth your time' not in landing and 'class="news-breadcrumb"' not in landing
+assert '/ai-news/archive/' in news_index.links
+for path in news_paths:
+    assert 'name="astro-view-transitions-enabled"' in (root/path.lstrip('/')/'index.html').read_text(), (path,'Client router absent')
 highlights=json.loads(Path('content/ai-news-highlights.json').read_text())
 for pick in highlights.get(news['weeks'][0]['slug'],[]):
     story=next(s for s in news['stories'] if s['id']==pick['id'])

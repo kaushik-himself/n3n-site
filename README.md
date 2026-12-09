@@ -157,8 +157,8 @@ not claim to scan every story on Stockduty itself.
 
 ### Browsing, months and weekly picks
 
-The news homepage contains the full archive, grouped by the month of each story’s
-first coverage date. `/ai-news/month/YYYY-MM/` pages are static, canonical and
+The complete archive at `/ai-news/archive/` is grouped by the month of each story’s
+first coverage date. The `/ai-news/` landing previews the latest weekly edition. `/ai-news/month/YYYY-MM/` pages are static, canonical and
 included in the sitemap. Week pages still contain exactly their own edition.
 Search intersects company (including joint announcements), topic, news type and
 month filters. Clear filters resets all controls; empty groups disappear with no
@@ -180,3 +180,25 @@ are included in the full archive but not the earlier November 30–December 6 we
 The daily newsletter automation now researches these three AI-only sections; the
 weekly publisher imports the same public headings. Source checks remain agent-run;
 this change does not add these sources to the separate newsletter candidate collector.
+
+### Compact mobile landing and client navigation
+
+The Weekly AI News landing leads with three concise linked top stories, then six
+additional stories from the latest complete week without repeating those picks.
+`shortTitle` in the weekly highlights file is optional; article titles and source
+content stay unchanged. The full weekly edition, complete searchable archive,
+company/topic/month groups and project/community sections remain direct links.
+
+`NewsLayout` uses Astro 4’s `ViewTransitions` client router with a persistent header
+and footer. Internal news links update the view and history without a document
+reload; direct URLs still render full initial content for search and no-JavaScript
+reading. Filter handlers initialize on `astro:page-load` and restore per-route state
+in memory when returning from an article. Do not add page-load-only bindings that
+stop working after a client transition.
+
+Mobile acceptance: all three top links fit in a 375×600 viewport first screen; weekly news
+begins in that screen; archive/filter/project links appear within three screens.
+Use 16px primary headlines and at least 44px main tap targets. The executable flow
+and before/after positions are in content/assets/2026-12-09/check-mobile-shell.js
+and mobile-shell-verification.json. Measurements are viewport emulation, not a
+real-device usability study.

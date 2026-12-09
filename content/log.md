@@ -1,5 +1,13 @@
 # Build log
 
+## 2026-12-09 · Top stories now fit in the first mobile screen
+Neha’s screenshot exposed a landing page that spent its first screen on branding, breadcrumbs, introduction and navigation. Replaced it with Weekly AI News, one coverage date, three compact linked headlines, then six additional weekly stories without repeating those picks. Full editions and the complete archive remain reachable; filters now live with the complete archive at /ai-news/archive/.
+Measured at390x700: first top story starts181px instead of676px (494px earlier); all three finish381px; weekly news starts397px instead of2163px (1766px earlier). Hardware/GitHub/HN browsing links finish1388px, within two viewport heights. All three priorities also pass375x600 and430x800. Primary headlines16px; main top-story targets64px or taller.
+Internal article and collection links now use Astro’s client router with a persisted header/footer. The tested flow recorded zero full document navigations; back/forward, route titles/canonicals and filter restoration pass. Direct URLs and no-JavaScript article/archive reading remain valid. All87 story records are unchanged. Source dates are available in a compact disclosure on article views.
+Proof: assets/2026-12-09/check-mobile-shell.js and mobile-shell-verification.json;45 browser assertions,19 Python tests,6 Node tests,129-page build, discovery for122 news pages and Wrangler dry run pass. Jev1.14.0 returned pass for mobile readability (0.92 confidence) and client navigation (1.0). These are Chromium viewport checks, not a real-device Safari or comprehension study. Weekly automation now preserves the compact layout and client-routing checks.
+Media: assets/2026-12-09/mobile-before.png → mobile-screen-1.png, mobile-screen-2.png, mobile-screen-3.png and mobile-redesign-desktop.png.
+Angle: [equip] Measure the first useful story’s position on a phone, not just whether the site has a mobile stylesheet.
+
 ## 2026-12-08 · Filterable AI archive, monthly pages and project discovery
 Added intersecting company/topic/news-type/month filters with search, result counts, reset and no-results states. The homepage now groups the full archive by first coverage month; dedicated month routes and project/community routes are static and included in the sitemap. Weekly pages retain their own editions, with three explicit editorial picks stored by story ID.
 Added five directly sourced December 8 selections: one established AI robotics project, two GitHub Trending projects and two Show HN discussions. Total: 87 stories, November 6 and December 81, with all 82 prior story records unchanged. These snapshots are not inserted into the earlier complete week. Activity counts are dated observations, not launch dates or evidence of quality.

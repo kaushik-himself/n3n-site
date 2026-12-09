@@ -1,0 +1,114 @@
+---
+import {
+  stories,
+  weeks,
+  topStoriesForWeek,
+  storyPath,
+  weekLabel,
+  companies,
+  newsTypes,
+  sectionStories,
+} from "../lib/ai-news";
+const week = weeks[0];
+const picks = week ? topStoriesForWeek(week) : [];
+const pickIds = new Set(picks.map((pick) => pick.story.id));
+const more = stories
+  .filter(
+    (story) => week?.storyIds.includes(story.id) && !pickIds.has(story.id),
+  )
+  .slice(0, 6);
+const visible = [...picks.map((p) => p.story), ...more];
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Weekly AI News",
+  itemListElement: visible.map((story, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: story.title,
+    url: new URL(storyPath(story), Astro.site).href,
+  })),
+};
+---
+
+<div class="news-landing">
+  <header class="news-landing-heading">
+    <h1>Weekly AI News</h1>
+    {week && <p>{weekLabel(week)}</p>}
+  </header>
+  {picks.length > 0 && (
+    <section class="news-brief" aria-labelledby="top-news-title">
+      <h2 id="top-news-title">Top this week</h2>
+      <ol>
+        {picks.map(({ story, title }, i) => (
+          <li>
+            <a href={storyPath(story)}>
+              <span class="news-brief-number" aria-hidden="true">
+                0{i + 1}
+              </span>
+              <h3>{title}</h3>
+              <span aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
+  <section class="news-weekly-list" aria-labelledby="weekly-news-title">
+    <div class="news-section-title">
+      <h2 id="weekly-news-title">Weekly news</h2>
+      <a href={week ? `/ai-news/${week.slug}/` : "/ai-news/archive/"}>
+        View all {week?.storyIds.length ?? "stories"} →
+      </a>
+    </div>
+    <ol>
+      {more.map((story) => (
+        <li data-weekly-preview>
+          <a href={storyPath(story)}>
+            <h3>{story.title}</h3>
+            <span class="news-weekly-meta">
+              {companies[story.classification.company]} · {story.section}
+            </span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+  <section class="news-explore" aria-labelledby="explore-title">
+    <h2 id="explore-title">Explore more</h2>
+    <a class="news-browse-all" href="/ai-news/archive/">
+      Search & filter all news <span aria-hidden="true">→</span>
+    </a>
+    <nav aria-label="Explore AI news">
+      <a href="/ai-news/companies/">Companies</a>
+      <a href="/ai-news/topics/">Topics</a>
+      <a href="/ai-news/archive/#months">By month</a>
+    </nav>
+    <div class="news-project-links">
+      {Object.entries(newsTypes).map(([slug, name]) => (
+        <a href={`/ai-news/section/${slug}/`}>
+          {name}
+          <span aria-hidden="true">→</span>
+        </a>
+      ))}
+    </div>
+    <details class="news-project-preview">
+      <summary>Latest project picks</summary>
+      {Object.values(newsTypes).map((section) => (
+        <ul>
+          {sectionStories(section)
+            .slice(0, 2)
+            .map((story) => (
+              <li>
+                <a href={storyPath(story)}>{story.title}</a>
+              </li>
+            ))}
+        </ul>
+      ))}
+    </details>
+  </section>
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify(schema).replace(/</g, "\\u003c")}
+  />
+</div>

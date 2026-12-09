@@ -2,14 +2,17 @@
   "2026-week-49": [
     {
       "id": "a7fac4d813fa",
+      "shortTitle": "Microsoft Freehand: an open-source AI agent harness",
       "reason": "Microsoft's open-source harness gives agents more control over how they work, with a resource meter to bound the experiment."
     },
     {
       "id": "d22e6ead4884",
+      "shortTitle": "OpenAI and Anthropic report cryptography findings",
       "reason": "Both labs report cryptography findings, but the methods remain undisclosed. The distinction between company claims and public evidence matters."
     },
     {
       "id": "d90cd4e913a4",
+      "shortTitle": "Qwen4 opens multimodal model weights",
       "reason": "Qwen's multimodal model weights give local-model builders a new option; the parameter-count correction matters when comparing it."
     }
   ]

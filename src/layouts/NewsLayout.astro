@@ -1,7 +1,14 @@
 ---
 import SiteHead from "../components/SiteHead.astro";
+import { ViewTransitions } from "astro:transitions";
 import "../styles/news.css";
-const { title, headline, description, publishedTime, breadcrumbs = [] } = Astro.props;
+const {
+  title,
+  headline,
+  description,
+  publishedTime,
+  breadcrumbs = [],
+} = Astro.props;
 const breadcrumbData = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -27,6 +34,7 @@ const breadcrumbData = {
       description={description}
       publishedTime={publishedTime}
     />
+    <ViewTransitions fallback="swap" />
     <link
       rel="preload"
       href="/art-assets/fonts/manrope-latin-400.woff2"
@@ -49,7 +57,7 @@ const breadcrumbData = {
     <a class="news-skip" href="#main">
       Skip to content
     </a>
-    <header class="news-header news-wrap">
+    <header class="news-header news-wrap" transition:persist="news-header">
       <a class="news-wordmark" href="/">
         n3n<span>.</span>
       </a>
@@ -64,7 +72,7 @@ const breadcrumbData = {
     <main id="main" class="news-wrap">
       <slot />
     </main>
-    <footer class="news-footer news-wrap">
+    <footer class="news-footer news-wrap" transition:persist="news-footer">
       <p>
         <a href="/">Neha Nupoor</a> · A working notebook on AI.
       </p>
