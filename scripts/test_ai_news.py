@@ -120,7 +120,7 @@ class NewsTests(unittest.TestCase):
         self.assertEqual(result['discovery'],'Stockduty and official sources')
         self.assertEqual(result['sources'][-1]['url'],'https://stockduty.xyz/')
 
-    def run_import(self, root, classifier, edition_fetch=None):
+    def run_import(self, root, classifier, edition_fetch=None, daily=None):
         today = dt.date.today()
         end = today - dt.timedelta(days=today.weekday())
         start = end - dt.timedelta(days=7)
@@ -129,9 +129,38 @@ class NewsTests(unittest.TestCase):
         with patch.object(news,'ROOT',root), patch.object(news,'DEST',root/'content/ai-news.json'), \
              patch.object(news,'gh',side_effect=github), patch.object(news,'classify',side_effect=classifier), \
              patch.object(news,'fetch_edition',side_effect=edition_fetch or (lambda date,revision:(date,PUBLIC))), \
-             patch.dict('os.environ',{'JEV_API_KEY':'test-only'}), patch('sys.argv',['sync','--since',str(start),'--until',str(end)]), \
+             patch.dict('os.environ',{'JEV_API_KEY':'test-only'}), patch('sys.argv',['sync','--date',daily] if daily else ['sync','--since',str(start),'--until',str(end)]), \
              patch('sys.stdout',new_callable=io.StringIO):
             news.main()
+
+    def test_daily_import_keeps_week_boundary_and_is_idempotent(self):
+        date = dt.datetime.now(news.ZoneInfo('America/Los_Angeles')).date().isoformat()
+        def classify(*args):
+            return {'company':'openai','topic':'coding-agents','model':'jev-test','confidence':{'company':1,'topic':1}}, {}
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory);(root/'content').mkdir()
+            weeks=[{'slug':'2026-week-49','start':'2026-11-30','end':'2026-12-06','storyIds':[]}]
+            (root/'content/ai-news.json').write_text(json.dumps({'stories':[],'weeks':weeks}))
+            self.run_import(root,classify,daily=date)
+            data=json.loads((root/'content/ai-news.json').read_text())
+            self.assertEqual(data['weeks'],weeks)
+            self.assertEqual(data['days'][0]['date'],date)
+            self.assertEqual(len(data['days'][0]['storyIds']),2)
+            before=(root/'content/ai-news.json').read_bytes()
+            self.run_import(root,classify,daily=date)
+            self.assertEqual((root/'content/ai-news.json').read_bytes(),before)
+
+    def test_quiet_daily_edition_does_not_borrow_other_stories_from_that_date(self):
+        date = dt.datetime.now(news.ZoneInfo('America/Los_Angeles')).date().isoformat()
+        def classify(*args):
+            return {'company':'openai','topic':'coding-agents','model':'jev-test','confidence':{'company':1,'topic':1}}, {}
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            self.run_import(root,classify,daily=date)
+            self.run_import(root,classify,lambda day,revision:(day,'## Papers\nNo qualifying new stories.'),daily=date)
+            data=json.loads((root/'content/ai-news.json').read_text())
+            self.assertEqual(len(data['stories']),2)
+            self.assertEqual(data['days'][0]['storyIds'],[])
 
     def test_import_is_idempotent_and_reuses_classifications(self):
         calls = []
@@ -145,6 +174,18 @@ class NewsTests(unittest.TestCase):
             self.run_import(root,classify)
             self.assertEqual(before,(root/'content/ai-news.json').read_bytes())
             self.assertEqual(len(calls),2)
+
+    def test_reimport_preserves_reviewed_company_grouping_after_title_rewrite(self):
+        def classify(*args):
+            return {'company':'openai','topic':'coding-agents','model':'jev-test','confidence':{'company':1,'topic':1},'taxonomyVersion':news.VERSION}, {}
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory);self.run_import(root,classify)
+            path=root/'content/ai-news.json';data=json.loads(path.read_text())
+            data['stories'][0]['title']='OpenAI tools on AWS: reviewed integration headline'
+            path.write_text(json.dumps(data));id=data['stories'][0]['id']
+            self.run_import(root,classify)
+            result=next(s for s in json.loads(path.read_text())['stories'] if s['id']==id)
+            self.assertEqual(result['classification']['companies'],['openai'])
 
     def test_incomplete_week_keeps_existing_snapshot(self):
         with tempfile.TemporaryDirectory() as directory:

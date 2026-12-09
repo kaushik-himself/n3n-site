@@ -275,6 +275,7 @@ def filter_stockduty(stories, key, reviews):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--date', help='Import one complete daily edition, without creating a weekly edition')
     parser.add_argument('--since', help='Monday YYYY-MM-DD; default previous complete week')
     parser.add_argument('--until', help='Exclusive Monday YYYY-MM-DD')
     parser.add_argument('--review-file', type=Path, help='Explicit editorial resolutions keyed by story ID, with company, topic and reason')
@@ -283,10 +284,18 @@ def main():
     parser.add_argument('--include-stockduty-ai', action='store_true', help='Screen Stockduty stories and include substantive AI news only')
     args = parser.parse_args()
     today = dt.datetime.now(ZoneInfo('America/Los_Angeles')).date()
-    end = dt.date.fromisoformat(args.until) if args.until else today - dt.timedelta(days=today.weekday())
-    start = dt.date.fromisoformat(args.since) if args.since else end - dt.timedelta(days=7)
-    if start.weekday() or end.weekday() or not start < end or end > today:
-        parser.error('Use completed Monday-to-Monday weeks, with an exclusive end no later than today')
+    if args.date:
+        if args.since or args.until:
+            parser.error('--date cannot be combined with --since or --until')
+        start = dt.date.fromisoformat(args.date)
+        end = start + dt.timedelta(days=1)
+        if start > today:
+            parser.error('A daily edition cannot be in the future')
+    else:
+        end = dt.date.fromisoformat(args.until) if args.until else today - dt.timedelta(days=today.weekday())
+        start = dt.date.fromisoformat(args.since) if args.since else end - dt.timedelta(days=7)
+        if start.weekday() or end.weekday() or not start < end or end > today:
+            parser.error('Use completed Monday-to-Monday weeks, with an exclusive end no later than today')
     key = os.environ.get('JEV_API_KEY') or os.environ.get('TYPESAFE_API_KEY')
     if not key:
         raise SystemExit('JEV_API_KEY or TYPESAFE_API_KEY is required through Infisical; snapshot unchanged')
@@ -306,17 +315,20 @@ def main():
     known_sources={source_identity(src['url'],s['title']):s for s in current['stories']+incoming if s['section']!='Stockduty' for src in s['sources']
                    if urlsplit(src['url']).path.rstrip('/') not in ('','/news','/blog','/changelog','/research','/papers') and 'release-notes' not in urlsplit(src['url']).path}
     filtered=[]
+    discovery_by_date = {date: [] for date in dates}
     for story in incoming:
         duplicate=next((known_sources.get(source_identity(src['url'],story['title'])) for src in story['sources']
                         if urlsplit(src['url']).path.rstrip('/') not in ('','/news','/blog','/changelog','/research','/papers')),None) if story['section']=='Stockduty' else None
         if duplicate:
+            for date in story['coveredDates']:
+                discovery_by_date[date].append(duplicate['id'])
             duplicate['coveredDates']=sorted(set(duplicate['coveredDates']+story['coveredDates']))
             duplicate['discovery']='Stockduty and official sources'
             for citation in story['sources']:
                 if 'stockduty.xyz' in citation['url'] and citation not in duplicate['sources']:duplicate['sources'].append(citation)
         else:filtered.append(story)
     incoming=filtered
-    if not incoming:
+    if not incoming and not args.date:
         raise ValueError('No public stories parsed; snapshot unchanged')
     stories = merge_stories(current['stories'], incoming)
     # Same content and taxonomy reuse their classifications, so repeat runs make no Jev calls.
@@ -365,14 +377,16 @@ def main():
         named = {'openai':r'\bOpenAI\b', 'anthropic':r'\bAnthropic\b', 'microsoft':r'\bMicrosoft\b',
                  'amazon':r'\b(?:AWS|Amazon)\b', 'google':r'\b(?:Google|DeepMind)\b', 'nvidia':r'\bNVIDIA\b',
                  'cerebras':r'\bCerebras\b','baseten':r'\bBaseten\b','tsmc':r'\bTSMC\b'}
-        item['classification']['companies'] = sorted({item['classification']['company']} | {c for c,pattern in named.items() if re.search(pattern,item['title'],re.I)})
+        if not item['classification'].get('companies') or item['classification']['company'] not in item['classification']['companies']:
+            item['classification']['companies'] = sorted({item['classification']['company']} | {c for c,pattern in named.items() if re.search(pattern,item['title'],re.I)})
     if errors or unresolved:
         report = ROOT / 'src/generated/ai-news-review.json'
         report.write_text(json.dumps({'errors':errors,'needsReview':unresolved,'tokens':tokens}, indent=2) + '\n')
         raise SystemExit(f'{len(errors)} classification errors, {len(unresolved)} uncertain stories. Review {report}; public snapshot unchanged. Successful classifications are cached.')
     stories = apply_editorial(stories, args.editorial_file or ROOT / 'content/ai-news-editorial.json', args.require_editorial)
     weeks = {w['slug']: w for w in current['weeks']}
-    day = start
+    # Daily publication never labels an incomplete week as a complete edition.
+    day = end if args.date else start
     while day < end:
         iso = day.isocalendar()
         slug = f'{iso.year}-week-{iso.week:02}'
@@ -382,7 +396,13 @@ def main():
         weeks[slug] = {'slug': slug, 'start': day.isoformat(), 'end': week_end.isoformat(),
                        'storyIds': ids, 'publishedDate': weeks.get(slug, {}).get('publishedDate', today.isoformat())}
         day += dt.timedelta(days=7)
+    days = {day['date']: day for day in current.get('days', [])}
+    for date in dates:
+        order = list(dict.fromkeys(s['id'] for s in incoming if date in s['coveredDates']))
+        order += [id for id in discovery_by_date[date] if id not in order]
+        days[date] = {'date': date, 'storyIds': order, 'sourceRevision': revision}
     data = {'schemaVersion': 1, 'stories': sorted(stories, key=lambda s: (s['coveredDates'][-1], s['id']), reverse=True),
+            'days': sorted(days.values(), key=lambda day: day['date'], reverse=True),
             'weeks': sorted(weeks.values(), key=lambda w: w['start'], reverse=True)}
     output = json.dumps(data, indent=2, ensure_ascii=False) + '\n'
     if not DEST.exists() or DEST.read_text() != output:

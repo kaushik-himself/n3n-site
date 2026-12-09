@@ -46,6 +46,13 @@ export const topics: Record<string, string> = {
 };
 export const stories = snapshot.stories;
 export const weeks = snapshot.weeks;
+export type DailyEdition = { date: string; storyIds: string[] };
+export const days: DailyEdition[] =
+  (snapshot as { days?: DailyEdition[] }).days ?? [];
+export const dayStories = (day: DailyEdition) =>
+  day.storyIds
+    .map((id) => stories.find((s) => s.id === id))
+    .filter((s): s is (typeof stories)[number] => Boolean(s));
 export const newsTypes: Record<string, string> = {
   hardware: "Hardware projects",
   github: "Trending GitHub repos",
@@ -120,6 +127,11 @@ export function newsRoutes() {
     { path: "companies", kind: "companies" },
     { path: "topics", kind: "topics" },
     { path: "archive", kind: "archive" },
+    ...days.map((day) => ({
+      path: `day/${day.date}`,
+      kind: "day",
+      key: day.date,
+    })),
     ...Object.keys(newsTypes).map((slug) => ({
       path: `section/${slug}`,
       kind: "section",

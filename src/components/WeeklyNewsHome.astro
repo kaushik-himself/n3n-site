@@ -8,15 +8,20 @@ import {
   companies,
   newsTypes,
   sectionStories,
+  days,
+  dayStories,
+  date,
 } from "../lib/ai-news";
+import { dailyLabel, pacificDate } from "../lib/news-browse.js";
 const week = weeks[0];
 const picks = week ? topStoriesForWeek(week) : [];
 const pickIds = new Set(picks.map((pick) => pick.story.id));
-const more = stories
-  .filter(
-    (story) => week?.storyIds.includes(story.id) && !pickIds.has(story.id),
-  )
-  .slice(0, 6);
+const day = days[0];
+const more = day
+  ? dayStories(day)
+      .filter((story) => !pickIds.has(story.id))
+      .slice(0, 6)
+  : [];
 const visible = [...picks.map((p) => p.story), ...more];
 const schema = {
   "@context": "https://schema.org",
@@ -54,16 +59,43 @@ const schema = {
       </ol>
     </section>
   )}
-  <section class="news-weekly-list" aria-labelledby="weekly-news-title">
+  <section
+    class="news-weekly-list news-daily-list"
+    aria-labelledby="daily-news-title"
+  >
     <div class="news-section-title">
-      <h2 id="weekly-news-title">Weekly news</h2>
-      <a href={week ? `/ai-news/${week.slug}/` : "/ai-news/archive/"}>
-        View all {week?.storyIds.length ?? "stories"} →
-      </a>
+      <div>
+        <h2
+          id="daily-news-title"
+          data-daily-label
+          data-edition-date={day?.date}
+        >
+          {day ? dailyLabel(day.date, pacificDate()) : "Today’s AI news"}
+        </h2>
+        {day && (
+          <time class="news-daily-date" datetime={day.date}>
+            From the {date(day.date)} edition
+          </time>
+        )}
+      </div>
+      {day && (
+        <a href={`/ai-news/day/${day.date}/`}>
+          View all {day.storyIds.length} →
+        </a>
+      )}
     </div>
+    {!more.length && (
+      <p class="news-daily-empty">
+        {!day
+          ? "Today’s edition has not been published yet."
+          : day.storyIds.length
+            ? "Today’s stories are featured above."
+            : "No qualifying AI stories in this edition."}
+      </p>
+    )}
     <ol>
       {more.map((story) => (
-        <li data-weekly-preview>
+        <li data-daily-preview data-edition-date={day.date}>
           <a href={storyPath(story)}>
             <h3>{story.title}</h3>
             <span class="news-weekly-meta">
@@ -80,6 +112,7 @@ const schema = {
       Search & filter all news <span aria-hidden="true">→</span>
     </a>
     <nav aria-label="Explore AI news">
+      {week && <a href={`/ai-news/${week.slug}/`}>Full weekly edition</a>}
       <a href="/ai-news/companies/">Companies</a>
       <a href="/ai-news/topics/">Topics</a>
       <a href="/ai-news/archive/#months">By month</a>
@@ -112,3 +145,20 @@ const schema = {
     set:html={JSON.stringify(schema).replace(/</g, "\\u003c")}
   />
 </div>
+<script>
+  import { dailyLabel, pacificDate } from "../lib/news-browse.js";
+  const refreshDailyLabel = () => {
+    const heading = document.querySelector<HTMLElement>(
+      "[data-daily-label][data-edition-date]",
+    );
+    if (heading)
+      heading.textContent = dailyLabel(
+        heading.dataset.editionDate,
+        pacificDate(),
+      );
+  };
+  document.addEventListener("astro:page-load", refreshDailyLabel);
+  document.addEventListener("visibilitychange", refreshDailyLabel);
+  window.setInterval(refreshDailyLabel, 60_000);
+  refreshDailyLabel();
+</script>

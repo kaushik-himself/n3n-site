@@ -158,7 +158,7 @@ not claim to scan every story on Stockduty itself.
 ### Browsing, months and weekly picks
 
 The complete archive at `/ai-news/archive/` is grouped by the month of each story’s
-first coverage date. The `/ai-news/` landing previews the latest weekly edition. `/ai-news/month/YYYY-MM/` pages are static, canonical and
+first coverage date. The `/ai-news/` landing combines top weekly picks with the latest daily edition. `/ai-news/month/YYYY-MM/` pages are static, canonical and
 included in the sitemap. Week pages still contain exactly their own edition.
 Search intersects company (including joint announcements), topic, news type and
 month filters. Clear filters resets all controls; empty groups disappear with no
@@ -183,8 +183,8 @@ this change does not add these sources to the separate newsletter candidate coll
 
 ### Compact mobile landing and client navigation
 
-The Weekly AI News landing leads with three concise linked top stories, then six
-additional stories from the latest complete week without repeating those picks.
+The Weekly AI News landing leads with three concise linked top stories, then up to six
+stories from the latest daily edition without repeating those picks.
 `shortTitle` in the weekly highlights file is optional; article titles and source
 content stay unchanged. The full weekly edition, complete searchable archive,
 company/topic/month groups and project/community sections remain direct links.
@@ -202,3 +202,26 @@ Use 16px primary headlines and at least 44px main tap targets. The executable fl
 and before/after positions are in content/assets/2026-12-09/check-mobile-shell.js
 and mobile-shell-verification.json. Measurements are viewport emulation, not a
 real-device usability study.
+
+### Daily editions and compact collection filters
+
+Use `sync_ai_news.py --date YYYY-MM-DD --include-stockduty-ai --require-editorial`
+to import one complete archived daily edition. This mode retains completed weekly
+editions and records explicit daily membership and editorial order in `days`. It
+allows a quiet edition with no qualifying items; it does not borrow other stories
+from that date. Missing archived files still leave the public snapshot unchanged.
+Daily and weekly range arguments are mutually exclusive.
+
+The landing order is top weekly picks → today’s dated daily preview → Explore.
+`/ai-news/day/YYYY-MM-DD/` contains the complete daily edition. Earlier coverage is
+labelled Latest daily news rather than Today, using Pacific dates; original
+announcement dates remain separate. The daily newsletter automation publishes the
+site after its archive merge. The weekly job still selects weekly highlights.
+
+All collection views keep Search & filters closed by default. Opening the native
+disclosure exposes the complete controls. The summary shows active filters even
+when closed, and both values and disclosure state restore after article/back
+navigation. Compact phone rows prioritize linked headlines; full summaries and
+sources remain in article views. `Browse news` is also a compact disclosure.
+Verification covers daily, weekly and archive first-fold positions, not just the
+landing page; see content/assets/2026-12-09/today-verification.json.

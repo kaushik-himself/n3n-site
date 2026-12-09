@@ -138,5 +138,37 @@
     "company": "other-labs",
     "topic": "coding-agents",
     "reason": "Original owner-maintained repository describes a community AI tool, not an academic paper or a product released by the model provider it uses. Group under other labs and builders."
+  },
+  "1a1fd44bb22e": {
+    "includeInAINews": false,
+    "reason": "The archived story concerns general company earnings or tokenized securities and contains no substantive AI development. Exclude from the public AI-only news area."
+  },
+  "a6173d1842e6": {
+    "includeInAINews": false,
+    "reason": "The archived story concerns general company earnings or tokenized securities and contains no substantive AI development. Exclude from the public AI-only news area."
+  },
+  "3b7c453f6895": {
+    "includeInAINews": false,
+    "reason": "The archived story concerns general company earnings or tokenized securities and contains no substantive AI development. Exclude from the public AI-only news area."
+  },
+  "fef3b5b40966": {
+    "company": "anthropic",
+    "topic": "safety-and-security",
+    "reason": "Official Claude release concerns identity, SSO/SCIM and compliance access boundaries for enterprise organizations."
+  },
+  "d32a22d1a9f6": {
+    "company": "google",
+    "topic": "research-and-evaluation",
+    "reason": "Primary source is the Google Research report, jointly evaluating a flood-model pilot with named agencies."
+  },
+  "46d3b1662b96": {
+    "company": "google",
+    "topic": "coding-agents",
+    "reason": "Official Chrome DevTools MCP release adds inspection tools for coding agents; it is developer tooling rather than a general model release."
+  },
+  "8ab81f72a8f0": {
+    "company": "other-labs",
+    "topic": "agents-and-automation",
+    "reason": "The owner-maintained OpenWorker repository describes a community desktop-agent tool and SDK, not an academic paper or a model-vendor release."
   }
 }

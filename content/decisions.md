@@ -1,5 +1,7 @@
 # Decisions
 
+2026-12-09 · Keep only weekly highlights on the landing, followed by the actual daily newsletter edition. Separate daily membership from complete weekly membership; retain editorial source order and honest stale/quiet states. Put collection filters and browse navigation in closed native disclosures, retaining active-state summaries and app-history restoration. Proof: scripts/sync_ai_news.py, WeeklyNewsHome.astro and today-verification.json.
+
 2026-12-09 · Style the real AI news route with a separate data-site-link marker, sharing sidebar CSS with data-site-page controls. Do not assign a fake desktop panel ID merely to inherit styling: it would change click behaviour. Proof: src/components/desktop/shell.html and src/styles/desktop*.css.
 
 2026-12-09 · Make the landing a compact weekly preview instead of the complete archive: three top links, six nonduplicate weekly headlines, then browsing. Keep all87 stories at a dedicated crawlable archive route. Use Astro4’s client router with persistent shell and route-local filter restoration so article navigation does not reload the document, while direct responses retain readable content for search and no-JavaScript readers. Proof: src/components/WeeklyNewsHome.astro, src/layouts/NewsLayout.astro, assets/2026-12-09/mobile-shell-verification.json.

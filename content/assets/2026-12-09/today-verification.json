@@ -1,0 +1,160 @@
+{
+  "browser": {
+    "status": "pass",
+    "checks": [
+      "375: top3 weekly headlines stay in first screen",
+      "375: daily news starts in first screen",
+      "375: Explore remains within three screens",
+      "375: no home clipping",
+      "second section is Today\u2019s AI news",
+      "six preview stories belong to December9 edition",
+      "separate weekly preview removed",
+      "390: top3 weekly headlines stay in first screen",
+      "390: daily news starts in first screen",
+      "390: Explore remains within three screens",
+      "390: no home clipping",
+      "second section is Today\u2019s AI news",
+      "six preview stories belong to December9 edition",
+      "separate weekly preview removed",
+      "older edition never gets a Today label",
+      "daily: filters default to one compact closed row",
+      "daily: first story heading appears in first screen",
+      "daily: no clipping",
+      "daily: complete story count preserved",
+      "weekly: filters default to one compact closed row",
+      "weekly: first story heading appears in first screen",
+      "weekly: no clipping",
+      "weekly: complete story count preserved",
+      "archive: filters default to one compact closed row",
+      "archive: first story heading appears in first screen",
+      "archive: no clipping",
+      "archive: complete story count preserved",
+      "expanded filters still work",
+      "closed row communicates active filters",
+      "closed filter choice survives article return",
+      "active results restore after article return",
+      "View all opens the real daily edition",
+      "today article keeps original release source",
+      "daily and article navigation stay in one shell without document reloads",
+      "daily stories readable without JavaScript",
+      "no browser JavaScript exceptions"
+    ],
+    "measurements": [
+      {
+        "viewport": {
+          "width": 375,
+          "height": 600
+        },
+        "route": "home",
+        "picks": [
+          249.15625,
+          316.9375,
+          384.71875
+        ],
+        "dailyTop": 400.71875,
+        "exploreEnd": 1446.890625,
+        "overflow": false
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 700
+        },
+        "route": "home",
+        "picks": [
+          249.15625,
+          316.9375,
+          380.9375
+        ],
+        "dailyTop": 396.9375,
+        "exploreEnd": 1443.109375,
+        "overflow": false
+      },
+      {
+        "route": "daily",
+        "firstStoryTop": 380.015625,
+        "filterHeight": 46,
+        "open": false,
+        "overflow": false
+      },
+      {
+        "route": "weekly",
+        "firstStoryTop": 412.203125,
+        "filterHeight": 46,
+        "open": false,
+        "overflow": false
+      },
+      {
+        "route": "archive",
+        "firstStoryTop": 417.703125,
+        "filterHeight": 46,
+        "open": false,
+        "overflow": false
+      }
+    ],
+    "internalDocumentNavigations": 0,
+    "errors": [],
+    "backend": "local built site with daily importer output",
+    "externalWrites": false
+  },
+  "dailyDate": "2026-12-09",
+  "sourceRevision": "941e3c22559ee4eef0bffb874e42fe4f5b42511b",
+  "dailyStories": 17,
+  "totalStories": 104,
+  "excludedGeneralStockduty": 3,
+  "existing87StoriesAndCompleteWeekUnchanged": true,
+  "tests": {
+    "python": 22,
+    "node": 7,
+    "buildPages": 149,
+    "newsPages": 142,
+    "discovery": "pass",
+    "wranglerDryRun": "pass"
+  },
+  "copyReview": {
+    "model": "jev-1.14.0",
+    "records": 17,
+    "automatedFlags": 10,
+    "sourceBasedResolutions": {
+      "a51e26952a52": "Reviewed command names, stable/prerelease distinction, config restrictions and migration steps against the original; retained.",
+      "fef3b5b40966": "Reviewed irreversible enrollment and parent/child compliance scope; retained.",
+      "d32a22d1a9f6": "All279-gauge metrics, agency roles, Czech model advantage and pilot caveat match the source.",
+      "9b2cf1fce42b": "Preserved44-ticket scope,23/89/55percent cost figures, no measured quality gain and warning against generalizing safety changes.",
+      "bc67c68b68df": "Total/active parameters, context, SSD cache, unreleased weights and author-reported status match source.",
+      "54a0c1c762b8": "Preserved model variants, grounding targets, Apache2.0 model-card scope and non-robot/catch-up caveats; replaced relative today wording with December9.",
+      "5d520d916f91": "Title revised to include the exact Speak Early, Commit Late method name; all measurements and preprint limits preserved.",
+      "46d3b1662b96": "Release features,577-star daily snapshot,08:57PST date and no-installation limitation retained.",
+      "8ab81f72a8f0": "Preserved beta/unsigned, platform, licensing and no-new-launch/security-guarantee limits.",
+      "23fd87ab125e": "Checked source dateNote as well as body:3B/50000 weights, authors, Dec8 original and Dec9 HN submission plus unknown original hour and dated engagement counts all retained."
+    }
+  },
+  "beforeFilterHeight": 499.375,
+  "closedFilterHeight": 46,
+  "sidebarFix": {
+    "pr": "https://github.com/kaushik-himself/n3n-site/pull/15",
+    "branch": "codex/ai-news-sidebar",
+    "commit": "64cac63",
+    "productionBrowserChecks": 11
+  },
+  "automationChanges": "Daily digest now publishes the daily site edition after archive merge; weekly publisher preserves daily records and collapsed controls. Schedules unchanged. Next scheduled run not triggered as a test.",
+  "limits": "Chromium phone viewport emulation; no physical iPhone test or Google ranking claim.",
+  "uiReview": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "verdict": {
+        "type": "choice",
+        "choice": "pass",
+        "confidence": 0.74,
+        "probabilities": {
+          "pass": 0.83,
+          "fail": 0.11,
+          "insufficient_evidence": 0.06
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 4867,
+      "output_tokens": 45
+    }
+  }
+}

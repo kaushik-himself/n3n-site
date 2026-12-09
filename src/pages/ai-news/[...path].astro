@@ -5,6 +5,8 @@ import NewsCard from "../../components/NewsCard.astro";
 import {
   stories,
   weeks,
+  days,
+  dayStories,
   companies,
   topics,
   companyGroups,
@@ -32,35 +34,39 @@ const directory = kind === "companies" || kind === "topics";
 const groups = kind === "companies" ? companyGroups : topicGroups;
 const heading =
   story?.title ??
-  (kind === "month"
-    ? `AI news · ${monthLabel(key)}`
-    : kind === "section"
-      ? newsTypes[key]
-      : kind === "company"
-        ? `${companies[key]} updates`
-        : kind === "topic"
-          ? `${topics[key]} news`
-          : kind === "companies"
-            ? "AI news by company"
-            : kind === "topics"
-              ? "AI news by topic"
-              : kind === "week"
-                ? `AI News Weekly · ${weekLabel(week!)}`
-                : kind === "archive"
-                  ? "AI news archive"
-                  : "Weekly AI News");
+  (kind === "day"
+    ? `AI news · ${date(key)}`
+    : kind === "month"
+      ? `AI news · ${monthLabel(key)}`
+      : kind === "section"
+        ? newsTypes[key]
+        : kind === "company"
+          ? `${companies[key]} updates`
+          : kind === "topic"
+            ? `${topics[key]} news`
+            : kind === "companies"
+              ? "AI news by company"
+              : kind === "topics"
+                ? "AI news by topic"
+                : kind === "week"
+                  ? `AI News Weekly · ${weekLabel(week!)}`
+                  : kind === "archive"
+                    ? "AI news archive"
+                    : "Weekly AI News");
 const selected =
   kind === "home" || kind === "archive"
     ? stories
-    : kind === "month"
-      ? monthGroups.find((g) => g.slug === key)!.stories
-      : kind === "section"
-        ? sectionStories(newsTypes[key])
-        : kind === "company"
-          ? stories.filter((s) => s.classification.companies.includes(key))
-          : kind === "topic"
-            ? stories.filter((s) => s.classification.topic === key)
-            : stories.filter((s) => week?.storyIds.includes(s.id));
+    : kind === "day"
+      ? dayStories(days.find((day) => day.date === key)!)
+      : kind === "month"
+        ? monthGroups.find((g) => g.slug === key)!.stories
+        : kind === "section"
+          ? sectionStories(newsTypes[key])
+          : kind === "company"
+            ? stories.filter((s) => s.classification.companies.includes(key))
+            : kind === "topic"
+              ? stories.filter((s) => s.classification.topic === key)
+              : stories.filter((s) => week?.storyIds.includes(s.id));
 const collectionMonths = groupStoriesByMonth(selected);
 const availableCompanies = companyGroups.filter((g) =>
   selected.some((s) => s.classification.companies.includes(g.slug)),
@@ -71,23 +77,25 @@ const availableTopics = topicGroups.filter((g) =>
 const availableTypes = [...new Set(selected.map((s) => s.section))];
 const description =
   story?.summary ??
-  (kind === "archive"
-    ? "Search the complete AI news archive by company, topic, news type and month. Source-linked stories and original weekly editions from Neha Nupoor."
-    : kind === "month"
-      ? `AI news covered in ${monthLabel(key)}: ${selected.length} source-linked stories, grouped by company, topic and news type.`
-      : kind === "section"
-        ? `${newsTypes[key]} in AI: original project sources, dated activity and context. Browse the archive by company, topic and month.`
-        : kind === "companies"
-          ? "Browse AI news by company and research lab. Follow source-linked model launches, developer tools and research from OpenAI, Anthropic, Google and more."
-          : kind === "topics"
-            ? "Explore AI news by topic: coding agents, language models, safety, infrastructure, robotics and multimodal research, with original sources and context."
-            : kind === "company"
-              ? `Latest ${companies[key]} models, tools and research. Source-linked updates, context and weekly coverage by Neha Nupoor.`
-              : kind === "topic"
-                ? `Explore ${topics[key].toLowerCase()} releases and research, with original sources and explanations of why they matter.`
-                : kind === "week"
-                  ? `AI news for ${weekLabel(week!)}: ${selected.length} source-linked stories on models, agents, tools and research, with context from Neha Nupoor.`
-                  : "AI News Weekly by Neha Nupoor. Explore the latest models, coding agents, tools and research by company or topic, with original sources and practical context.");
+  (kind === "day"
+    ? `AI stories from the ${date(key)} digest: ${selected.length} source-linked updates, research and projects. Coverage dates and original announcement dates are identified separately.`
+    : kind === "archive"
+      ? "Search the complete AI news archive by company, topic, news type and month. Source-linked stories and original weekly editions from Neha Nupoor."
+      : kind === "month"
+        ? `AI news covered in ${monthLabel(key)}: ${selected.length} source-linked stories, grouped by company, topic and news type.`
+        : kind === "section"
+          ? `${newsTypes[key]} in AI: original project sources, dated activity and context. Browse the archive by company, topic and month.`
+          : kind === "companies"
+            ? "Browse AI news by company and research lab. Follow source-linked model launches, developer tools and research from OpenAI, Anthropic, Google and more."
+            : kind === "topics"
+              ? "Explore AI news by topic: coding agents, language models, safety, infrastructure, robotics and multimodal research, with original sources and context."
+              : kind === "company"
+                ? `Latest ${companies[key]} models, tools and research. Source-linked updates, context and weekly coverage by Neha Nupoor.`
+                : kind === "topic"
+                  ? `Explore ${topics[key].toLowerCase()} releases and research, with original sources and explanations of why they matter.`
+                  : kind === "week"
+                    ? `AI news for ${weekLabel(week!)}: ${selected.length} source-linked stories on models, agents, tools and research, with context from Neha Nupoor.`
+                    : "AI News Weekly by Neha Nupoor. Explore the latest models, coding agents, tools and research by company or topic, with original sources and practical context.");
 const breadcrumbs =
   kind === "home"
     ? []
@@ -228,54 +236,49 @@ const itemList = {
         <>
           <header class="news-hero">
             <h1>{heading}</h1>
-            <p class="news-intro">
-              {directory
-                ? "Follow the labs you care about. Explore the ideas connecting their work."
-                : description}
-            </p>
-            <div class="news-hero-meta">
-              <span class="news-dot" />
-              {`${directory ? stories.length : selected.length} stories · Original sources linked`}
-              <a href="/ai-news/rss.xml">Follow via RSS ↗</a>
-            </div>
           </header>
-          <nav class="news-tabs" aria-label="Browse AI news">
-            <a
-              href="/ai-news/"
-              aria-current={kind === "home" ? "page" : undefined}
-            >
-              Weekly news
-            </a>
-            <a
-              href="/ai-news/companies/"
-              aria-current={
-                kind === "company" || kind === "companies" ? "page" : undefined
-              }
-            >
-              Companies
-            </a>
-            <a
-              href="/ai-news/topics/"
-              aria-current={
-                kind === "topic" || kind === "topics" ? "page" : undefined
-              }
-            >
-              Topics
-            </a>
-            <a
-              href="/ai-news/archive/#months"
-              aria-current={kind === "month" ? "page" : undefined}
-            >
-              By month
-            </a>
-            <a href="/ai-news/archive/#archive">Weekly archive</a>
-            <a
-              href="/ai-news/archive/"
-              aria-current={kind === "archive" ? "page" : undefined}
-            >
-              All news
-            </a>
-          </nav>
+          <details class="news-browse-panel">
+            <summary>Browse news</summary>
+            <nav class="news-tabs" aria-label="Browse AI news">
+              <a
+                href="/ai-news/"
+                aria-current={kind === "home" ? "page" : undefined}
+              >
+                Weekly news
+              </a>
+              <a
+                href="/ai-news/companies/"
+                aria-current={
+                  kind === "company" || kind === "companies"
+                    ? "page"
+                    : undefined
+                }
+              >
+                Companies
+              </a>
+              <a
+                href="/ai-news/topics/"
+                aria-current={
+                  kind === "topic" || kind === "topics" ? "page" : undefined
+                }
+              >
+                Topics
+              </a>
+              <a
+                href="/ai-news/archive/#months"
+                aria-current={kind === "month" ? "page" : undefined}
+              >
+                By month
+              </a>
+              <a href="/ai-news/archive/#archive">Weekly archive</a>
+              <a
+                href="/ai-news/archive/"
+                aria-current={kind === "archive" ? "page" : undefined}
+              >
+                All news
+              </a>
+            </nav>
+          </details>
           {directory ? (
             <div class="news-directory">
               {groups.map((g) => (
@@ -344,108 +347,97 @@ const itemList = {
                   aria-labelledby="collection-title"
                 >
                   <div class="news-section-title">
-                    <div>
-                      <p class="news-eyebrow">
-                        {kind === "week" ? "THE WEEK IN AI" : "THE ARCHIVE"}
-                      </p>
-                      <h2 id="collection-title">
-                        {kind === "home"
-                          ? "All stories, by month"
-                          : kind === "week"
-                            ? "This edition"
-                            : kind === "company"
-                              ? companies[key]
-                              : kind === "month"
-                                ? monthLabel(key)
-                                : kind === "section"
-                                  ? newsTypes[key]
-                                  : kind === "archive"
-                                    ? "All stories, by month"
-                                    : topics[key]}
-                      </h2>
-                    </div>
+                    <h2 id="collection-title">Stories</h2>
                     <span class="news-count">{selected.length} stories</span>
                   </div>
-                  <form
-                    class="news-filters"
-                    id="news-filters"
-                    role="search"
-                    aria-label="Filter AI news"
-                    data-astro-reload
-                  >
-                    <div class="news-search">
-                      <label for="news-search">
-                        Find a story in this collection
-                      </label>
-                      <input
-                        id="news-search"
-                        type="search"
-                        placeholder="Search stories, companies, topics…"
-                        autocomplete="off"
-                      />
-                    </div>
-                    <div class="news-filter-row">
-                      <label>
-                        Company
-                        <select id="filter-company" name="company">
-                          <option value="">All companies</option>
-                          {availableCompanies.map((g) => (
-                            <option value={g.slug}>{g.name}</option>
-                          ))}
-                        </select>
-                      </label>
-                      <label>
-                        Topic
-                        <select id="filter-topic" name="topic">
-                          <option value="">All topics</option>
-                          {availableTopics.map((g) => (
-                            <option value={g.slug}>{g.name}</option>
-                          ))}
-                        </select>
-                      </label>
-                      <label>
-                        News type
-                        <select id="filter-type" name="type">
-                          <option value="">All news types</option>
-                          {availableTypes.map((type) => (
-                            <option value={type}>{type}</option>
-                          ))}
-                        </select>
-                      </label>
-                      <label>
-                        Month
-                        <select id="filter-month" name="month">
-                          <option value="">All months</option>
-                          {collectionMonths.map((g) => (
-                            <option value={g.slug}>{g.name}</option>
-                          ))}
-                        </select>
-                      </label>
-                    </div>
-                    <div class="news-filter-footer">
-                      <p
-                        id="news-search-status"
-                        role="status"
-                        aria-live="polite"
-                      >
-                        {selected.length} stories
-                      </p>
-                      <button type="reset">Clear filters</button>
-                    </div>
-                    <noscript>
-                      <p>
-                        Filters need JavaScript. All stories are shown below;
-                        use the company, topic and month links to browse.
-                      </p>
-                    </noscript>
-                  </form>
+                  <details class="news-filter-panel" id="news-filter-panel">
+                    <summary>
+                      <span data-filter-summary>Search & filters</span>
+                    </summary>
+                    <form
+                      class="news-filters"
+                      id="news-filters"
+                      role="search"
+                      aria-label="Filter AI news"
+                      data-astro-reload
+                    >
+                      <div class="news-search">
+                        <label for="news-search">
+                          Find a story in this collection
+                        </label>
+                        <input
+                          id="news-search"
+                          type="search"
+                          placeholder="Search stories, companies, topics…"
+                          autocomplete="off"
+                        />
+                      </div>
+                      <div class="news-filter-row">
+                        <label>
+                          Company
+                          <select id="filter-company" name="company">
+                            <option value="">All companies</option>
+                            {availableCompanies.map((g) => (
+                              <option value={g.slug}>{g.name}</option>
+                            ))}
+                          </select>
+                        </label>
+                        <label>
+                          Topic
+                          <select id="filter-topic" name="topic">
+                            <option value="">All topics</option>
+                            {availableTopics.map((g) => (
+                              <option value={g.slug}>{g.name}</option>
+                            ))}
+                          </select>
+                        </label>
+                        <label>
+                          News type
+                          <select id="filter-type" name="type">
+                            <option value="">All news types</option>
+                            {availableTypes.map((type) => (
+                              <option value={type}>{type}</option>
+                            ))}
+                          </select>
+                        </label>
+                        <label>
+                          Month
+                          <select id="filter-month" name="month">
+                            <option value="">All months</option>
+                            {collectionMonths.map((g) => (
+                              <option value={g.slug}>{g.name}</option>
+                            ))}
+                          </select>
+                        </label>
+                      </div>
+                      <div class="news-filter-footer">
+                        <p
+                          id="news-search-status"
+                          role="status"
+                          aria-live="polite"
+                        >
+                          {selected.length} stories
+                        </p>
+                        <button type="reset">Clear filters</button>
+                      </div>
+                      <noscript>
+                        <p>
+                          Filters need JavaScript. All stories are shown below;
+                          use the company, topic and month links to browse.
+                        </p>
+                      </noscript>
+                    </form>
+                  </details>
                   {collectionMonths.map((group) => (
                     <section
                       class="news-month-group"
                       data-month-group={group.slug}
                       aria-labelledby={`month-${group.slug}`}
                     >
-                      <div class="news-month-title">
+                      <div
+                        class="news-month-title"
+                        hidden={kind === "day" || kind === "week"}
+                      >
                         <h3 id={`month-${group.slug}`}>
                           <a href={`/ai-news/month/${group.slug}/`}>
                             {group.name} →
@@ -536,6 +528,8 @@ const itemList = {
     const form = document.querySelector<HTMLFormElement>("#news-filters");
     if (!form || form.dataset.bound) return;
     form.dataset.bound = "true";
+    const panel =
+      document.querySelector<HTMLDetailsElement>("#news-filter-panel")!;
     const input = form.querySelector<HTMLInputElement>("#news-search")!;
     const cards = [
       ...document.querySelectorAll<HTMLElement>(
@@ -549,6 +543,7 @@ const itemList = {
     const route = location.pathname;
     const saved = savedFilters.get(route);
     if (saved) {
+      panel.open = saved.panelOpen === "true";
       input.value = saved.query;
       controls.forEach((control, i) => {
         control.value = saved[fields[i]] || "";
@@ -559,6 +554,7 @@ const itemList = {
         fields.map((field, i) => [field, controls[i].value]),
       );
       filters.query = input.value;
+      filters.panelOpen = String(panel.open);
       savedFilters.set(route, filters);
       let count = 0;
       for (const card of cards) {
@@ -578,9 +574,21 @@ const itemList = {
       document
         .querySelector("#news-empty")
         ?.toggleAttribute("hidden", count > 0);
+      const active =
+        fields.filter((field) => Boolean(filters[field])).length +
+        Number(Boolean(filters.query.trim()));
+      panel.querySelector("[data-filter-summary]")!.textContent = active
+        ? `Search & filters · ${active} active · ${count} shown`
+        : "Search & filters";
       form.querySelector("#news-search-status")!.textContent =
         `${count} ${count === 1 ? "story" : "stories"} found`;
     };
+    panel.addEventListener("toggle", () =>
+      savedFilters.set(route, {
+        ...savedFilters.get(route),
+        panelOpen: String(panel.open),
+      }),
+    );
     form.addEventListener("submit", (event) => event.preventDefault());
     form.addEventListener("input", update);
     form.addEventListener("change", update);
