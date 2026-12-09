@@ -10,7 +10,10 @@ async function mcp(request, env) {
         {status: 429, headers: {'Content-Type': 'application/json', 'Retry-After': '60', 'Cache-Control': 'no-store'}});
     }
   }
-  return handleMcp(request);
+  const response = await handleMcp(request);
+  const headers = new Headers(response.headers);
+  headers.set('X-MCP-Rate-Limit', env.MCP_LIMITER ? '60/min per IP' : 'off');  // shows the binding reached production
+  return new Response(response.body, {status: response.status, statusText: response.statusText, headers});
 }
 
 export default {fetch: (request, env, ctx) => new URL(request.url).pathname === '/mcp'

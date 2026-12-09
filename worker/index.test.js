@@ -180,7 +180,9 @@ test('MCP is rate limited per IP', async () => {
   const call = () => worker.fetch(new Request('https://n3n.lol/mcp', {method: 'POST',
     headers: {...mcpHeaders, 'CF-Connecting-IP': '203.0.113.9'},
     body: JSON.stringify({jsonrpc: '2.0', id: 1, method: 'ping'})}), env, {});
-  assert.equal((await call()).status, 200);
+  const first = await call();
+  assert.equal(first.status, 200);
+  assert.equal(first.headers.get('X-MCP-Rate-Limit'), '60/min per IP');
   const limited = await call();
   assert.equal(limited.status, 429);
   assert.equal(limited.headers.get('Retry-After'), '60');
