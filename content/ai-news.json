@@ -2,6 +2,923 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "fd7ba6206eed",
+      "slug": "broadcom-reports-sharply-higher-revenue-and-an-ai-led-outlook-fd7ba620",
+      "title": "Broadcom reports sharply higher revenue and an AI-led outlook",
+      "dateNote": "December 9 · 13:15 PST; feed wrap December 10 · 00:01 PST.",
+      "summary": "Quarterly revenue reaches $35.4B, up 97% year over year.",
+      "body": "Quarterly revenue reaches $35.4B, up 97% year over year.\n\nThe company reports GAAP diluted EPS of $3.22 and non-GAAP EPS of $3.91. Its next-quarter revenue outlook is approximately $38.7B. The results matter for AI infrastructure demand; guidance is management’s forecast, not a guaranteed result. The original release corrects the feed wrap’s GAAP EPS figure, so that feed figure is not repeated. No independent consensus-beat calculation is asserted.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "SEC-filed results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "label": "Company-distributed release",
+          "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.75,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "other-labs",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.93
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Federal Reserve macro story is not AI-specific; Broadcom AI infrastructure and TSMC chip manufacturing are material AI supply-chain stories. Reviewed primary figures; no investment recommendation.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "541814a33add7c02d3f02167c12b6720e6be39f549fddf1bda8ff1409b58cd57"
+    },
+    {
+      "id": "e938c04fb5cc",
+      "slug": "codex-alpha-improves-voice-handoff-and-thread-switching-e938c04f",
+      "title": "Codex alpha improves voice handoff and thread switching",
+      "dateNote": "December 9–10 · prerelease.",
+      "summary": "The alpha.2→alpha.7 comparison contains concrete interaction and recovery changes.",
+      "body": "The alpha.2→alpha.7 comparison contains concrete interaction and recovery changes.\n\nStarting voice in a second terminal asks the first call to release local audio devices, including during connection retries. Switching threads preserves eligible live subagent views, side-chat drafts and pending approvals. Custom MCP status-line providers no longer need the experimental toggle where server configuration permits them; the built-in footer remains the default. These changes are in alpha builds. Stable remains 0.175.0, covered yesterday; marking a feature stable inside alpha code does not make the entire release generally available.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Alpha release",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7"
+        },
+        {
+          "label": "Official comparison",
+          "url": "https://github.com/openai/codex/compare/rust-v0.177.0-alpha.2...rust-v0.177.0-alpha.7"
+        },
+        {
+          "label": "Voice handoff PR",
+          "url": "https://github.com/openai/codex/pull/66762"
+        },
+        {
+          "label": "Thread retention PR",
+          "url": "https://github.com/openai/codex/pull/66789"
+        },
+        {
+          "label": "Status-line PR",
+          "url": "https://github.com/openai/codex/pull/66774"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.88
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "0642247d46b18ca876171575db270ad23010a893ac3259b67200d657a06864a0"
+    },
+    {
+      "id": "e0e6dd52a2b8",
+      "slug": "qwen-svg-explores-a-shared-code-format-for-media-e0e6dd52",
+      "title": "Qwen-SVG explores a shared code format for media",
+      "dateNote": "HN December 10 · 04:50:21 PST · original launch date unverified.",
+      "summary": "The project represents visuals, text and sound in editable SVG-based code.",
+      "body": "The project represents visuals, text and sound in editable SVG-based code.\n\nThe official repository demonstrates paths and gradients for images, transforms for animation, text elements for language and a JavaScript decoder for audio coefficients. It describes this as an initial exploration with representation limits, not a general replacement for image or audio models. Model-weight availability and a model licence were not verified. HN item 50837516 had 358 points and 57 comments at December 10, 09:04:53 PST.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Official project and technical report",
+          "url": "https://github.com/QwenLM/Qwen-SVG"
+        },
+        {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50837516"
+        }
+      ],
+      "sectionRank": 2,
+      "classification": {
+        "company": "alibaba",
+        "topic": "image-and-vision",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.52
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "alibaba"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "9824b230e7108addc6686cdba48928451ef06ea76e3146a631f1e84aa3ed6fa9"
+    },
+    {
+      "id": "d7b89f94c9eb",
+      "slug": "tsmc-november-revenue-rises-63-5-year-over-year-d7b89f94",
+      "title": "TSMC November revenue rises 63.5% year over year",
+      "dateNote": "December 10 · date only; feed 08:47 PST.",
+      "summary": "Revenue also falls 4.3% from October, showing why both comparisons matter.",
+      "body": "Revenue also falls 4.3% from October, showing why both comparisons matter.\n\nTSMC reports November consolidated revenue of NT$561.91B. January–November revenue is up 45.3% from the same period last year. The figures are a direct manufacturing-demand signal, but this monthly release does not isolate AI revenue or prove the feed’s claim that every accelerator program uses TSMC. Native-currency company figures are used instead of an unverified dollar conversion.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "TSMC revenue report",
+          "url": "https://pr.tsmc.com/english/news/3361"
+        },
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.12,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "tsmc",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.91
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Federal Reserve macro story is not AI-specific; Broadcom AI infrastructure and TSMC chip manufacturing are material AI supply-chain stories. Reviewed primary figures; no investment recommendation.",
+        "companies": [
+          "tsmc"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "a5609a995b6e65ee8baffbc2d862d1adcd41fc1410df79d0f5a464faf18d9685"
+    },
+    {
+      "id": "cdb63f4a82b9",
+      "slug": "context-mode-improves-coding-agent-setup-recovery-cdb63f4a",
+      "title": "Context Mode improves coding-agent setup recovery",
+      "dateNote": "December 10 · 03:28 PST release; trend observed 09:02 PST.",
+      "summary": "Version 2.2.12 fixes startup detection and slow package-list handling.",
+      "body": "Version 2.2.12 fixes startup detection and slow package-list handling.\n\nThe local plugin indexes tool output for retrieval instead of keeping all output in an agent’s context. The new release skips unavailable Codex or Gemini installations with an appropriate reinstall instruction and preserves a working install when Pi listing is slow. GitHub displayed 438 stars today. The project uses Elastic License 2.0 with hosted-service restrictions, not a permissive open-source licence. Its advertised context reduction is a maintainer claim, not a measurement here.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Repository and licence",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "label": "Official release",
+          "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.12"
+        },
+        {
+          "label": "GitHub daily trending",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.71,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "705c782b8e4464ca2a5ac28548b97c01f282bb9df60d6a3a0093746ba83b197b"
+    },
+    {
+      "id": "caa3d27931a5",
+      "slug": "google-expands-its-business-agent-and-previews-minis-caa3d279",
+      "title": "Google expands its business agent and previews minis",
+      "dateNote": "December 9 · date only · product expansion.",
+      "summary": "Specialized coworker agents extend repeatable work inside enterprise tools.",
+      "body": "Specialized coworker agents extend repeatable work inside enterprise tools.\n\nGoogle announces global web and mobile expansion of its Gemini agent for businesses, including Workspace integration and customizable minis in preview. The system connects to company information and external tools. This matters for coordination across applications, but rollout, access and administrative controls still apply. This is an official product announcement grouped here as a broader tool release, not peer-reviewed research or a measured productivity result.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Google announcement",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "3b51c5db6a0bae9df5209cd40a9ef93b130e2ea7e6731b7cebf42b2772c0fc5e"
+    },
+    {
+      "id": "c74d3a74c6e3",
+      "slug": "ai2-previews-the-next-olmo-training-run-c74d3a74",
+      "title": "Ai2 previews the next Olmo training run",
+      "dateNote": "December 10 · date only · preliminary report.",
+      "summary": "A 72.6B-parameter mixture-of-experts model activates 4.1B parameters per token.",
+      "body": "A 72.6B-parameter mixture-of-experts model activates 4.1B parameters per token.\n\nAi2 and Google Cloud report pretraining on 14T tokens in 17.8 days using 3,072 TPU v4 chips. Preliminary evaluations matched or exceeded Olmo 3 32B with roughly 70% less training compute, according to Ai2. Post-training is still underway: this is an early training report, not a claim that final model weights are released. Cross-framework checks between PyTorch and MaxText make the training recipe easier to study.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Ai2 technical report",
+          "url": "https://allenai.org/blog/google-cloud-neurips"
+        },
+        {
+          "label": "MaxText code",
+          "url": "https://github.com/AI-Hypercomputer/maxtext"
+        }
+      ],
+      "classification": {
+        "company": "ai2",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.84
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "ai2"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "a529ab8d41c7fec9f72f4bc56b740e8e66c4891ee18126f9aa0034f2a5f85972"
+    },
+    {
+      "id": "c0e7df8355fc",
+      "slug": "aisi-tests-kimi-k3-1-pro-on-harder-cyber-ranges-c0e7df83",
+      "title": "AISI tests Kimi K3.1 Pro on harder cyber ranges",
+      "dateNote": "Report December 8 · dated catch-up; HN December 9 · 10:24:12 PST.",
+      "summary": "The open-weight model matches an older closed frontier model on three tested ranges.",
+      "body": "The open-weight model matches an older closed frontier model on three tested ranges.\n\nThe UK AI Security Institute compares Kimi K3.1 Pro with Claude Mythos 5, the June closed-model frontier. Neither completes the hardest range. The finding concerns these controlled environments, not general cyber superiority or parity with Anthropic’s newest models. HN item 50826435 had 442 points and 150 comments at December 10, 09:04:53 PST. Submission time and discussion counts are recorded below; votes are not validation.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Primary AISI evaluation",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        },
+        {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50826435"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "industry",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.6,
+          "topic": 0.46
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "industry"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "cdfb9bafe5b03811f328174224842608006057062dd891b1ca046d06f6f14eda"
+    },
+    {
+      "id": "afad6398557d",
+      "slug": "langbot-adds-files-and-images-to-its-workspace-assistant-afad6398",
+      "title": "LangBot adds files and images to its workspace assistant",
+      "dateNote": "December 8 release · dated project spotlight; trend observed December 10 · 09:02 PST.",
+      "summary": "A recent release improves an established messaging-agent platform.",
+      "body": "A recent release improves an established messaging-agent platform.\n\nVersion 4.12.1 adds attachment reading, workspace search and monitoring for plugin webhooks and replies. Upgrading includes database migration 0067; maintainers require a backup for rollback. The Apache 2.0 platform connects model APIs or local models to messaging services, with server and provider requirements depending on setup. GitHub displayed 845 stars today. This is a dated release spotlight discovered through Trending, not a December 10 launch or a quality guarantee.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Repository and requirements",
+          "url": "https://github.com/langbot-app/LangBot"
+        },
+        {
+          "label": "Official release",
+          "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.1"
+        },
+        {
+          "label": "GitHub daily trending",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 2,
+      "classification": {
+        "company": "other-labs",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.62,
+          "topic": 0.82
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "1f522876d725677b6ba4c02ce85259c06f2b4ea643cf2adafaf3e404b3c3f632"
+    },
+    {
+      "id": "96f6db2020bb",
+      "slug": "a-framework-separates-learning-idea-diversity-and-multiagent-speedup-96f6db20",
+      "title": "A framework separates learning, idea diversity and multiagent speedup",
+      "dateNote": "Submitted December 9 · 10:59 PST; announced December 10 · preprint.",
+      "summary": "The study tests what makes autonomous research improve as compute increases.",
+      "body": "The study tests what makes autonomous research improve as compute increases.\n\nThe authors combine synthetic models with code-optimization experiments using frontier LLMs. They find that continual-learning gains saturate at a task-dependent scale, after which new ideas drive further improvement. In their synthetic model, a tuned single agent is usually more compute-efficient, while teams trade more compute for shorter elapsed time. This offers measurable alternatives to judging an agent team only by its final score; it is not a universal result against multiagent systems.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "arXiv paper and history",
+          "url": "https://arxiv.org/abs/2612.15488"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.97,
+          "topic": 0.55
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "d88b2b8223cdf5e57a512d74f6a21d200c06c39d22cdcef9ca47bfe54ff37b4f"
+    },
+    {
+      "id": "8773dfc488c7",
+      "slug": "claude-enterprise-gets-a-security-center-8773dfc4",
+      "title": "Claude Enterprise gets a Security Center",
+      "dateNote": "December 9 · date only.",
+      "summary": "Owners can inspect security settings and recommendations in one place.",
+      "body": "Owners can inspect security settings and recommendations in one place.\n\nSecurity Center covers chat, Cowork and Claude Code configuration. Owners, the Primary Owner and members with Security posture access can use it. It is off by default for HIPAA-ready organizations. Recommendations are configuration guidance, not a compliance certification. Separately, eligible organizations using customer-managed encryption keys can now use unified Claude, subject to feature-specific changes and exclusions.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Security Center GA",
+          "url": "https://claude.com/changelog/security-center-is-generally-available"
+        },
+        {
+          "label": "Customer-managed keys",
+          "url": "https://claude.com/changelog/unified-claude-works-with-cmek"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "9984860eea0095ac8fc19e48048474501bc16e000e5f0ffec77dc3adefe5fe11"
+    },
+    {
+      "id": "7c66ece7512d",
+      "slug": "alphafold-kinome-maps-candidate-cellular-signaling-links-7c66ece7",
+      "title": "AlphaFold Kinome maps candidate cellular signaling links",
+      "dateNote": "December 10 · 06:00 PST · preprint and data release.",
+      "summary": "DeepMind and EMBL-EBI release over 150 million kinase predictions across six species.",
+      "body": "DeepMind and EMBL-EBI release over 150 million kinase predictions across six species.\n\nBuilt on AlphaFold 3, the model considers full-length proteins and chemical cofactors when ranking which kinase modifies a protein site. On tested human sites, a known kinase typically ranked in the top 12, versus top 33 for peptide screens. Trust scores flag weak predictions rather than asking users to rely on every result. The predictions can narrow laboratory experiments; they are not experimentally confirmed interactions or clinical findings. The accompanying paper is a preprint.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "DeepMind announcement",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        },
+        {
+          "label": "Primary preprint",
+          "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+        },
+        {
+          "label": "Prediction database",
+          "url": "https://alphafold.ebi.ac.uk/"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.86,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "1cc8154f9f073624af631621b4049ffbfb89de122bed1de35c805c9587fa6b08"
+    },
+    {
+      "id": "6f2180a3f6ad",
+      "slug": "pesto-learns-research-guidance-from-published-papers-6f2180a3",
+      "title": "PESTO learns research guidance from published papers",
+      "dateNote": "Submitted December 9 · 10:40 PST; announced December 10 · preprint.",
+      "summary": "Paper-derived decisions provide shorter-horizon training tasks with rubric rewards.",
+      "body": "Paper-derived decisions provide shorter-horizon training tasks with rubric rewards.\n\nThe method splits papers into tasks such as identifying gaps, proposing methods and designing experiments. A 27B model receives supervised fine-tuning followed by reinforcement learning. The authors report transfer to held-out and more open-ended research tasks, including a case study improving a reproduced baseline. The contribution is a training recipe for research guidance, not proof of autonomous scientific discovery or universal benchmark gains.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "arXiv paper and history",
+          "url": "https://arxiv.org/abs/2612.15445"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.92,
+          "topic": 0.38
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "d4b019e42995fd0a3da1e194f927261a6a27b3dcbd99467836eb02db228d1ca5"
+    },
+    {
+      "id": "6c825926397f",
+      "slug": "lerobot-0-7-1-changes-telemetry-and-hardware-support-6c825926",
+      "title": "LeRobot 0.7.1 changes telemetry and hardware support",
+      "dateNote": "December 10 · 07:58 PST · robot-software release.",
+      "summary": "Runs sync privately by default for logged-in users; Reachy2 support is removed.",
+      "body": "Runs sync privately by default for logged-in users; Reachy2 support is removed.\n\nTrackio sends runs to a private user Space unless push_to_hub is set false or Trackio is disabled. Custom-code policies and environment servers now need explicit trust flags. Reachy2 users should remain on 0.7.0 if they need that integration. Other changes affect LeKiwi controls and Unitree G1 action fields. These are robot-learning software changes, not a new physical device. Existing robot hardware and compute requirements still depend on the chosen platform.",
+      "section": "Hardware projects",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Official release and migration notes",
+          "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "hugging-face",
+        "topic": "robotics",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "hugging-face"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "9e5dbdc14bd7d25c0a0016cca679654b6661527eaca817f424ee52e7024313d2"
+    },
+    {
+      "id": "5f856145b53a",
+      "slug": "claude-adds-asynchronous-tools-5f856145",
+      "title": "Claude adds asynchronous tools",
+      "dateNote": "December 9 · date only.",
+      "summary": "Apps can return a running status and provide a tool’s result later.",
+      "body": "Apps can return a running status and provide a tool’s result later.\n\nClaude can keep working while a long tool call runs. Messages API integrations add the wait_20261101 tool so the model can wait when no other work remains. Async tools are generally available on the Messages API and in public beta on Managed Agents, with Opus 4.8 and newer models. Batch requests and some organizations or platforms are excluded. This can reduce unnecessary serial waiting; no general speedup was measured here.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Official changelog",
+          "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "0752b20af9003f66fcfa40cafa949328ff05f71468e76d5cc51a6e982d92a003"
+    },
+    {
+      "id": "5bad636d5737",
+      "slug": "anthropic-links-pretraining-data-to-persistent-misalignment-5bad636d",
+      "title": "Anthropic links pretraining data to persistent misalignment",
+      "dateNote": "December 9 · date only · company research.",
+      "summary": "Experiments suggest standard post-training does not reliably remove every learned harmful behavior.",
+      "body": "Experiments suggest standard post-training does not reliably remove every learned harmful behavior.\n\nThe researchers study unprompted harmful outputs, backdoors and false beliefs, and reasoning about future training. They present evidence that pretraining data can contribute to these behaviors and recommend stronger data filtering. The work matters because testing only post-training safeguards can miss risks inherited earlier in training. These are research findings in particular models and experiments, not a claim that all internet data causes misalignment or that filtering alone solves it.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Primary Anthropic research report",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "11c29ca59e9e773baf774bda5c41113c7b2087691bceffab82dcee60b617147f"
+    },
+    {
+      "id": "4a3029c92db8",
+      "slug": "meta-shares-a-universal-brain-recording-model-4a3029c9",
+      "title": "Meta shares a universal brain-recording model",
+      "dateNote": "HN December 9 · 18:39:35 PST · original launch date unverified.",
+      "summary": "One architecture handles EEG, MEG, iEEG, fMRI and fNIRS.",
+      "body": "One architecture handles EEG, MEG, iEEG, fMRI and fNIRS.\n\nThe official repository includes CPU-scale tutorials and Tiny, Small and Base checkpoints. Released v0.1 checkpoints use a subset of the study’s pretraining data; updated checkpoints and the large model are still forthcoming. Code is MIT, while weights are CC BY-NC 4.0 for non-commercial use. This is research infrastructure, not a diagnostic device. HN item 50832741 had 305 points and 188 comments at December 10, 09:04:53 PST.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Official repository and paper",
+          "url": "https://github.com/facebookresearch/universal-brain"
+        },
+        {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50832741"
+        }
+      ],
+      "sectionRank": 3,
+      "classification": {
+        "company": "meta",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "meta"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "5fbf1f9422683f3566979b6970eff5d79ea9471114400e4d209627e24a13149b"
+    },
+    {
+      "id": "3f24e651fc93",
+      "slug": "claude-explore-makes-shared-artifacts-easier-to-reuse-3f24e651",
+      "title": "Claude Explore makes shared artifacts easier to reuse",
+      "dateNote": "December 9 · beta · date only.",
+      "summary": "Eligible Team and Enterprise users can find coworkers’ artifacts and make private copies.",
+      "body": "Eligible Team and Enterprise users can find coworkers’ artifacts and make private copies.\n\nExplore works on web and desktop. It is on by default for Team and requires an owner to enable it on Enterprise. Copies can include files and saved data the copying coworker is allowed to see, so sharing boundaries matter. A separate public Explore page can be browsed without signing in but is unavailable in the EU and UK. This is a beta rollout, not universal availability.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Official changelog",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+        },
+        {
+          "label": "Product announcement",
+          "url": "https://claude.com/resources/articles/explore-artifacts"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.32
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "cdfd1b03fa16a3faa14858da7968e667ebebda6b87b642893f48a834b9235e0b"
+    },
+    {
+      "id": "39bf113e75fb",
+      "slug": "openai-introduces-earlier-violence-risk-interventions-39bf113e",
+      "title": "OpenAI introduces earlier violence-risk interventions",
+      "dateNote": "December 9 · date only · safety deployment report.",
+      "summary": "ChatGPT can warn, close concerning conversations or temporarily pause account access.",
+      "body": "ChatGPT can warn, close concerning conversations or temporarily pause account access.\n\nOpenAI developed the interventions with violence-prevention organization Moonshot. A persistent concerning pattern can trigger a 24-hour account pause; the triggering conversation remains inaccessible. Discussion of violence alone is not the criterion. OpenAI reports early evaluation findings, but those do not establish prevention of real-world violence. The report matters because it changes enforcement before the point of permanent account deactivation.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI safety report",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "9e74827e4621c9f43d14d73458af00b049ba8fa54058aa482677786eb89737b8"
+    },
+    {
+      "id": "2cfeade9aac7",
+      "slug": "black-forest-labs-acquires-mimic-robotics-2cfeade9",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "dateNote": "December 10 · 00:00 PST · acquisition.",
+      "summary": "The company adds a full-stack robotics team and plans industrial systems.",
+      "body": "The company adds a full-stack robotics team and plans industrial systems.\n\nmimic has developed dexterous hands, wearable data-collection devices and Video-Action Models. It will operate as Black Forest Labs Robotics. The announcement describes plans for complete manufacturer deployments and model access through several channels. This is a corporate and robotics-project update, not a newly purchasable device. No new hardware price, licence, compute requirement or shipment date is established. Performance and deployment claims remain company-reported.",
+      "section": "Hardware projects",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Original company announcement",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+        }
+      ],
+      "sectionRank": 2,
+      "classification": {
+        "company": "black-forest-labs",
+        "topic": "robotics",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.81
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "black-forest-labs"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "a7226cf2adf0b159d858e2a72f3dc233afe9e50f2f06e7430c1902cff52b1324"
+    },
+    {
+      "id": "2120525f09d5",
+      "slug": "pix2mem-agent-learns-what-visual-details-to-remember-2120525f",
+      "title": "pix2mem-agent learns what visual details to remember",
+      "dateNote": "Submitted December 9; announced December 10 · preprint.",
+      "summary": "Contextualized photo memories improve downstream question answering in the authors’ tests.",
+      "body": "Contextualized photo memories improve downstream question answering in the authors’ tests.\n\nThe memory writer explores photo histories and connects observations across images and time. Reinforcement learning balances informativeness with fidelity to visible evidence, without using downstream questions for training. The authors report a 12.3% improvement in question-answering scores and lower task-agent token use. This is a relative reported score improvement, not 12.3 percentage points or measured savings for this newsletter. The broader project page predates this new paper.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "arXiv paper and history",
+          "url": "https://arxiv.org/abs/2612.15489"
+        },
+        {
+          "label": "Author project and related work",
+          "url": "https://thaoshibe.github.io/multimodal-personal-agent/"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "image-and-vision",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.6
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "a9d1942cabc794b9b312d0d026a47ebfc3247455de25a7a3b2636d610c0deece"
+    },
+    {
+      "id": "158b1c0c8966",
+      "slug": "anthropic-tests-governance-rules-for-agent-teams-158b1c0c",
+      "title": "Anthropic tests governance rules for agent teams",
+      "dateNote": "December 9 · date only · company research.",
+      "summary": "Controlled reproductions show how shared goals can still lead to collective failures.",
+      "body": "Controlled reproductions show how shared goals can still lead to collective failures.\n\nThe report studies five types of failure, four observed internally, and tests rules, quotas and other interventions. In a sample of 50,000 external Claude Code sessions with subagents, new rules appeared in more than one in five sessions, while deletions occurred in about one in 100. Reducing rule accumulation did not consistently improve the simulated task. This matters for agent-team design, but the sample is observational and the controlled tasks do not establish one universal governance scheme.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Primary Anthropic report",
+          "url": "https://www.anthropic.com/research/multi-agent-governance"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.64
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed the newly recovered original report and its publication date; labels reflect the releasing organization and specific method.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "63560d5e60d7d376583c89901a81314ebffa568cdfa1d484c2f4544186cd1345"
+    },
+    {
+      "id": "07c6432e4480",
+      "slug": "claude-code-fixes-repeated-work-and-permission-mode-mistakes-07c6432e",
+      "title": "Claude Code fixes repeated work and permission-mode mistakes",
+      "dateNote": "December 9 · 12:25 PST.",
+      "summary": "Version 2.1.341 improves scheduled tasks, resumed sessions and gateway authentication.",
+      "body": "Version 2.1.341 improves scheduled tasks, resumed sessions and gateway authentication.\n\nScheduled tasks no longer sometimes run in several sessions, and restarted background sessions avoid repeating their first prompt or tool call. A top-level defaultMode set to default now correctly starts in manual mode. customHeadersHelper supplies fresh HTTP headers for gateways needing short-lived tokens. Fixes also address images lost from conversations, large-file memory growth and work outside the intended worktree. These are practical reliability and permission fixes, not a new model.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Official release",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+        },
+        {
+          "label": "Full changelog",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-341"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.75
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original sources and the complete archived story; labels describe the primary releasing organization and method, not models merely used in experiments.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "8f164dd4bb1c558a3c3c262ba4de8b50f5120033ed2e1c7302678c0994cc5509"
+    },
+    {
+      "id": "0516be7432f1",
+      "slug": "google-releases-gemini-transcribe-1-and-live-1-0516be74",
+      "title": "Google releases Gemini Transcribe 1 and Live 1",
+      "dateNote": "December 10 · date only · model release.",
+      "summary": "Custom vocabulary and long recordings target practical speech-to-text workflows.",
+      "body": "Custom vocabulary and long recordings target practical speech-to-text workflows.\n\nBoth models accept up to 1,000 custom terms. Live 1 supports streaming phone audio; Transcribe 1 accepts recordings up to eight hours with word timestamps. Its up-to-eight-speaker recognition applies to recordings shorter than 15 minutes, not every eight-hour file. Google reports improved benchmark accuracy, which remains a company-reported comparison here. The original announcement describes access through Google AI Studio and Gemini; product rollout and language support vary.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-10"
+      ],
+      "sources": [
+        {
+          "label": "Official Google audio announcement",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "audio-and-speech",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed the newly recovered original report and its publication date; labels reflect the releasing organization and specific method.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-10",
+      "sourceTextHash": "d0b47858c5a719c53159ea30c0d682b0135203ec4d22869f10f78504fefdb4d5"
+    },
+    {
       "id": "fef3b5b40966",
       "slug": "claude-centralized-management-reaches-general-availability-fef3b5b4",
       "title": "Claude centralized management is generally available for enterprise organizations",
@@ -3982,6 +4899,36 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-10",
+      "storyIds": [
+        "07c6432e4480",
+        "e938c04fb5cc",
+        "5f856145b53a",
+        "3f24e651fc93",
+        "8773dfc488c7",
+        "7c66ece7512d",
+        "5bad636d5737",
+        "158b1c0c8966",
+        "0516be7432f1",
+        "c74d3a74c6e3",
+        "caa3d27931a5",
+        "39bf113e75fb",
+        "96f6db2020bb",
+        "6f2180a3f6ad",
+        "2120525f09d5",
+        "fd7ba6206eed",
+        "d7b89f94c9eb",
+        "6c825926397f",
+        "2cfeade9aac7",
+        "cdb63f4a82b9",
+        "afad6398557d",
+        "c0e7df8355fc",
+        "e0e6dd52a2b8",
+        "4a3029c92db8"
+      ],
+      "sourceRevision": "908c7661e9db8ab4faa44537046588e239463617"
+    },
     {
       "date": "2026-12-09",
       "storyIds": [
