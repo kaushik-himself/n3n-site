@@ -2,6 +2,669 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "f438f6602506",
+      "slug": "deepmind-targets-power-grid-congestion-with-canos-f438f660",
+      "title": "DeepMind targets power-grid congestion with CANOS",
+      "dateNote": "December 11 · 07:00 PST · simulation research.",
+      "summary": "Learned grid controls reduce simulated overloads while cutting optimization time.",
+      "body": "Learned grid controls reduce simulated overloads while cutting optimization time.\n\nCANOS-PST controls phase-shifting transformers; CANOS-Switch changes network topology. On a synthetic network with more than 1,000 substations, the authors report 31% fewer overloads with transformer control and optimization 100–1,000 times faster than their traditional comparator. In a separate switching experiment, they report a 21% reduction. These are company-reported simulation results, not a verified live-grid deployment. Operator constraints, robustness and real-system validation remain important.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Official report",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        },
+        {
+          "label": "CANOS-PST preprint",
+          "url": "https://arxiv.org/abs/2612.08029"
+        },
+        {
+          "label": "CANOS-Switch preprint",
+          "url": "https://arxiv.org/abs/2612.11860"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.81
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "72e2ba2ea9647ef54d031c62c0d1649b4eb5e58b68bf0a1ca1778a54ea067b73"
+    },
+    {
+      "id": "cd4a3e467edc",
+      "slug": "claude-code-can-resume-stopped-workflows-cd4a3e46",
+      "title": "Claude Code can resume stopped workflows",
+      "dateNote": "December 10 · 14:04 PST.",
+      "summary": "Version 2.1.345 recovers unfinished work without rerunning completed agents.",
+      "body": "Version 2.1.345 recovers unfinished work without rerunning completed agents.\n\nPress p in /workflows to resume a failed or stopped workflow. Managed installations also gain /login support for Vertex Workforce Identity and Foundry Entra authentication. For cryptanalysis tasks, automatic fallback changes Fable 5.2 to 5.1 and Opus 5.5 to Opus 5; this is a policy-related behavior change, not a new model release. Fixes address rewind overwriting user edits, termination of unrelated programs when stopping MCP, and Node 18/20 installations receiving an old build. Provider and administrator settings control the enterprise features.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Official release",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+        },
+        {
+          "label": "Changelog",
+          "url": "https://code.claude.com/docs/en/changelog#2-1-345"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.57
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "a7b160be56923d401c0c7e92b812a95767e115361f773411d769bbb1dabfc382"
+    },
+    {
+      "id": "aa54e63b7154",
+      "slug": "nvidia-faces-congressional-scrutiny-in-a-closed-hearing-aa54e63b",
+      "title": "Nvidia faces congressional scrutiny in a closed hearing",
+      "dateNote": "December 10 · feed 14:55 PST · hearing confirmed.",
+      "summary": "A public committee statement confirms testimony, while the substance remains classified.",
+      "body": "A public committee statement confirms testimony, while the substance remains classified.\n\nThe House Intelligence Committee chairman says Jensen Huang testified on December 10 and that some questions remain unanswered. The statement focuses on protecting advanced technology and continuing oversight. This matters for the policy environment around AI chips, but the public record does not establish what was said in classified answers. Related Stockduty reporting on a possible overseas reorganization could not be fully verified, so no corporate-plan claim is made here.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Stockduty feed",
+          "url": "https://stockduty.xyz/"
+        },
+        {
+          "label": "Primary committee statement",
+          "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.76,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "nvidia",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.89,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "AI-chip congressional oversight is relevant to AI policy.",
+        "companies": [
+          "nvidia"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "f3585a2e7635de42e692eca48c3689bc8bd7576612a1f03defce2a9386b4b5f8"
+    },
+    {
+      "id": "a89e23cb35d9",
+      "slug": "an-economic-model-examines-recursive-ai-improvement-a89e23cb",
+      "title": "An economic model examines recursive AI improvement",
+      "dateNote": "December 10 · date only · working paper.",
+      "summary": "The model balances faster automated research against diminishing returns and hard bottlenecks.",
+      "body": "The model balances faster automated research against diminishing returns and hard bottlenecks.\n\nThe authors calibrate scenarios to historical capability progress and consider how AI-assisted research can feed back into further progress. Their working paper explores conditions for acceleration; its assumptions and company observations do not establish a reliable date for a future capability threshold. It matters because the weakest research tasks and the difficulty of finding new ideas can constrain a simple exponential-growth story. The authors’ views need not represent Anthropic’s position.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Research explanation",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+        },
+        {
+          "label": "Primary working paper",
+          "url": "https://www.anthropic.com/research/working-papers/2026-04"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.94,
+          "topic": 0.91
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "eb0c25cbbdb7258096b82b09ea53089b94aac68cb82492af8d84f0f783bd25de"
+    },
+    {
+      "id": "9705256ef6df",
+      "slug": "codex-adds-account-plugin-search-and-patches-older-linux-cpus-9705256e",
+      "title": "Codex adds account plugin search and patches older Linux CPUs",
+      "dateNote": "December 10 · 16:32–21:52 PST · stable.",
+      "summary": "Stable 0.177 adds Cloud plugin search; 0.177.1 fixes compatibility and a stuck buffering indicator.",
+      "body": "Stable 0.177 adds Cloud plugin search; 0.177.1 fixes compatibility and a stuck buffering indicator.\n\nThe Cloud /plugins picker can search installed ChatGPT account plugins and uploaded skills, separately from local installations. Project instruction loading can now wait up to five minutes. The 0.177.1 comparison adds better inline-audio token estimates, clears the safety-buffering indicator when the server releases it, and preserves Linux musl support for x86-64 CPUs without AVX or BMI2. The same CPU fix appears in 0.176.1. These are verified stable changes; new 0.178 alpha builds remain prereleases. Thread-retention improvements discussed yesterday are not counted again.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Stable patch",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1"
+        },
+        {
+          "label": "Feature release",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0"
+        },
+        {
+          "label": "Patch comparison",
+          "url": "https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1"
+        },
+        {
+          "label": "Linux compatibility PR",
+          "url": "https://github.com/openai/codex/pull/66998"
+        },
+        {
+          "label": "Account catalog PR",
+          "url": "https://github.com/openai/codex/pull/66558"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.63
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "f7a37da5a10faf6d1af09bcce92b97b24aa27001b6808bd26669bb999362bd9a"
+    },
+    {
+      "id": "8f3cbc7acab5",
+      "slug": "claude-status-now-measures-successful-requests-8f3cbc7a",
+      "title": "Claude status now measures successful requests",
+      "dateNote": "December 11 · date only.",
+      "summary": "Uptime is calculated from actual request success in five-minute windows.",
+      "body": "Uptime is calculated from actual request success in five-minute windows.\n\nClaude reports this separately for each API model class, claude.ai and Claude Code. Server errors, including 529 responses, count as failures; client errors, including 429 rate limits, are excluded. Incident-based uptime and downloadable figures remain available. Customer SLAs do not change. This makes the displayed measurement more useful, but a new calculation does not itself establish improved service reliability.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Official change",
+          "url": "https://claude.com/changelog/status-page-uptime-from-requests"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.93
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "8526be5bf9b676bdbfc33974c12aac3d8d29194d89de0be0f724bd78eeb541ca"
+    },
+    {
+      "id": "7b870b772d98",
+      "slug": "mini-frontier-lab-tests-the-full-ai-research-loop-7b870b77",
+      "title": "Mini-Frontier-Lab tests the full AI research loop",
+      "dateNote": "Submitted December 10 · 10:59:30 PST · preprint.",
+      "summary": "The benchmark asks agents to carry useful results across long, connected research tasks.",
+      "body": "The benchmark asks agents to carry useful results across long, connected research tasks.\n\nIt includes 29 tasks spanning pretraining, midtraining, supervised fine-tuning, reinforcement learning and RLHF, using realistic language-model stacks and an eight-GPU node. Across eight frontier models, the best reported pass@1 is 3.4% against the authors’ expert-level bar. This exposes a gap between isolated coding success and sustained research execution. The score is specific to this task set and grading standard, not a measure of all AI research ability.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "arXiv abstract and submission history",
+          "url": "https://arxiv.org/abs/2612.17333"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.82,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "6ff99f679bc475cf915a6b53b4ab56e46f587f4bf37c8efce8713c0190ab9e24"
+    },
+    {
+      "id": "6c15ccfd6cbb",
+      "slug": "what-counts-as-latent-knowledge-in-an-ai-model-6c15ccfd",
+      "title": "What counts as latent knowledge in an AI model?",
+      "dateNote": "Submitted December 10 · 10:25:25 PST · survey preprint.",
+      "summary": "A survey separates encoded information from information a model actually uses.",
+      "body": "A survey separates encoded information from information a model actually uses.\n\nThe authors distinguish information already learned but not expressed from information supplied by new inputs, readout training or another model. Recovering an answer with a probe alone is weaker evidence than showing that an intervention changes the model’s behavior. This conceptual framework can improve capability and safety evaluations. It is a survey and methodological argument, not a new benchmark win.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "arXiv abstract and submission history",
+          "url": "https://arxiv.org/abs/2612.17246"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "64b2a6acfaa139b3b4be56244a019cc099422edae7e038f0ed386ac683648505"
+    },
+    {
+      "id": "6a23f0f120b8",
+      "slug": "grafana-releases-specialized-observability-models-6a23f0f1",
+      "title": "Grafana releases specialized observability models",
+      "dateNote": "HN December 10 · 11:37:37 PST; announcement December 10.",
+      "summary": "Open weights target dashboard, query and incident-investigation work.",
+      "body": "Open weights target dashboard, query and incident-investigation work.\n\nO11y-1 Flash fine-tunes Qwen3.8-27B on observability assistant examples and is released under Apache 2.0. Grafana also introduces Gavel-1 decision models to judge whether agent conversations fulfill user requests. Its benchmark results are company-reported; no independent reproduction was checked. Deployment requires a suitable model-serving stack and capacity for the 27B model; a minimum hardware configuration was not verified. HN item 50843120 had 340 points and 28 comments at 09:07:33 PST on December 11. Votes indicate discussion, not validation.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Official announcement",
+          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+        },
+        {
+          "label": "Model card",
+          "url": "https://huggingface.co/grafanalabs/o11y-1-flash"
+        },
+        {
+          "label": "HN discussion 50843120",
+          "url": "https://news.ycombinator.com/item?id=50843120"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "28c5e3a1ba276b5b167847bedf4c9a11f2aab87ad6e5f0711227c26e3d5bda98"
+    },
+    {
+      "id": "5a6ffc2a13c7",
+      "slug": "openface-proposes-a-distributed-archive-for-model-weights-5a6ffc2a",
+      "title": "OpenFace proposes a distributed archive for model weights",
+      "dateNote": "HN December 11 · 00:57:01 PST; launch date unverified.",
+      "summary": "BitTorrent and HTTP mirrors aim to reduce dependence on a single model host.",
+      "body": "BitTorrent and HTTP mirrors aim to reduce dependence on a single model host.\n\nThe project describes hash-verified downloads, BitTorrent v2 and HTTP web seeds, with an MIT-licensed software layer. Its promise of a permanent archive and live coverage counters could not be independently verified. Continued availability still depends on storage, bandwidth and participating hosts; mirroring does not change each model’s license. HN item 50850418 had 420 points and 95 comments at 09:07:33 PST on December 11. This is a newly observed discussion, not a verified initial launch.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Primary project",
+          "url": "https://openface.co/"
+        },
+        {
+          "label": "HN discussion 50850418",
+          "url": "https://news.ycombinator.com/item?id=50850418"
+        }
+      ],
+      "sectionRank": 2,
+      "classification": {
+        "company": "other-labs",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.47,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "75a8be8fe28b187fd523bda9ebc4d062fc202f3bcb17e47ae88b74dd26be81ac"
+    },
+    {
+      "id": "4c71efc60249",
+      "slug": "openai-tests-ai-on-molecular-structure-reconstruction-4c71efc6",
+      "title": "OpenAI tests AI on molecular-structure reconstruction",
+      "dateNote": "December 10 · date only · preprint and benchmark.",
+      "summary": "CryoAnalysisBench measures 100 cryo-electron microscopy analysis tasks.",
+      "body": "CryoAnalysisBench measures 100 cryo-electron microscopy analysis tasks.\n\nOpenAI and Ligo Biosciences evaluate reconstruction of density maps, atomic-model building and local-resolution analysis. GPT-6.2 Astra can write analysis software and use intermediate feedback, with and without established tools such as RELION and Coot. Some examples reach expert-level resolution, including a 2.2-angstrom proteasome reconstruction. The result is a research benchmark with uneven task difficulty, not evidence that AI universally replaces expert validation or shortens every project to hours.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Official research release",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+        },
+        {
+          "label": "Primary preprint",
+          "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.95,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "d0c4a8e341a6cf498c09438bf03ccffc56bf17d4d47a36a60ba0d74e98ee6d52"
+    },
+    {
+      "id": "49670d69e2f6",
+      "slug": "claude-duet-leaves-research-preview-49670d69",
+      "title": "Claude Duet leaves research preview",
+      "dateNote": "December 10 · date only · availability.",
+      "summary": "The proactive agent loses its waitlist for eligible paid plans in more than 150 countries.",
+      "body": "The proactive agent loses its waitlist for eligible paid plans in more than 150 countries.\n\nDuet is available on Pro, Max, Ultra and Team across web, Mac, iOS and Android. It can check connected email and calendars, maintain ongoing tasks and use a cloud computer. The EEA, UK and Switzerland remain excluded; Enterprise access is a separate private beta. Mac computer use is opt-in. Higher-risk actions still require approval, although standing rules can allow some routine work. This is a wider product rollout, not evidence that every task can run unattended.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Official rollout and limits",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        },
+        {
+          "label": "Unified changelog",
+          "url": "https://claude.com/changelog"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "ada54f0743ec0ee4da5c654fcb299bbcdb5ec084bb7e125eefea3c71d5798fb6"
+    },
+    {
+      "id": "385990e3d990",
+      "slug": "rhover-predicts-electron-density-from-molecular-structure-385990e3",
+      "title": "RhoVER predicts electron density from molecular structure",
+      "dateNote": "Submitted December 10 · 10:59:51 PST · preprint.",
+      "summary": "Equivariant learning aims to make quantum-informed analysis more scalable.",
+      "body": "Equivariant learning aims to make quantum-informed analysis more scalable.\n\nThe method learns electron density from atomic coordinates for molecules and proteins, then derives physical observables from that density. The paper also studies applications to crystallographic refinement and diffraction. A shared density representation could reduce the need to train a separate predictor for every property. The authors’ accuracy and scaling claims remain preprint results; fast density prediction is not equivalent to solving every quantum property exactly or validating a drug.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "arXiv abstract and submission history",
+          "url": "https://arxiv.org/abs/2612.17340"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "f43129aa49966e91b772ae52dc83e9e5e8e5159a2b7550d1e706a064ac6293c0"
+    },
+    {
+      "id": "34a3384aa632",
+      "slug": "cloudflare-s-security-audit-skill-trends-on-github-34a3384a",
+      "title": "Cloudflare’s security-audit skill trends on GitHub",
+      "dateNote": "Observed December 11 · 09:06 PST · established-project spotlight.",
+      "summary": "The project packages threat modeling, review and verification into a coding-agent workflow.",
+      "body": "The project packages threat modeling, review and verification into a coding-agent workflow.\n\nGitHub’s daily page showed 453 stars gained today at observation. The MIT-licensed repository describes staged review packets and verification gates; those mechanisms do not guarantee correct findings. It needs a configured coding agent and model access, not a newly released physical device. No GitHub release or verified initial launch date was found. This is a curated trending spotlight, not a claim that the project launched today or ranks first globally.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Official repository",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        },
+        {
+          "label": "Observed daily Trending page",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.54
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "3b6705d65a1450b099e64532403d6e62984389cbd007e5442231786785d59974"
+    },
+    {
+      "id": "134dd953298b",
+      "slug": "minimaxcode-offers-a-configurable-open-agent-cli-134dd953",
+      "title": "MiniMaxCode offers a configurable open agent CLI",
+      "dateNote": "Release December 7 · observed December 11 09:06 PST · spotlight.",
+      "summary": "The MIT-licensed first-party code is trending, with a release that predates this window.",
+      "body": "The MIT-licensed first-party code is trending, with a release that predates this window.\n\nThe daily Trending page showed 413 stars gained today. Version 0.8.5 was published December 7, so this is a dated project spotlight rather than a new December 11 release. The project requires supported recent Node versions, including 22.19+ in the 22.x line or 24.2+ in the 24.x line; native dependencies can require build tools. Model/provider configuration and third-party licenses still apply. Maintainers’ platform and performance claims have not been independently tested here.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Official repository",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        },
+        {
+          "label": "Dated release",
+          "url": "https://github.com/MiniMax-AI/minimax-code/releases/tag/v0.8.5"
+        },
+        {
+          "label": "Observed daily Trending page",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 2,
+      "classification": {
+        "company": "minimax",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.97
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "minimax"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "faa6580dbffae1e38bdf675ad4b4f9d3dcb0e0f916110c165a07170cb7c5e635"
+    },
+    {
+      "id": "1231b472aa81",
+      "slug": "anthropic-changes-ai-r-d-risk-from-low-to-uncertain-1231b472",
+      "title": "Anthropic changes AI R&D risk from low to uncertain",
+      "dateNote": "December 10 · date only · company risk assessment.",
+      "summary": "The company says it can no longer confidently call automated-research risk low.",
+      "body": "The company says it can no longer confidently call automated-research risk low.\n\nAnthropic explicitly says medium or high would overstate its assessment. It still assesses catastrophic misalignment risk as low, with less confidence than in August. The update reflects stronger internal models and security concerns, not a newly reported internal incident. Models have produced some useful improvements end to end, but have not fully trained their successors from scratch. Frontier pretraining is delayed until January while safety and security work continues; smaller research and post-training continue. A proposed 14-day waiting period is experimental. These are the company’s judgments and mitigations, not independent proof of a future outcome.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Primary announcement",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "label": "AI R&D Risk Update",
+          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+        },
+        {
+          "label": "Alignment Risk Update",
+          "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.9
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "e1c5f34da27efb536c65b452066bac8769994763b14f4c01ab48ae316f0f6767"
+    },
+    {
+      "id": "01b45a3a70e1",
+      "slug": "google-s-eye-screening-research-reaches-a-million-screenings-01b45a3a",
+      "title": "Google’s eye-screening research reaches a million screenings",
+      "dateNote": "December 11 · date only · deployment retrospective.",
+      "summary": "The milestone reflects ten years of clinical integration, not one day’s new screenings.",
+      "body": "The milestone reflects ten years of clinical integration, not one day’s new screenings.\n\nGoogle Research reports more than one million AI-assisted screenings through partners in India, Thailand and Australia. The retrospective emphasizes local validation, compatible cameras, connectivity and referral workflows. Partner approvals and Australia’s authorized-prescriber route are jurisdiction-specific; this is not universal regulatory clearance. The practical lesson is that clinical access depends on delivery and follow-up as well as model accuracy. Screenings are not the same as unique patients treated or blindness prevented.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-11"
+      ],
+      "sources": [
+        {
+          "label": "Google Research retrospective",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.42
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed against the linked primary source and archived text; evidence type, dates, availability and limitations are retained.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-11",
+      "sourceTextHash": "76d4656b5aeb11438579fd8202ca5ad14008ca50c41216c807b4b41e25ed34c6"
+    },
+    {
       "id": "fd7ba6206eed",
       "slug": "broadcom-reports-sharply-higher-revenue-and-an-ai-led-outlook-fd7ba620",
       "title": "Broadcom reports sharply higher revenue and an AI-led outlook",
@@ -4899,6 +5562,29 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-11",
+      "storyIds": [
+        "9705256ef6df",
+        "cd4a3e467edc",
+        "49670d69e2f6",
+        "8f3cbc7acab5",
+        "1231b472aa81",
+        "4c71efc60249",
+        "a89e23cb35d9",
+        "f438f6602506",
+        "01b45a3a70e1",
+        "7b870b772d98",
+        "385990e3d990",
+        "6c15ccfd6cbb",
+        "aa54e63b7154",
+        "34a3384aa632",
+        "134dd953298b",
+        "6a23f0f120b8",
+        "5a6ffc2a13c7"
+      ],
+      "sourceRevision": "fa4f41eca83115f1ab3e1888788ab8db95f70318"
+    },
     {
       "date": "2026-12-10",
       "storyIds": [
