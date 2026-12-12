@@ -95,6 +95,21 @@ def source_identity(url, title):
     return p.netloc.lower().removeprefix('www.') + path + ('#' + title.lower() if generic else '')
 
 
+def story_identity(sources, title):
+    """A release is distinct from an earlier spotlight on its repository."""
+    first = urlsplit(sources[0]['url'])
+    if (first.netloc.lower().removeprefix('www.') == 'github.com'
+            and len(first.path.strip('/').split('/')) == 2):
+        prefix = first.path.rstrip('/') + '/releases/tag/'
+        for source in sources[1:]:
+            candidate = urlsplit(source['url'])
+            if (candidate.netloc.lower().removeprefix('www.') == 'github.com'
+                    and candidate.path.startswith(prefix)
+                    and len(candidate.path) > len(prefix)):
+                return source_identity(source['url'], title)
+    return source_identity(sources[0]['url'], title)
+
+
 def parse_edition(markdown, date, include_stockduty=False):
     """Only numbered stories from public editorial sections can cross the boundary."""
     section = None
@@ -132,7 +147,7 @@ def parse_edition(markdown, date, include_stockduty=False):
         insight = re.search(r'\*\*Key insight:\*\*\s*(.*?)(?=\n|$)', body)
         summary = plain(insight.group(1) if insight else body)
         summary = re.split(r'(?<=[.!?])\s', summary, maxsplit=1)[0]
-        identity = source_identity(sources[0]['url'], title)
+        identity = story_identity(sources, title)
         key = hashlib.sha256(identity.encode()).hexdigest()[:12]
         slug = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')[:70].rstrip('-') + '-' + key[:8]
         items.append({'id': key, 'slug': slug, 'title': title, 'dateNote': date_note,
