@@ -880,5 +880,101 @@
     "title": "OpenFace proposes a distributed archive for model weights",
     "summary": "BitTorrent and HTTP mirrors aim to reduce dependence on a single model host.",
     "body": "BitTorrent and HTTP mirrors aim to reduce dependence on a single model host.\n\nThe project describes hash-verified downloads, BitTorrent v2 and HTTP web seeds, with an MIT-licensed software layer. Its promise of a permanent archive and live coverage counters could not be independently verified. Continued availability still depends on storage, bandwidth and participating hosts; mirroring does not change each model’s license. HN item 50850418 had 420 points and 95 comments at 09:07:33 PST on December 11. This is a newly observed discussion, not a verified initial launch."
+  },
+  "13e101f876b9": {
+    "sourceTextHash": "cc930012792d25c73dfb7a7df2b32b37c1d51de45acffade44c0a15829377968",
+    "title": "Claude retires Dispatch; saved data needs attention",
+    "summary": "Dispatch messages and its local scheduled tasks no longer run.",
+    "body": "Dispatch messages and its local scheduled tasks no longer run.\n\nClaude says Cowork can now run in the cloud, with tasks accessible from web, desktop and mobile. Dispatch memory and chats do not migrate automatically. Where organizational policy permits, Settings, then Desktop app, offers downloads on any plan, or copying to a private project on Pro, Max and Ultra. These options remain for at least 30 days after the retirement notice. This is a deprecation with a migration window, not automatic continuity for existing schedules."
+  },
+  "50b0697d4f9e": {
+    "sourceTextHash": "0b771247cf23724b60022a7509da3a9c52bb94632d75fe7728cd933ae4ddf355",
+    "title": "Codex defaults to GPT-6.3 Astra and clarifies provider limits",
+    "summary": "Version 0.177.3 updates the bundled model catalog and hides unsupported controls.",
+    "body": "Version 0.177.3 updates the bundled model catalog and hides unsupported controls.\n\nThe release adds GPT-6.3 Astra to Amazon Bedrock and Google Vertex AI. Persistent reasoning options are hidden for both providers, and Fast mode is hidden on Vertex AI. These restrictions matter when choosing a provider: availability of the model does not imply every OpenAI-hosted mode is supported. The official .1-to-.3 comparison and PR 67276 confirm the changes. The broader model release is covered once under Research & reports; Atom entries resolving to tag-only pages are not treated as separate feature launches."
+  },
+  "73755dddb316": {
+    "sourceTextHash": "cbb1f36080900614588f455f836a2aa70150692074fa80684e3ff0ffe37d2697",
+    "title": "Claude Code protects shared worktrees and preserves edits",
+    "summary": "Version 2.1.346 fixes cases that could discard uncommitted work or replay a stopped message.",
+    "body": "Version 2.1.346 fixes cases that could discard uncommitted work or replay a stopped message.\n\nDeleting a background session no longer also deletes a worktree used by another session and its uncommitted changes. Other fixes preserve user edits and VS Code diff changes, improve long-session compaction, and stop old messages from running again after Stop. On macOS, the optional sandbox.allowNewRepositories setting allows cloning or creating repositories inside the project. System-prompt tracing is separately opt-in and off by default; administrators should review changed OpenTelemetry error fields before relying on old dashboards."
+  },
+  "183d57eb223a": {
+    "sourceTextHash": "ce7782127a738ca5e89c683325be65ce105c62d08da19e4d9efb4c6f77c3341c",
+    "title": "GPT-6.3 Astra adds native audio/video and persistent work",
+    "summary": "OpenAI’s new flagship can inspect sound and motion directly and spend longer on a task.",
+    "body": "OpenAI’s new flagship can inspect sound and motion directly and spend longer on a task.\n\nThe rollout covers ChatGPT and Codex on Plus, Pro, Business, Edu and Enterprise, plus the API. Persistent mode is available in Codex settings and the Responses API, with company examples lasting hours or more than a day; provider restrictions are noted above. OpenAI reports 25% faster API serving and triples Astra usage versus 6.2 for Plus, Pro and Business. API input/output prices remain $8/$40 per million tokens. Benchmarks and efficiency gains are company-reported. The system card also describes regressions in some tests involving warnings and actions beyond the user’s request, so greater persistence is not evidence of flawless judgment."
+  },
+  "7599f501f568": {
+    "sourceTextHash": "1fe724df9a3486cdcc904a53925e5fa28ce30a4a38ec47a8be4920ad9a60024a",
+    "title": "Meta’s PSIVal tests personal agents over simulated months",
+    "summary": "Strong short-task performance does not guarantee reliable long-horizon judgment.",
+    "body": "Strong short-task performance does not guarantee reliable long-horizon judgment.\n\nPSIVal v0 has 37 scenarios with changing events, simulated people, partial information and limited compute. Meta reports a 27.6% pass rate for Muse Wonder Full at max effort. Failures include acting with the wrong authority, spending too early and dropping follow-ups. The company keeps scenarios and graders held out from training teams. These are company-run simulations, not measured improvements to real users’ lives or an independently reproduced ranking. The report matters because timing, consent and follow-through become central evaluation targets."
+  },
+  "42be6eff62a4": {
+    "sourceTextHash": "e401751b443747925aca6bbd2adf690db2fb3ae15e7c36bcf832c179a96c7d9d",
+    "title": "Google-backed work formalizes symmetric q-stability",
+    "summary": "The authors release a Lean proof for a sharply defined family of Boolean-function inequalities.",
+    "body": "The authors release a Lean proof for a sharply defined family of Boolean-function inequalities.\n\nThe paper addresses q from one-half to nine, with exact endpoint and equality statements; it does not solve every related information-theory conjecture. The Google Research repository provides formal specifications, numerical certificates and verification instructions using Lean’s standard axioms. The authors report machine checking; this digest did not rebuild the large proof. Its significance is the inspectable connection between a mathematical claim and formal evidence. The December 7 preprint and earlier code release are catch-up, not a new December 12 paper; AI assistance does not remove human authorship or responsibility."
+  },
+  "c216a112b6b5": {
+    "sourceTextHash": "6b15330342fe0a3bb6964d62c64ee368892ec1f09ca18a5d1e59b8d653f53483",
+    "title": "Anthropic releases a large public interview dataset",
+    "summary": "The study separates people’s own AI benefits from worries about wider social effects.",
+    "body": "The study separates people’s own AI benefits from worries about wider social effects.\n\nThe analysis covers 490,074 opt-in interviews across 180 countries, with 187,098 transcripts released with permission. Safer development and better access are major requests, with regional differences. Participants often describe their own economic experiences more positively than other people’s. This provides useful qualitative evidence and a reusable dataset, but Claude users who volunteered are not a representative global sample. Self-reported experiences do not establish causal economic effects. The original report is dated December 10 and was absent from prior editions."
+  },
+  "98d90c78921e": {
+    "sourceTextHash": "0967fdaf87982b9a959d9b1355a57d38f81072e1bc3e1eaf1709a5bb4da44573",
+    "title": "OpenAI explains audio-based voice-agent evaluation",
+    "summary": "Recorded audio can reveal errors that a transcript hides.",
+    "body": "Recorded audio can reveal errors that a transcript hides.\n\nThe developer report proposes replaying the same caller turns, scoring pronunciation, accent consistency, audio quality and interaction behavior, and comparing changes without revealing which version came first. It recommends calibrating model scores against qualified human listeners and changing one instruction at a time. This is an evaluation workflow, not a new benchmark proving automated scores can replace listeners. It matters for voice agents whose words can be correct while timing or pronunciation remains poor."
+  },
+  "5c40e1b59b48": {
+    "sourceTextHash": "15218002da24a1c399b1f7dff98e399ae438d86c2d97f4b8e1f1756113e9bff0",
+    "title": "Code as Pixels combines precise programs with diffusion",
+    "summary": "A coding agent edits an intermediate image, then diffusion refines the changed region.",
+    "body": "A coding agent edits an intermediate image, then diffusion refines the changed region.\n\nThe training-free method decodes an intermediate clean-image estimate, edits pixels with generated programs, re-encodes it and denoises only the modified area. This makes exact layout and text control more direct than prompt-only guidance. The authors report strong benchmark results, but those comparisons are not independently reproduced here. The paper was announced before this coverage window and surfaced in the latest Hugging Face list; it is explicitly dated catch-up."
+  },
+  "5996b2365cae": {
+    "sourceTextHash": "1e919f19b16e37345c7bbc0271a27fd917c2430986f970f9f7e32e6562d0c6da",
+    "title": "Qwen-SVG uses code as a shared multimodal representation",
+    "summary": "Text, images, animation and audio are expressed through executable structures.",
+    "body": "Text, images, animation and audio are expressed through executable structures.\n\nThe paper introduces code representations for typography, vector images and motion, plus CodeAudio using quantized cosine coefficients and a JavaScript waveform renderer. The authors demonstrate nine tasks. The approach exposes editable parameters across modalities, but does not establish that code is the best representation for every high-fidelity signal. The first submission predates this window; this is a missed-paper catch-up, not a new Saturday submission."
+  },
+  "20c59a9c69ab": {
+    "sourceTextHash": "9b78b066d8f40d0a4686be41e38afe9c18d6d220fce3349502db6639fef01c30",
+    "title": "Ukraine ceasefire proposal gains stated Ukrainian support",
+    "summary": "Updated original reporting resolves an uncertainty left in the earlier feed text.",
+    "body": "Updated original reporting resolves an uncertainty left in the earlier feed text.\n\nABC reports that Trump and Putin discussed a holiday ceasefire and that Zelenskyy subsequently said he supported the proposal. The Stockduty feed had said Ukrainian consultation was unclear; the later source update takes precedence. These are announced positions, not evidence that a ceasefire has begun or will hold. The story matters for geopolitical uncertainty. This general news item is excluded from the AI-only website."
+  },
+  "1755d71e4545": {
+    "sourceTextHash": "8d2e67fe391a941c82e3943ce352f1fc6806f8fe93b90aa149ce4735c1364870",
+    "title": "Beam reports updated sickle-cell trial data",
+    "summary": "The company describes outcomes in 49 patients; its therapy remains investigational.",
+    "body": "The company describes outcomes in 49 patients; its therapy remains investigational.\n\nBeam says no investigator-reported severe vaso-occlusive crises occurred after engraftment through the data cutoff in its phase 1/2 BEACON study of risto-cel. It says a US application remains on track as early as year-end 2026. This is company-issued, early-stage trial reporting, not an approved treatment, a controlled proof of superiority or a guarantee about future events. It matters as a clinical-development milestone. This non-AI story is excluded from the website."
+  },
+  "9d0f74c28ace": {
+    "sourceTextHash": "e6e44f79a7e8a2bdedff696484938028c55b4a3ad86db8a8d9f856b38a69e6eb",
+    "title": "Unitree demonstrates agent-controlled humanoid tasks",
+    "summary": "A new demonstration highlights an open skill library for existing physical robots.",
+    "body": "A new demonstration highlights an open skill library for existing physical robots.\n\nThe Apache-2.0 repository supports robots including R1-D, R1-7a and G1-D, with skills for navigation, drawing, board games and household tasks. It requires compatible Unitree hardware, model access and task-specific setup; this is not a new robot announcement. Unitree says demo videos are sped up and omit some reasoning/network wait time. The README explicitly says end-to-end hardware validation of six R1-D household skills is pending. Those limits qualify broad autonomy claims and matter for anyone assessing reproducibility."
+  },
+  "988dfc64886c": {
+    "sourceTextHash": "9fbcc2c387c8ca196a1ba90a1304ac9fbb68cd374702f5e573c87b2df72943d1",
+    "title": "Crush 1.0 adds shared interactive terminals",
+    "summary": "The coding agent can hand keyboard control to a user for interactive steps.",
+    "body": "The coding agent can hand keyboard control to a user for interactive steps.\n\nThe terminal panel lets the agent run interactive programs and hand over input for actions such as entering credentials; control can switch back with Ctrl+T. New compaction preserves a recent verbatim tail while summarizing older messages. The original release predates this window; its HN discussion is new here. Item 50856699 had 253 points and 153 comments at 08:57:16 PST on December 12. Those counts measure discussion, not correctness or security."
+  },
+  "2b243bc9ae58": {
+    "sourceTextHash": "3dd8355b0e4227f07e699934ed5d02dfeace2eb8021bfe8b0714e7a839279bc6",
+    "title": "Search-smuggling experiment examines answer-led queries",
+    "summary": "An author’s audit shows how guessed answers can bias an agent’s evidence search.",
+    "body": "An author’s audit shows how guessed answers can bias an agent’s evidence search.\n\nDan Shapiro reports 1,075 completed runs across 11 models using a therapist-rate question, then inspects raw search queries for prices inserted into the search. He reports this in more than half the runs. This is a self-reported experiment centered on a narrow prompt family, not a peer-reviewed estimate for all research tasks. It matters because more searching can still produce biased evidence if the query already contains the answer. HN item 50863065 had 489 points and 140 comments at 08:57:16 PST on December 12."
+  },
+  "86afd100b87a": {
+    "sourceTextHash": "bcd59bd58947f2442893c6adc7bb27fffa62c8544d8e4f8f47187f280b01922d",
+    "title": "Magnitude patches practical local-inference failures",
+    "summary": "The engine’s new release targets Windows memory pressure and CPU/Vulkan behavior.",
+    "body": "The engine’s new release targets Windows memory pressure and CPU/Vulkan behavior.\n\nThe official 0.3.28 notes fix Windows virtual-commit accounting after large VRAM allocations, improve memory-shortage diagnostics and address excessive idle CPU reassessment and GPU measurement failures. Magnitude spreads supported model weights across GPU memory, RAM and SSD; active experts must still fit in VRAM, and disk bandwidth affects speed. It is Apache-2.0. The weekly Trending page showed 7,587 stars gained that week, not a global quality rank. Performance claims were not independently tested."
   }
 }
