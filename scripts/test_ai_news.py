@@ -24,6 +24,26 @@ No qualifying items.
 
 
 class NewsTests(unittest.TestCase):
+    def test_release_does_not_reuse_repository_spotlight_identity(self):
+        spotlight = "## Trending GitHub repos\n1. **Project spotlight — December 8.** **Key insight:** Existing project. [Repo](https://github.com/acme/model)."
+        release = "## Trending GitHub repos\n1. **New release — December 12.** **Key insight:** Fixes memory errors. [Repo](https://github.com/acme/model). [Release](https://github.com/acme/model/releases/tag/v2)."
+        old = news.parse_edition(spotlight, '2026-12-08')[0]
+        new = news.parse_edition(release, '2026-12-12')[0]
+        self.assertNotEqual(old['id'], new['id'])
+        self.assertEqual(news.story_identity(new['sources'], new['title']),
+                         'github.com/acme/model/releases/tag/v2')
+        merged = news.merge_stories([old], [new])
+        self.assertEqual(len(merged), 2)
+        self.assertEqual(merged[0], old)
+        self.assertEqual(new['sources'][0]['url'], 'https://github.com/acme/model')
+
+    def test_repository_identity_stays_stable_without_matching_release(self):
+        sources = [{'url': 'https://github.com/acme/model'}]
+        expected = news.source_identity(sources[0]['url'], 'Project')
+        self.assertEqual(news.story_identity(sources, 'Project'), expected)
+        sources.append({'url': 'https://github.com/other/model/releases/tag/v2'})
+        self.assertEqual(news.story_identity(sources, 'Project'), expected)
+
     def test_allowlist_excludes_operations_and_finance(self):
         stories = news.parse_edition(PUBLIC, '2026-12-01')
         self.assertEqual(len(stories), 2)
