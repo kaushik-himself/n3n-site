@@ -2,6 +2,371 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "fba380261bb1",
+      "slug": "mattergen2-proposes-larger-inorganic-crystals-fba38026",
+      "title": "MatterGen2 proposes larger inorganic crystals",
+      "dateNote": "December 10 · first submission · dated catch-up · preprint.",
+      "summary": "Microsoft researchers extend generative materials design to structures with up to 100 atoms.",
+      "body": "Microsoft researchers extend generative materials design to structures with up to 100 atoms.\n\nThe paper combines a more expressive diffusion model with iterative fine-tuning for inverse design. The authors report almost 70 times faster generation than MatterGen, despite a larger model, and 260 candidates meeting joint band-gap and dielectric targets under first-principles calculations. That is nine times the number found by screening their training data. The method matters because earlier generators struggle with stable, symmetric structures above 20 atoms. The results are computational screening, not proof of successful synthesis, useful device performance or commercial readiness. This is an arXiv preprint; first submission was December 10 at 18:06 UTC, not the later Hugging Face discovery date.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "arXiv paper and submission history",
+          "url": "https://arxiv.org/abs/2612.17224"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.17224"
+        }
+      ],
+      "classification": {
+        "company": "microsoft",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.97
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "microsoft"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "fb3da0caa076ecea896d42c2ca0223fb9e5c3191ec805237450560e701c2446d"
+    },
+    {
+      "id": "f4cd2d6e1037",
+      "slug": "inkling-2-mini-base-opens-a-looped-model-for-fine-tuning-f4cd2d6e",
+      "title": "Inkling 2 Mini Base opens a looped model for fine-tuning",
+      "dateNote": "December 11 · dated catch-up · open weights.",
+      "summary": "Thinking Machines releases the pretrained checkpoint, before assistant post-training.",
+      "body": "Thinking Machines releases the pretrained checkpoint, before assistant post-training.\n\nThe official model card lists Apache 2.0 weights, image and text input, text output, and a 512K training context. Its 24-layer transformer reuses the middle 12 layers three times: 26.4B total parameters, with 5.4B active when repeated computation is counted. The roughly 20GB mixed-precision checkpoint supports DGX Spark; other GPUs are possible, with at least 32GB VRAM recommended. Tinker supports LoRA fine-tuning and raw completion sampling. This gives researchers access to base-model behavior and training experiments; the company explicitly does not recommend this checkpoint as a production chatbot and publishes no standalone base-model benchmark suite.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "Official model card",
+          "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/"
+        },
+        {
+          "label": "Weights and licence",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+        }
+      ],
+      "classification": {
+        "company": "other-labs",
+        "topic": "language-models",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "3ba9f269bafce85e212d4daab76c83c58244b09ed65f1370326123fe16cc57b7"
+    },
+    {
+      "id": "bb0284b6907a",
+      "slug": "pyrua-coder-puts-robot-reasoning-into-executable-code-bb0284b6",
+      "title": "PyRUA-Coder puts robot reasoning into executable code",
+      "dateNote": "December 10 · first submission · dated catch-up · preprint.",
+      "summary": "A 27B robot-use agent uses short contextual annotations instead of a separate long reasoning trace.",
+      "body": "A 27B robot-use agent uses short contextual annotations instead of a separate long reasoning trace.\n\nResidual Contextual Reasoning adds task-relevant semantics to code that already represents motion, function calls and memory. Across five simulation benchmarks, the authors report 18–45 times lower token use than an equally sized reasoning agent and about one second per inference turn. They also demonstrate zero-shot operation on an unseen physical dual-arm robot. This is a promising way to reduce the cost of a robot’s decision loop, but simulation comparisons and a physical demonstration do not establish general real-world safety or reliability. The policy was trained in simulation. This is a preprint first submitted December 10; community upvotes were used only for discovery.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "arXiv paper and submission history",
+          "url": "https://arxiv.org/abs/2612.17172"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.17172"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "robotics",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.92
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "d8fc05abd6f6255e4831d8a3627e0982680dcca32b6239bf0068eed66f935859"
+    },
+    {
+      "id": "b79f5f75588f",
+      "slug": "autosim-searches-for-readable-simulation-programs-b79f5f75",
+      "title": "AutoSim searches for readable simulation programs",
+      "dateNote": "December 9 announcement · dated catch-up · research.",
+      "summary": "Sakana AI uses coding agents to revise equations, numerical methods and boundary rules against data.",
+      "body": "Sakana AI uses coding agents to revise equations, numerical methods and boundary rules against data.\n\nAutoSim extends symbolic regression from equations to whole executable simulators. Agents inspect trajectories and residuals, then revise programs and retain an inspectable search history. On the authors’ 20-dataset comparison, it leads on 9 datasets at the longest forecast horizon; it does not win every metric or dataset. Readable code can make a proposed physical model easier to inspect and test than an opaque surrogate, but agreement with held-out trajectories does not establish the true underlying physics. The project announcement is dated December 9; the linked preprint was first submitted December 7. These are research results, not independent validation.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "Official project and results",
+          "url": "https://pub.sakana.ai/autosim/"
+        },
+        {
+          "label": "Preprint · first submitted December 7",
+          "url": "https://arxiv.org/abs/2612.11280"
+        },
+        {
+          "label": "Official code",
+          "url": "https://github.com/SakanaAI/AutoSim"
+        }
+      ],
+      "classification": {
+        "company": "other-labs",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.97,
+          "topic": 0.48
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "7404b09ac5688b6f72321bd21e9a158558bb942529a211009ebd26407d72baec"
+    },
+    {
+      "id": "9f966db65dbc",
+      "slug": "zaya1-5-combines-diffusion-drafting-and-verification-9f966db6",
+      "title": "ZAYA1.5 combines diffusion drafting and verification",
+      "dateNote": "December 10 · dated catch-up · open weights.",
+      "summary": "One set of model weights drafts a token block and verifies it in the same forward pass.",
+      "body": "One set of model weights drafts a token block and verifies it in the same forward pass.\n\nZyphra reports up to 2.1 times faster decoding than the model’s autoregressive mode while preserving that mode’s output distribution. The architecture has 8.8B core parameters and 1.3B active per token; separate draft heads bring the checkpoint to about 9.5B parameters. Its reported approximately 1,200 tokens per second is for a single request on an NVIDIA B200, not a consumer CPU claim. Apache 2.0 weights and supported vLLM paths are available. This is an interesting route to faster agent inference without a separate draft model; speed and coding scores remain company-reported, with a technical report still promised on the model card.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "Official announcement",
+          "url": "https://zyphra.com/our-work/zaya1.5-8b-diffusion"
+        },
+        {
+          "label": "Model card, weights and serving limits",
+          "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
+        }
+      ],
+      "classification": {
+        "company": "other-labs",
+        "topic": "language-models",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "0bbd5f7590ca64a1cedb1ca54d30ce47b441fea58cd8d568e0a818f7cda7a85e"
+    },
+    {
+      "id": "641c007bc7f1",
+      "slug": "codex-fixes-composer-predictions-after-model-changes-641c007b",
+      "title": "Codex fixes composer predictions after model changes",
+      "dateNote": "December 12 · 13:59 PST · stable.",
+      "summary": "Version 0.177.4 fixes prediction failures after a completed standard turn.",
+      "body": "Version 0.177.4 fixes prediction failures after a completed standard turn.\n\nThe official .3-to-.4 comparison traces this patch to PR 67501. Composer prediction requests no longer inherit the source turn’s access program, while the original request keeps its selection. This fixes cases where model discovery changed after startup or the prediction used a different model. It is a reliability fix for composer predictions, not a new model or a general change to user permissions. The 0.178.0 alpha.4 and alpha.5 builds are prereleases; their tags alone do not establish a user-facing feature.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "Stable release",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
+        },
+        {
+          "label": "Official comparison",
+          "url": "https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
+        },
+        {
+          "label": "Fix and regression cases",
+          "url": "https://github.com/openai/codex/pull/67501"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.94
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "1e0142f96ce51a684513865726c8c08043f3b36feb366dcc8da95d6383f8fb5c"
+    },
+    {
+      "id": "4c1fb3d47726",
+      "slug": "voice-controlled-codex-builds-a-hometown-game-4c1fb3d4",
+      "title": "Voice-controlled Codex builds a hometown game",
+      "dateNote": "December 13 HN submission · December 10 project write-up.",
+      "summary": "A developer describes using an old Echo Dot as the voice front end for a coding workflow.",
+      "body": "A developer describes using an old Echo Dot as the voice front end for a coding workflow.\n\nThe author reports building a 144-square-kilometre open-world game using a custom assistant and Codex. The useful pattern is a two-way voice loop that can ask questions and report task completion, rather than dictation alone. The scope and spending figures are the author’s account, not an independent productivity benchmark. HN item 50876644 was submitted December 13 at 06:14:38 PST; at approximately 09:00 PST it showed 114 points and 55 comments. That is discussion observed at collection, not validation or a global ranking. The original write-up is dated December 10; this entry covers its new HN discussion.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "Project account",
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+        },
+        {
+          "label": "HN discussion · 50876644",
+          "url": "https://news.ycombinator.com/item?id=50876644"
+        },
+        {
+          "label": "Official HN metadata",
+          "url": "https://hacker-news.firebaseio.com/v0/item/50876644.json"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.55,
+          "topic": 0.91
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "c8b68d4f631a9caf198c054faa6bd651bf0272f4f490766777ec8947095c8726"
+    },
+    {
+      "id": "107a2650ed47",
+      "slug": "hindsight-adds-searchable-mental-models-for-agent-memory-107a2650",
+      "title": "Hindsight adds searchable mental models for agent memory",
+      "dateNote": "December 13 observation · December 10 release catch-up.",
+      "summary": "The weekly Trending project’s v1.3.2 adds hybrid search and a dedicated MCP search tool.",
+      "body": "The weekly Trending project’s v1.3.2 adds hybrid search and a dedicated MCP search tool.\n\nThe official release also adds Pydantic AI 2.x support, improves large memory/document scans and fixes concurrent-retain deadlocks. Its self-hosted setup needs an LLM provider plus PostgreSQL with pgvector, or supported Oracle storage; local models are supported, but there is no universal hardware minimum. The repository is MIT-licensed. At approximately 09:00 PST, GitHub’s weekly view displayed 7,402 stars gained this week; this is an observed popularity signal, not a quality test or a release dated today. Better retrieval of distilled mental models can help agents reuse prior work, but the release does not prove every agent will improve.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "Repository and requirements",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "label": "v1.3.2 release",
+          "url": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2"
+        },
+        {
+          "label": "Observed weekly Trending list",
+          "url": "https://github.com/trending?since=weekly"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.5,
+          "topic": 0.64
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "13c34e449ec34a43f9711171f211dab01a0f12ce082eac27101c844c13abf9ac"
+    },
+    {
+      "id": "0990e7f18b01",
+      "slug": "ai-spending-forecasts-face-a-construction-constraint-0990e7f1",
+      "title": "AI spending forecasts face a construction constraint",
+      "dateNote": "December 13 · 03:21 PST reporting · 05:35 PST feed.",
+      "summary": "A fund manager questions whether projected data-centre capacity can actually be installed.",
+      "body": "A fund manager questions whether projected data-centre capacity can actually be installed.\n\nStockduty surfaced a December 13 report quoting Alger portfolio manager Ankur Crawford’s December 10 podcast remarks. Her concern is permitting, construction and physical capacity, rather than a verified collapse in AI demand. The report connects this execution risk to the spending assumptions behind Nvidia revenue forecasts. It matters because announced budgets and hardware orders depend on data centres reaching service. This is an attributed investment thesis, not a new company guidance cut or a recommendation. The original podcast was linked by the report but was not independently reviewed for this edition.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-13"
+      ],
+      "sources": [
+        {
+          "label": "Reporting and original-podcast link",
+          "url": "https://finance.yahoo.com/technology/ai/articles/today-first-time-fund-manager-112119045.html"
+        },
+        {
+          "label": "Stockduty feed · gnews729d3a88780c",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.86,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "industry",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.5,
+          "topic": 0.64
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed AI relevance: data-centre spending concerns are AI-related; gold/rates story is general markets and excluded.",
+        "companies": [
+          "industry"
+        ]
+      },
+      "publishedDate": "2026-12-13",
+      "sourceTextHash": "757120b42f8f209676a39e37ae236830f67717d6f8c3273f88f3d9f8c049b082"
+    },
+    {
       "id": "c216a112b6b5",
       "slug": "anthropic-releases-a-large-public-interview-dataset-c216a112",
       "title": "Anthropic releases a large public interview dataset",
@@ -6102,6 +6467,21 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-13",
+      "storyIds": [
+        "641c007bc7f1",
+        "f4cd2d6e1037",
+        "b79f5f75588f",
+        "9f966db65dbc",
+        "fba380261bb1",
+        "bb0284b6907a",
+        "0990e7f18b01",
+        "107a2650ed47",
+        "4c1fb3d47726"
+      ],
+      "sourceRevision": "183ed1e2b5e7858ec16ecc4850b6bc3fc7922e98"
+    },
     {
       "date": "2026-12-12",
       "storyIds": [
