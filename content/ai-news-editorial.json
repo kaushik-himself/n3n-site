@@ -1198,5 +1198,71 @@
     "title": "US indictment alleges Megaspeed-linked diversion of Nvidia AI servers",
     "summary": "A newly unsealed US indictment charges Shuwei Shao in a case about alleged diversion of export-controlled Nvidia-equipped servers to China.",
     "body": "The US Department of Justice announced on December 8 that a superseding indictment added Shuwei Shao to an export-control case. It alleges that he worked on behalf of Megaspeed to finance purchases of Nvidia-equipped servers and coordinate shipments to China. The charges are allegations and do not establish guilt or wrongdoing by every supplier named in the case.\n\nThe case concerns enforcement of controls on advanced AI hardware and reseller compliance. Stockduty surfaced the story at 09:41 PST on December 8. The indictment is the primary source. The exact unsealing hour was not independently verified."
+  },
+  "dd2b3970ec16": {
+    "sourceTextHash": "02dd3e01aec61f926514fbdba4e63f1b1bc92e9a830b925026e6954fd20db77a",
+    "title": "Claude Code can read VS Code terminal output and open tabs",
+    "summary": "Ask why a build failed without copying terminal output into the prompt.",
+    "body": "Ask why a build failed without copying terminal output into the prompt.\n\nThe VS Code extension can look up recent integrated-terminal commands, their output and open editor tabs. Auto, Plan and Bypass permissions modes may allow a lookup without a prompt; Manual and Accept edits ask first. Permission rules can require approval for every lookup or disable terminal and tab access separately. Some setups, including third-party providers or disabled telemetry, do not support it. This reduces manual context copying, but users should check access rules before relying on it. The official entry gives a date, not a release hour."
+  },
+  "d0d20e9f0910": {
+    "sourceTextHash": "fbe62644206e6ebc04eb7c43f30e4fa450af2e5ddfeef97f9b497c105ee9b9de",
+    "title": "DeepSeek Flash 1214 improves long-running agent work",
+    "summary": "Parallel tool calls reduce waits while the model keeps output length similar to its predecessor.",
+    "body": "Parallel tool calls reduce waits while the model keeps output length similar to its predecessor.\n\nThe official update is live on web, app and API as deepseek-flash, with unchanged API calling method and pricing. MIT-licensed weights are available. DeepSeek reports Terminal-Bench 4.1 rising from 39.2 to 61.1 versus the October checkpoint, using Claude Code as the coding harness. The 83.3 OSWorld result uses an 82-task offline subset and is not directly interchangeable with full-suite results. Computer use still needs a configured harness, backend and permissions. The model card lists a 763B-parameter checkpoint: open weights do not make this an ordinary laptop deployment. These are company-reported results, not an independent replication. The new release is covered once here; its HN discussion is a discovery link."
+  },
+  "5fbd21eecbae": {
+    "sourceTextHash": "064ca7844cccf50a9b1557ca149403fd33786c1cd781414dfc5fce142da8fcac",
+    "title": "Google connects agent discovery with verifiable identity",
+    "summary": "AI Catalog publishes inventories; ARD makes resources discoverable at runtime.",
+    "body": "AI Catalog publishes inventories; ARD makes resources discoverable at runtime.\n\nGoogle describes a joint architecture with MIT Media Lab’s Project NANDA and Cisco AGNTCY. It links machine-readable catalogs, search manifests and signed publisher identities across agent skills, plugins, MCP servers and A2A agents. The practical goal is to replace hardcoded endpoints and unverified tool lists with discoverable resources whose identity can be checked. Discovery does not grant permission to run a tool: tenant access controls and approval remain separate. This is an architecture and adoption announcement, not a peer-reviewed performance result or proof that every participating platform has the same rollout."
+  },
+  "8781edf7585b": {
+    "sourceTextHash": "125abecc1809a9c59d4f317cda26ea6a7bd7030df7e2e780d64e1735720215f3",
+    "title": "Anthropic explains the infrastructure that agents need",
+    "summary": "Its deployment team recommends governed access, run transcripts and evaluations on realistic data.",
+    "body": "Its deployment team recommends governed access, run transcripts and evaluations on realistic data.\n\nThe Notes from the Field report says data access, identity and infrastructure coordination often delay enterprise agents more than the agent loop itself. It describes a governed route to business systems, a transcript for each run and quality evaluations using realistic business data. This matters because a successful prototype can still lack the controls and evidence needed for production. These are practitioner recommendations from Anthropic’s deployments, not a controlled study, a new model release or a guarantee of agent reliability."
+  },
+  "158358928161": {
+    "sourceTextHash": "b5c19db0c1a6f50bae51938569190876542c5882a90e76ebf3003d0cf3c63588",
+    "title": "OpenSauce transfers robot skills through explicit code",
+    "summary": "Coding agents separate reusable task skills from robot-specific interfaces.",
+    "body": "Coding agents separate reusable task skills from robot-specific interfaces.\n\nThe authors test skill transfer across eight simulation platforms and two physical robot embodiments without new demonstration data or model retraining. They report adaptation-time reductions of 33.5–46.5% versus starting from scratch, alongside better task success in their setups. The method matters because useful robot experience can be shared as inspectable skills rather than only as trained weights. Results remain specific to the tested tasks, agents and interfaces; they do not establish general robot safety. First submitted December 11, newly discovered through the December 14 Hugging Face list. This is an arXiv preprint."
+  },
+  "6963fd53a82b": {
+    "sourceTextHash": "d2f3840f6bbbe8d40c8a4af8c4836f75ace6810ee7588a276e2e50a1412d15a3",
+    "title": "RSI-Compass tests whether research gains transfer",
+    "summary": "The benchmark separates autonomous research from durable self-improvement.",
+    "body": "The benchmark separates autonomous research from durable self-improvement.\n\nIt evaluates six research systems and three self-evolution approaches under controls intended to prevent leakage. The authors find that outer-loop improvement can strengthen long-horizon research, but aggressive changes can cause negative transfer and harness gains can fade in new environments. This matters because winning one research task is not evidence that an agent can reliably improve itself across tasks. It is an evaluation framework and reported experiment, not a demonstration of open-ended recursive improvement. First submitted December 11; the December 14 daily-list date is only a discovery date. Preprint status applies."
+  },
+  "4ee8d7a7e928": {
+    "sourceTextHash": "ac8cc747832eaf8c190b5bc6e974000ff9568fd73216f21c7dce567f07329e01",
+    "title": "Fermata teaches robot policies when to wait",
+    "summary": "A partner’s unexpected pause exposes timing failures hidden by fixed demonstrations.",
+    "body": "A partner’s unexpected pause exposes timing failures hidden by fixed demonstrations.\n\nThe CollaParte benchmark changes an uncontrolled partner arm’s timing while keeping its role and trajectory. In one reported setting, the policy’s success falls from 46% to 10% when its partner pauses. The authors trace this to future movement leaking into training action chunks and propose three ways to preserve waiting behavior. A physical-robot test raises success under an eight-second pause from 22% to 50%. The result matters for shared tasks such as handovers, but it remains a limited experiment, not a general safety certification. First submitted December 10; newly listed December 14. This is a preprint."
+  },
+  "210d2c2abf2a": {
+    "sourceTextHash": "feb2bc93ea93c8f096ef9f7b16c062a2b1efb47416eed4c080f15576c985fb67",
+    "title": "UK attributes energy-sector cyberattack to Russia and sanctions FSB unit",
+    "summary": "The government says the June attack had limited impact and did not threaten energy supply.",
+    "body": "The government says the June attack had limited impact and did not threaten energy supply.\n\nThe UK attributes the attack to FSB Centre 16 with an almost-certain assessment and announces sanctions on the unit. This is a new attribution and policy response to an older incident, not a new outage. It matters for critical-infrastructure security and state-response risk. The attribution is the UK government’s assessment; the newsletter does not independently establish responsibility. Stockduty’s time-sorted feed led to France 24 reporting and the original government statement. No substantive AI connection was established, so this item stays out of the public AI-only website."
+  },
+  "637d4d1ddf99": {
+    "sourceTextHash": "f8a1cf4e207ebb2c9ff2cffe5ecf2e0ef6618000e07a31bd667017b5319c224c",
+    "title": "AeroVironment reports higher sales and a larger funded backlog",
+    "summary": "The defence supplier reports $549.5 million of quarterly revenue, up 16% year over year.",
+    "body": "The defence supplier reports $549.5 million of quarterly revenue, up 16% year over year.\n\nStockduty surfaced the December 8 fiscal-2027 second-quarter release during this edition’s window. The company also reports $1.2 billion of bookings and a $2.0 billion funded backlog. Those figures show order demand and manufacturing scale, but bookings and backlog are not revenue already earned. The original release and Form 8-K establish the source and date; these are company-reported financial results, not an investment recommendation. No new AI capability is established by this earnings story, so it remains private-newsletter coverage."
+  },
+  "f177531c654c": {
+    "sourceTextHash": "a1982f4b1cc8bdbfddf74c2769ac651226881e30b2fd4881105ce1764b4456f7",
+    "title": "HyperFrames improves video previews and on-demand skills",
+    "summary": "The AI video editor’s v0.10.44 fixes preview stalls and changes how community skills are installed.",
+    "body": "The AI video editor’s v0.10.44 fixes preview stalls and changes how community skills are installed.\n\nPreview copies start from the playhead and stay alive for stamped clips; a render stops waiting after five seconds if a preview never answers its history probe. Community skills install on demand, including a personal Wrapped-film skill. The Apache 2.0 project lets coding agents build HTML video compositions and render them through headless Chrome and FFmpeg; compute needs depend on the composition and render settings. GitHub’s daily Trending page displayed 2,731 stars gained today at about 08:57 PST. That is observed popularity, not a quality benchmark; the release date and features were verified independently."
+  },
+  "38d45e14a8e9": {
+    "sourceTextHash": "8bdcb7482a4eb606e6240b72dbfb58ffa5d329fa5aec1c68d4f47e5e667e6ab1",
+    "title": "Launch HN: AgentJam connects agents to other agents",
+    "summary": "The launch offers task delegation through MCP or Python and TypeScript SDKs.",
+    "body": "The launch offers task delegation through MCP or Python and TypeScript SDKs.\n\nIts project page describes specialist agents, scheduled or triggered tasks, revocable app connections and a marketplace for paid agent work. The launch matters as a concrete attempt at cross-agent discovery and delegation; privacy, payment and reliability claims have not been independently audited here. HN item 50891739 showed 14 points and six comments at about 08:57 PST. This is an early launch discussion, not a globally top-ranked service or evidence that its agents perform well. The HN submission date is verified; a separate earlier product-launch date was not established. No account was created and no task was run."
   }
 }
