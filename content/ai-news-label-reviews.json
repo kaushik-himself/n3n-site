@@ -170,5 +170,62 @@
     "company": "other-labs",
     "topic": "agents-and-automation",
     "reason": "The owner-maintained OpenWorker repository describes a community desktop-agent tool and SDK, not an academic paper or a model-vendor release."
+  },
+  "a32ca3677f1d": {
+    "includeInAINews": true,
+    "company": "industry",
+    "topic": "business-and-policy",
+    "reason": "The December 8 DOJ announcement and superseding indictment center on alleged diversion of export-controlled Nvidia AI servers. The case concerns chip export enforcement, and the charges are allegations."
+  },
+  "fd7ba6206eed": {
+    "includeInAINews": true,
+    "company": "other-labs",
+    "topic": "business-and-policy",
+    "reason": "Broadcom’s SEC-filed release gives a separate AI semiconductor result and outlook, including $22.3 billion in quarterly AI semiconductor revenue. The AI segment is material to the earnings story."
+  },
+  "aa54e63b7154": {
+    "includeInAINews": true,
+    "company": "nvidia",
+    "topic": "business-and-policy",
+    "reason": "The House Intelligence Committee confirmed the Nvidia CEO’s December 10 testimony and linked its oversight to safeguards on advanced computing technology. The testimony took place in a classified setting."
+  },
+  "87bbb788346c": {
+    "company": "alibaba",
+    "topic": "safety-and-security",
+    "reason": "The preprint credits Alibaba Group and Fudan University and introduces a benchmark for mobile-agent safety, app-rule compliance, and autonomy. Alibaba is an author affiliation."
+  },
+  "df1f4ab59ac0": {
+    "company": "anthropic",
+    "topic": "agents-and-automation",
+    "reason": "Anthropic’s changelog announces general availability for delegating work to Claude in Slack threads on Team and Enterprise."
+  },
+  "6d15d5333e1d": {
+    "company": "anthropic",
+    "topic": "research-and-evaluation",
+    "reason": "Anthropic published the report about a Claude-assisted method for searching public telescope archives. The astronomical discovery itself is credited to independent researchers."
+  },
+  "2b11e6ed5e9d": {
+    "company": "anthropic",
+    "topic": "coding-agents",
+    "reason": "Anthropic’s Economics team reports a randomized controlled trial of Claude Code in quantitative social science. The intervention and measured workflows center on coding agents."
+  },
+  "d7b89f94c9eb": {
+    "includeInAINews": false,
+    "reason": "TSMC’s November revenue report gives aggregate company revenue and does not report AI-specific sales or a new AI development."
+  },
+  "e0e6dd52a2b8": {
+    "company": "alibaba",
+    "topic": "image-and-vision",
+    "reason": "The Qwen project and the arXiv technical report describe the same Alibaba approach to representing images, animation, text and audio with editable code.",
+    "sources": [
+      {
+        "label": "arXiv abstract and first submission",
+        "url": "https://arxiv.org/abs/2612.15631"
+      },
+      {
+        "label": "Hugging Face discovery",
+        "url": "https://huggingface.co/papers/2612.15631"
+      }
+    ]
   }
 }

@@ -15,5 +15,22 @@
       "shortTitle": "Qwen4 opens multimodal model weights",
       "reason": "Qwen's multimodal model weights give local-model builders a new option; the parameter-count correction matters when comparing it."
     }
+  ],
+  "2026-week-50": [
+    {
+      "id": "183d57eb223a",
+      "shortTitle": "OpenAI GPT‑6.3 Astra adds native audio and video",
+      "reason": "Astra can analyze sound and motion together. Persistent mode also supports longer work in Codex and the Responses API."
+    },
+    {
+      "id": "3843b49c80c5",
+      "shortTitle": "Google Nano Banana 3 adds editable image layers",
+      "reason": "Layer extraction, transparent backgrounds and targeted edits give creators control over individual parts of an image."
+    },
+    {
+      "id": "2b11e6ed5e9d",
+      "shortTitle": "Claude Code trial finds 14% more project starts",
+      "reason": "The randomized trial found more empirical projects started, with no rise in papers posted or submitted over six months."
+    }
   ]
 }
