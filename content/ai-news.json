@@ -2,6 +2,358 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "f177531c654c",
+      "slug": "hyperframes-improves-video-previews-and-on-demand-skills-f177531c",
+      "title": "HyperFrames improves video previews and on-demand skills",
+      "dateNote": "December 14 · 07:25 PST release · 08:57 PST observation.",
+      "summary": "The AI video editor’s v0.10.44 fixes preview stalls and changes how community skills are installed.",
+      "body": "The AI video editor’s v0.10.44 fixes preview stalls and changes how community skills are installed.\n\nPreview copies start from the playhead and stay alive for stamped clips; a render stops waiting after five seconds if a preview never answers its history probe. Community skills install on demand, including a personal Wrapped-film skill. The Apache 2.0 project lets coding agents build HTML video compositions and render them through headless Chrome and FFmpeg; compute needs depend on the composition and render settings. GitHub’s daily Trending page displayed 2,731 stars gained today at about 08:57 PST. That is observed popularity, not a quality benchmark; the release date and features were verified independently.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Official v0.10.44 release",
+          "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.44"
+        },
+        {
+          "label": "Repository, licence and requirements",
+          "url": "https://github.com/heygen-com/hyperframes"
+        },
+        {
+          "label": "Observed daily Trending list",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.81,
+          "topic": 0.97
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "a1982f4b1cc8bdbfddf74c2769ac651226881e30b2fd4881105ce1764b4456f7"
+    },
+    {
+      "id": "dd2b3970ec16",
+      "slug": "claude-code-can-read-vs-code-terminal-output-and-open-tabs-dd2b3970",
+      "title": "Claude Code can read VS Code terminal output and open tabs",
+      "dateNote": "December 13 · date only.",
+      "summary": "Ask why a build failed without copying terminal output into the prompt.",
+      "body": "Ask why a build failed without copying terminal output into the prompt.\n\nThe VS Code extension can look up recent integrated-terminal commands, their output and open editor tabs. Auto, Plan and Bypass permissions modes may allow a lookup without a prompt; Manual and Accept edits ask first. Permission rules can require approval for every lookup or disable terminal and tab access separately. Some setups, including third-party providers or disabled telemetry, do not support it. This reduces manual context copying, but users should check access rules before relying on it. The official entry gives a date, not a release hour.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Official feature and availability",
+          "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.93
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "02dd3e01aec61f926514fbdba4e63f1b1bc92e9a830b925026e6954fd20db77a"
+    },
+    {
+      "id": "d0d20e9f0910",
+      "slug": "deepseek-flash-1214-improves-long-running-agent-work-d0d20e9f",
+      "title": "DeepSeek Flash 1214 improves long-running agent work",
+      "dateNote": "December 14 · date only · model update.",
+      "summary": "Parallel tool calls reduce waits while the model keeps output length similar to its predecessor.",
+      "body": "Parallel tool calls reduce waits while the model keeps output length similar to its predecessor.\n\nThe official update is live on web, app and API as deepseek-flash, with unchanged API calling method and pricing. MIT-licensed weights are available. DeepSeek reports Terminal-Bench 4.1 rising from 39.2 to 61.1 versus the October checkpoint, using Claude Code as the coding harness. The 83.3 OSWorld result uses an 82-task offline subset and is not directly interchangeable with full-suite results. Computer use still needs a configured harness, backend and permissions. The model card lists a 763B-parameter checkpoint: open weights do not make this an ordinary laptop deployment. These are company-reported results, not an independent replication. The new release is covered once here; its HN discussion is a discovery link.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Official December 14 change log",
+          "url": "https://api-docs.deepseek.com/updates/#date-2026-12-14"
+        },
+        {
+          "label": "Model card, weights and evaluation limits",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "label": "Related HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50889013"
+        }
+      ],
+      "classification": {
+        "company": "deepseek",
+        "topic": "language-models",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.65
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "deepseek"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "fbe62644206e6ebc04eb7c43f30e4fa450af2e5ddfeef97f9b497c105ee9b9de"
+    },
+    {
+      "id": "8781edf7585b",
+      "slug": "anthropic-explains-the-infrastructure-that-agents-need-8781edf7",
+      "title": "Anthropic explains the infrastructure that agents need",
+      "dateNote": "December 14 · date only · field report.",
+      "summary": "Its deployment team recommends governed access, run transcripts and evaluations on realistic data.",
+      "body": "Its deployment team recommends governed access, run transcripts and evaluations on realistic data.\n\nThe Notes from the Field report says data access, identity and infrastructure coordination often delay enterprise agents more than the agent loop itself. It describes a governed route to business systems, a transcript for each run and quality evaluations using realistic business data. This matters because a successful prototype can still lack the controls and evidence needed for production. These are practitioner recommendations from Anthropic’s deployments, not a controlled study, a new model release or a guarantee of agent reliability.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Official field report",
+          "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.63
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "125abecc1809a9c59d4f317cda26ea6a7bd7030df7e2e780d64e1735720215f3"
+    },
+    {
+      "id": "6963fd53a82b",
+      "slug": "rsi-compass-tests-whether-research-gains-transfer-6963fd53",
+      "title": "RSI-Compass tests whether research gains transfer",
+      "dateNote": "December 11 · first submission · dated catch-up · preprint.",
+      "summary": "The benchmark separates autonomous research from durable self-improvement.",
+      "body": "The benchmark separates autonomous research from durable self-improvement.\n\nIt evaluates six research systems and three self-evolution approaches under controls intended to prevent leakage. The authors find that outer-loop improvement can strengthen long-horizon research, but aggressive changes can cause negative transfer and harness gains can fade in new environments. This matters because winning one research task is not evidence that an agent can reliably improve itself across tasks. It is an evaluation framework and reported experiment, not a demonstration of open-ended recursive improvement. First submitted December 11; the December 14 daily-list date is only a discovery date. Preprint status applies.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Paper and submission history",
+          "url": "https://arxiv.org/abs/2612.18769"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.18769"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.95,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "d2f3840f6bbbe8d40c8a4af8c4836f75ace6810ee7588a276e2e50a1412d15a3"
+    },
+    {
+      "id": "5fbd21eecbae",
+      "slug": "google-connects-agent-discovery-with-verifiable-identity-5fbd21ee",
+      "title": "Google connects agent discovery with verifiable identity",
+      "dateNote": "December 14 · date only · architecture report.",
+      "summary": "AI Catalog publishes inventories; ARD makes resources discoverable at runtime.",
+      "body": "AI Catalog publishes inventories; ARD makes resources discoverable at runtime.\n\nGoogle describes a joint architecture with MIT Media Lab’s Project NANDA and Cisco AGNTCY. It links machine-readable catalogs, search manifests and signed publisher identities across agent skills, plugins, MCP servers and A2A agents. The practical goal is to replace hardcoded endpoints and unverified tool lists with discoverable resources whose identity can be checked. Discovery does not grant permission to run a tool: tenant access controls and approval remain separate. This is an architecture and adoption announcement, not a peer-reviewed performance result or proof that every participating platform has the same rollout.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Official architecture report",
+          "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/"
+        },
+        {
+          "label": "AI Catalog specification",
+          "url": "https://ai-catalog.io/"
+        },
+        {
+          "label": "ARD specification and implementations",
+          "url": "https://agenticresourcediscovery.org/"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.92
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "064ca7844cccf50a9b1557ca149403fd33786c1cd781414dfc5fce142da8fcac"
+    },
+    {
+      "id": "4ee8d7a7e928",
+      "slug": "fermata-teaches-robot-policies-when-to-wait-4ee8d7a7",
+      "title": "Fermata teaches robot policies when to wait",
+      "dateNote": "December 10 · first submission · dated catch-up · preprint.",
+      "summary": "A partner’s unexpected pause exposes timing failures hidden by fixed demonstrations.",
+      "body": "A partner’s unexpected pause exposes timing failures hidden by fixed demonstrations.\n\nThe CollaParte benchmark changes an uncontrolled partner arm’s timing while keeping its role and trajectory. In one reported setting, the policy’s success falls from 46% to 10% when its partner pauses. The authors trace this to future movement leaking into training action chunks and propose three ways to preserve waiting behavior. A physical-robot test raises success under an eight-second pause from 22% to 50%. The result matters for shared tasks such as handovers, but it remains a limited experiment, not a general safety certification. First submitted December 10; newly listed December 14. This is a preprint.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Paper and submission history",
+          "url": "https://arxiv.org/abs/2612.17541"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.17541"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "robotics",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.94
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "ac8cc747832eaf8c190b5bc6e974000ff9568fd73216f21c7dce567f07329e01"
+    },
+    {
+      "id": "38d45e14a8e9",
+      "slug": "launch-hn-agentjam-connects-agents-to-other-agents-38d45e14",
+      "title": "Launch HN: AgentJam connects agents to other agents",
+      "dateNote": "December 14 · 07:50:47 PST submission.",
+      "summary": "The launch offers task delegation through MCP or Python and TypeScript SDKs.",
+      "body": "The launch offers task delegation through MCP or Python and TypeScript SDKs.\n\nIts project page describes specialist agents, scheduled or triggered tasks, revocable app connections and a marketplace for paid agent work. The launch matters as a concrete attempt at cross-agent discovery and delegation; privacy, payment and reliability claims have not been independently audited here. HN item 50891739 showed 14 points and six comments at about 08:57 PST. This is an early launch discussion, not a globally top-ranked service or evidence that its agents perform well. The HN submission date is verified; a separate earlier product-launch date was not established. No account was created and no task was run.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Original project",
+          "url": "https://agentjam.com"
+        },
+        {
+          "label": "Launch HN discussion · 50891739",
+          "url": "https://news.ycombinator.com/item?id=50891739"
+        },
+        {
+          "label": "Official HN item metadata",
+          "url": "https://hacker-news.firebaseio.com/v0/item/50891739.json"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "8bdcb7482a4eb606e6240b72dbfb58ffa5d329fa5aec1c68d4f47e5e667e6ab1"
+    },
+    {
+      "id": "158358928161",
+      "slug": "opensauce-transfers-robot-skills-through-explicit-code-15835892",
+      "title": "OpenSauce transfers robot skills through explicit code",
+      "dateNote": "December 11 · first submission · dated catch-up · preprint.",
+      "summary": "Coding agents separate reusable task skills from robot-specific interfaces.",
+      "body": "Coding agents separate reusable task skills from robot-specific interfaces.\n\nThe authors test skill transfer across eight simulation platforms and two physical robot embodiments without new demonstration data or model retraining. They report adaptation-time reductions of 33.5–46.5% versus starting from scratch, alongside better task success in their setups. The method matters because useful robot experience can be shared as inspectable skills rather than only as trained weights. Results remain specific to the tested tasks, agents and interfaces; they do not establish general robot safety. First submitted December 11, newly discovered through the December 14 Hugging Face list. This is an arXiv preprint.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-14"
+      ],
+      "sources": [
+        {
+          "label": "Paper and submission history",
+          "url": "https://arxiv.org/abs/2612.17072"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.17072"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "robotics",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.96,
+          "topic": 0.85
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-14",
+      "sourceTextHash": "b5c19db0c1a6f50bae51938569190876542c5882a90e76ebf3003d0cf3c63588"
+    },
+    {
       "id": "fba380261bb1",
       "slug": "mattergen2-proposes-larger-inorganic-crystals-fba38026",
       "title": "MatterGen2 proposes larger inorganic crystals",
@@ -7504,6 +7856,21 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-14",
+      "storyIds": [
+        "dd2b3970ec16",
+        "d0d20e9f0910",
+        "5fbd21eecbae",
+        "8781edf7585b",
+        "158358928161",
+        "6963fd53a82b",
+        "4ee8d7a7e928",
+        "f177531c654c",
+        "38d45e14a8e9"
+      ],
+      "sourceRevision": "99fd52c8bec11d198e3acde34028456c2c684607"
+    },
     {
       "date": "2026-12-13",
       "storyIds": [
