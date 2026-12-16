@@ -1264,5 +1264,107 @@
     "title": "Launch HN: AgentJam connects agents to other agents",
     "summary": "The launch offers task delegation through MCP or Python and TypeScript SDKs.",
     "body": "The launch offers task delegation through MCP or Python and TypeScript SDKs.\n\nIts project page describes specialist agents, scheduled or triggered tasks, revocable app connections and a marketplace for paid agent work. The launch matters as a concrete attempt at cross-agent discovery and delegation; privacy, payment and reliability claims have not been independently audited here. HN item 50891739 showed 14 points and six comments at about 08:57 PST. This is an early launch discussion, not a globally top-ranked service or evidence that its agents perform well. The HN submission date is verified; a separate earlier product-launch date was not established. No account was created and no task was run."
+  },
+  "c8195606b048": {
+    "sourceTextHash": "7efc51153d9535712d59cb63037837971715859ee5327055a2b9785384f011ef",
+    "title": "Codex 0.178.0 adds goal controls and clearer automation output",
+    "summary": "Supported chats gain /goal, /persistent and Tab steering, including while a turn sleeps.",
+    "body": "Supported chats gain /goal, /persistent and Tab steering, including while a turn sleeps.\n\nStable release. Eligible accounts without a configured model now default to GPT-6.3 Astra; Try in this thread changes only that thread. Windows Cloud chats remain an experimental /agents integration. /status adds spending information for supported providers, with 70% and 85% warnings. JSON execution output now includes previously missing tool calls, hook prompts and subagent activity. Resume/fork fixes preserve model, provider, permissions and workspace folders. Alpha 0.179/0.180 builds are prereleases, not additional verified feature launches."
+  },
+  "9fbccfa9afbf": {
+    "sourceTextHash": "bc6847629613fb31f83ca991e6e589b28b8c32e1a6bd34f6f87adeffe759bc02",
+    "title": "Claude Code adds voice conversations and makes SSH sessions generally available",
+    "summary": "Talk to a coding session, or run it on a remote machine you manage.",
+    "body": "Talk to a coding session, or run it on a remote machine you manage.\n\nVoice is a beta on web and desktop for Pro, Max, Ultra and Team, in local and cloud sessions. Select Talk to Claude to start. Separately, Desktop Code-tab SSH sessions are generally available on Pro, Max, Ultra, Team and Enterprise. Remote Linux, macOS and Windows machines are supported. Claude runs as you on the remote machine, so this assumes a machine you trust. These are separate surfaces and launch stages."
+  },
+  "ffa716134a6d": {
+    "sourceTextHash": "4e29166660fa999c89bfe8e911f7c0c2a29fe71523a9206463636b91f2a48101",
+    "title": "Claude Code adds review evaluation and repairs MCP regressions",
+    "summary": "/eval-builder tests code-review instructions against past pull requests before you adopt them.",
+    "body": "/eval-builder tests code-review instructions against past pull requests before you adopt them.\n\nVersion 2.1.347 introduced /eval-builder in beta on paid Claude plans, plus explicit once/always approval choices when auto mode blocks an action. Version 2.1.348 adds prompt attachments to UserPromptSubmit hooks and an opt-in CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP path for damaged configuration in claude -p. It fixes HTTP MCP tools disappearing after network loss and several gateway/header, resumed-session and stopped-background-task regressions. These concrete CLI changes are distinct from the voice and SSH announcements."
+  },
+  "e3b5b6e3573d": {
+    "sourceTextHash": "89a8bc82baae730a0bb74f499978abe1fcbd1f47427bd45e3cc2e9f3843e2e20",
+    "title": "Claude gains opt-in MCP events and managed-server file transfers",
+    "summary": "A supported MCP event can wake Claude after a build finishes.",
+    "body": "A supported MCP event can wake Claude after a build finishes.\n\nMCP events are an opt-in local-terminal beta on Pro, Max and Ultra, requiring Claude Code 2.1.345 or later and CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1. Separately, the December 16 Desktop announcement adds sending files to, and saving files returned by, managed HTTP MCP servers on third-party deployments. File transfers require Desktop 19.28495.1 or later, are off by default, and exclude SSH/WSL sessions. Admin settings mcpFileUploadsEnabled and mcpFileDownloadsEnabled apply to all configured managed HTTP servers."
+  },
+  "b0a56bef2ece": {
+    "sourceTextHash": "85ff6f7a7830b6bd21a9b9a1549af2eb6c28a0cb29d4478b5eb1943002857f89",
+    "title": "Claude folds Design into chat and adds Enterprise model routing",
+    "summary": "Design moves into the main conversation; eligible Enterprise admins can enable Auto routing.",
+    "body": "Design moves into the main conversation; eligible Enterprise admins can enable Auto routing.\n\nThe standalone claude.ai/design site closed December 14. Design is available inside Claude; old chats and comments do not migrate, so consult the linked migration guidance for existing projects. Auto routing is a beta that picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level for each new chat. It can override model/effort limits on those models and bills at the selected model’s standard rate; it is not a promise of lower cost. Related December 14 releases add paid-plan mobile Home Screen widgets and generally available Enterprise plugin administration APIs."
+  },
+  "0b95819b4122": {
+    "sourceTextHash": "9b0df40be57d6eec0b15ab42953244893be85432c381b2d0e84da0e5b7b24f65",
+    "title": "Anthropic measures what larger agent teams actually improve",
+    "summary": "Larger teams reached a target result sooner; smaller teams could catch up with more time.",
+    "body": "Larger teams reached a target result sooner; smaller teams could catch up with more time.\n\nAnthropic reports roughly 43,000 concurrent agents on its most-used internal platform in October, compared with about 5,300 employees. Its team-scaling experiments span AI R&D, engineering, mathematics and science. In an early antibody-design test, 100 agents matched the predicted design quality of 10 in about half the time. That is a prediction-based experiment, not a demonstrated drug discovery or clinical result. Internal adoption figures and capability claims are company-reported; the useful finding is to separate elapsed-time gains from eventual answer quality."
+  },
+  "276cb3732a09": {
+    "sourceTextHash": "0053befa4ea78151c02cddaeeeef82d9ae2791065e6533905e77dfc62483f78c",
+    "title": "OpenAI launches Skydive computer use in ChatGPT for Mac",
+    "summary": "Voice or text can guide a screen-aware assistant that clicks, types and navigates.",
+    "body": "Voice or text can guide a screen-aware assistant that clicks, types and navigates.\n\nSkydive rolls out to Pro outside the EEA, UK and Switzerland, and to Business Premium globally. Windows is not part of this release. OpenAI reports more than a tenfold speed improvement over its earlier computer-use experience; that is a company comparison, not an independent test. Review pauses for certain consequential actions and system-card safeguards do not establish error-free operation. This is a new tool release placed here to preserve the coding-product focus of Product updates."
+  },
+  "769d1e7354ef": {
+    "sourceTextHash": "be21bf33d1680e8ffe26a19b7c70c95de90ae495c9781fc6160543d2469b3589",
+    "title": "Google restricts Gemini Titanium to vetted cyber defenders",
+    "summary": "The new cyber model launches through the tightly governed Fairwind Beacon tier.",
+    "body": "The new cyber model launches through the tightly governed Fairwind Beacon tier.\n\nGoogle’s December 16 announcement reports stronger vulnerability discovery and patching results, including a 0.3% attack-success rate at 15 attempts on Gray Swan’s indirect prompt-injection benchmark. These are reported evaluation results, not a general safety guarantee. Initial access is limited to approved partners, with CodeMender availability planned later. Related OpenAI research from December 15 shows a model adapting an exploit to live target state; its defensive implication is to reassess vulnerabilities once dismissed as difficult to exploit. The studies test different settings and are not a head-to-head comparison."
+  },
+  "8abfd2deabe0": {
+    "sourceTextHash": "fd61de0d759dd3cd380a6a6fb63b2231fcc12050dea6b7151cc48981c2d065f9",
+    "title": "Lyria 4 adds section and instrument editing to generated music",
+    "summary": "Keep the parts that work while changing a verse, instrument or arrangement.",
+    "body": "Keep the parts that work while changing a verse, instrument or arrangement.\n\nGoogle says Lyria 4 plans a song, accepts a creator’s recordings and supports targeted edits rather than requiring an entirely new clip. It is rolling out through Flow Music, AI Studio, the Gemini API and eligible Gemini-app Ultra subscriptions; availability and features vary, and the business API is a private preview. These are announced capabilities, not an independent assessment of musical quality or rights clearance."
+  },
+  "a0271a4f2041": {
+    "sourceTextHash": "cb1ecc68f5100d802d2e5539260802d4ad11daf4a677c39b52014849c2a34eb5",
+    "title": "Gemini Decision 2 scores options without generating prose",
+    "summary": "Fixed-choice probability scores offer a faster route for routing and rubric checks.",
+    "body": "Fixed-choice probability scores offer a faster route for routing and rubric checks.\n\nThe model accepts text, images, audio, video and PDFs, including up to 256K-token inputs for supported tasks. Google reports a score of 79 on the Artificial Analysis Decision Index and 120–170 ms end-to-end API latency; workload and deployment affect latency. Access is through the Gemini Decisions API in AI Studio and public preview in Gemini for business. Announced pricing is $0.10 per million input tokens with no output-token fee. This is a decision model, so scores still need task-specific evaluation and calibration."
+  },
+  "54785974060c": {
+    "sourceTextHash": "0a22abf92822ad68c6fcf5bdffe62edbbd4d6f498c0ba1fe51f99b01b7b39018",
+    "title": "Anthropic finds productivity signals without a clear wage or job effect",
+    "summary": "AI-exposed industries show faster productivity growth, but the report does not establish AI as the sole cause.",
+    "body": "AI-exposed industries show faster productivity growth, but the report does not establish AI as the sole cause.\n\nThe Economic Index compares industry productivity and labor-market patterns with surveys and Claude-use evidence. It reports a six-percentage-point larger acceleration in annual productivity growth for the most exposed quarter of industries than for other industries since 2025. It does not find a visible corresponding change in unemployment or wages. Changes in career plans and self-reported task automation are distinct from measured job displacement. A related monthly data release covers use through October 2026."
+  },
+  "50868484d4f3": {
+    "sourceTextHash": "279870c7a6279857b9858cd30c5dea9443015432b0b8038e3e17ea8b0f784e39",
+    "title": "BanDiT makes one frozen diffusion model serve multiple compute budgets",
+    "summary": "A small adapter compensates for pruning without retraining the base weights for every budget.",
+    "body": "A small adapter compensates for pruning without retraining the base weights for every budget.\n\nThis preprint ranks network components by their effect on the generated endpoint, then removes low-ranked units. The authors report near-dense image quality after removing 40% of DiT-XL/2 compute on ImageNet 256×256, with an adapter containing 0.9% of the parameters. That is a scoped image-generation result, not a claim of the same saving for all diffusion models or hardware. It matters because one deployment could change its compute budget between sampling steps. Preprint; independent replication and peer-review status were not established."
+  },
+  "fa87e9285724": {
+    "sourceTextHash": "f8637bd2df5f369e8f72eb9714ecf4e00618c5e28fcc4e81b9ac65cda431afc9",
+    "title": "RoboRSIBench separates transferable robot learning from repeated-task practice",
+    "summary": "An isolated exam checks whether self-improvement survives beyond the practiced task.",
+    "body": "An isolated exam checks whether self-improvement survives beyond the practiced task.\n\nThe preprint defines 30 simulated manipulation tasks, a three-tier skill-dependency graph and a Playground-Exam protocol. Agents receive a 6,000-control-step practice budget, freeze their experience and take a single-attempt evaluation. It compares zero-shot work, direct practice and dependency-based transfer for two agents. This helps test whether rising practice success means reusable competence; it does not demonstrate open-ended real-world recursive improvement. Preprint; simulation and the two evaluated agents limit generalization."
+  },
+  "6f8c1f913d91": {
+    "sourceTextHash": "41dda5464952e5be066e65baa6cf1e14495f7eb03eac444804de6c51aeceb255",
+    "title": "OCC opens stablecoin issuer applications and waiver requests",
+    "summary": "The new application channel gives existing issuers a concrete compliance step.",
+    "body": "The new application channel gives existing issuers a concrete compliance step.\n\nThe OCC’s bulletin says it is accepting GENIUS Act applications and waiver requests ahead of the January 18, 2027 compliance date. Its waiver discussion explains how an issuer with a pending application may continue operating during review. This matters as a regulatory implementation milestone; approval is not automatic, and this is news rather than investment or legal advice. Stockduty posted related bulletin and follow-up release links; they are combined here. Other feed leads were excluded where their original evidence could not be verified adequately."
+  },
+  "b515b0a81577": {
+    "sourceTextHash": "c9a4725c1efb113891a498be275963e9da4a088c3019ac212efb97353baf4afb",
+    "title": "PokeBot measures object physics with a phone and a force probe",
+    "summary": "A physical push supplies information that visual reconstruction alone cannot recover.",
+    "body": "A physical push supplies information that visual reconstruction alone cannot recover.\n\nPokeBot combines human-applied pushes from a roughly $20 force probe with a LiDAR-equipped phone or tablet to build simulation assets. The authors report 58–72% lower unseen-push motion prediction error than physics guessed by vision-language models, evaluated on 404 held-out pokes, plus 129 real robot rollouts. The probe price is not the total system cost. This is an experimental research setup, not a shipping robot; earlier work appeared in a CoRL late-breaking session. The new arXiv report is a preprint. Project and code are linked; a release-specific code licence was not independently confirmed."
+  },
+  "226eb9c9c73e": {
+    "sourceTextHash": "7c46e9357e87f6d9be68f16db09f3346ce40ee92965809edb5fdbc32a48eeca5",
+    "title": "Decepticon attracts attention as an autonomous security-agent stack",
+    "summary": "A verified project spotlight: CLI and MCP access sit over a local service stack.",
+    "body": "A verified project spotlight: CLI and MCP access sit over a local service stack.\n\nThe daily Trending page displayed 2,615 stars gained today, distinct from total stars; the weekly page also listed it. The repository has an Apache-2.0 licence and requires Docker/Compose plus a configured model provider. It supports macOS, Linux and Windows with documented architecture limits. Its README distinguishes current-main commands and a coming self-hosted web workspace from installed releases. No new release date or independent benchmark was established here. Popularity is a discovery signal, not evidence that autonomous security work is reliable. No install commands or security tests were executed."
+  },
+  "d00ad59646b7": {
+    "sourceTextHash": "82bbf777b25ce9889d629f73c7bccf17cec5d4a9bb3e2d552db10b5450dc1baf",
+    "title": "Show HN: LocalGPT brings a phone interface to your own model server",
+    "summary": "Use an iOS or Android chat app while inference runs on hardware you control.",
+    "body": "Use an iOS or Android chat app while inference runs on hardware you control.\n\nThe MIT-licensed project connects to Ollama, llama.cpp, LM Studio, vLLM or another OpenAI-compatible endpoint. iOS distribution is a TestFlight beta; Android offers an APK for ARM64 devices on Android 7 or later. An optional gateway requires Python 3.9 and a POSIX shell; model hardware requirements depend on the chosen model. External optional services still receive requests sent to them. HN item 50914919 showed 33 points and 12 comments at 08:54:37 PST on December 16. Submission time is distinct from an unverified earlier product launch. No software was installed."
   }
 }
