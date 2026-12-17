@@ -1366,5 +1366,101 @@
     "title": "Show HN: LocalGPT brings a phone interface to your own model server",
     "summary": "Use an iOS or Android chat app while inference runs on hardware you control.",
     "body": "Use an iOS or Android chat app while inference runs on hardware you control.\n\nThe MIT-licensed project connects to Ollama, llama.cpp, LM Studio, vLLM or another OpenAI-compatible endpoint. iOS distribution is a TestFlight beta; Android offers an APK for ARM64 devices on Android 7 or later. An optional gateway requires Python 3.9 and a POSIX shell; model hardware requirements depend on the chosen model. External optional services still receive requests sent to them. HN item 50914919 showed 33 points and 12 comments at 08:54:37 PST on December 16. Submission time is distinct from an unverified earlier product launch. No software was installed."
+  },
+  "2de2f99f0bea": {
+    "sourceTextHash": "741e6e3e72195dac9f287d5e372bd87cb4abf35b804626c906de9eeaac20e902",
+    "title": "Claude Enterprise opens MCP tunnels for private networks",
+    "summary": "Teams can connect internal MCP servers without opening inbound firewall ports.",
+    "body": "Teams can connect internal MCP servers without opening inbound firewall ports.\n\nEnterprise customers request access through their Anthropic account team. Their infrastructure team runs the tunnel and users add the internal servers as custom connectors. HIPAA-ready organizations are excluded. Existing research-preview tunnels continue to work and require a separate migration."
+  },
+  "26d50e445e3c": {
+    "sourceTextHash": "c8913e7229485b3a1c06bb4228ce623e0a338f35823a491d3f8634a63e5a23b8",
+    "title": "Claude Code adds a built-in API documentation plugin",
+    "summary": "The plugin searches Claude API documentation during interactive terminal sessions.",
+    "body": "The plugin searches Claude API documentation during interactive terminal sessions.\n\nVersion 2.1.349 adds the Claude Platform plugin for Pro, Max and Ultra. The release also adds a sign-in prompt when a connector requests authentication during a tool call. MCP event subscriptions were covered in the previous edition. Later 2.1.350 and 2.1.351 list only general fixes without feature details."
+  },
+  "6311c538ab08": {
+    "sourceTextHash": "6aefed9eb1e486e15f5bb3005fe27a4c37adb68fef69b009d6426f8c59fefc0c",
+    "title": "Claude Platform makes OpenTelemetry tracing generally available",
+    "summary": "Trace batch requests and MCP calls in an existing observability system.",
+    "body": "Trace batch requests and MCP calls in an existing observability system.\n\nThe release can track token usage and errors by end user. Anthropic lists support on Claude Platform, Claude Platform on AWS and the Anthropic-managed option for Claude Models on Google Cloud. The general availability milestone matters for teams that operate Claude integrations across many users."
+  },
+  "3950bf84d15c": {
+    "sourceTextHash": "32cdb29ae64c9dee489ab8fc672a752407bad39d2982aa7364b64139b5eec7bd",
+    "title": "Anthropic releases a public beta Rust SDK",
+    "summary": "Typed requests and responses bring a first-party option to Rust teams.",
+    "body": "Typed requests and responses bring a first-party option to Rust teams.\n\nThe SDK supports streaming, structured outputs, retries, pagination and OpenTelemetry. Anthropic lists its own API, Bedrock, Google Cloud and Microsoft Foundry among supported platforms. Minor versions can break compatibility before 1.0."
+  },
+  "d477553fbd66": {
+    "sourceTextHash": "62eea93f8de546c0e1994269e226ca1a9b67946d930f1294317c77fc357e7a17",
+    "title": "Gemini Live Duplex 1 can listen and speak at the same time",
+    "summary": "Full-duplex conversation lets the model respond while audio and video continue streaming.",
+    "body": "Full-duplex conversation lets the model respond while audio and video continue streaming.\n\nGoogle announced the Duplex model for prototyping in AI Studio and through its Live Interactions API. The separate Gemini Live 1 production model is rolling out in the mobile app and is available to developers. Google reports 88% task completion for Live 1 on Sierra Tau-Bench 3.0 Voice, versus 79.2% for its previous model. That comparison is specific to the benchmark."
+  },
+  "5fea88212c06": {
+    "sourceTextHash": "16f2f3cd4aee78dd788d357c6e2d0d7ac84f9e559ca8ea3566739807740657cf",
+    "title": "Meta brings Muse Video 2 and Image 2 to Muse and the API",
+    "summary": "Video generation accepts reference media and supports clips up to 30 seconds.",
+    "body": "Video generation accepts reference media and supports clips up to 30 seconds.\n\nMeta shows text, image, video and audio inputs for video creation and an API path for agent workflows. Its announced API prices are $0.08 per second of input and output video and $0.01 per image. Creator showcases demonstrate workflows but combine the models with other tools."
+  },
+  "1fa3cb6dc776": {
+    "sourceTextHash": "b3212a7b1dd33b6f904bda2b198c8dc54c4944a885b988a1697a3b59c2ae5a0b",
+    "title": "TypeSafe commits to two years of support for Jev 1.16",
+    "summary": "A version guarantee makes the decision model easier to pin in production.",
+    "body": "A version guarantee makes the decision model easier to pin in production.\n\nTypeSafe says this version has a guaranteed 24-month lifespan. Models in its long-term support program get 12 months of notice before deprecation. The post also announces workspace-level spend and rate limits. The release provides no comparable performance benchmark."
+  },
+  "a4eae07acfb0": {
+    "sourceTextHash": "6d06f8040809c2f12ca82e1c1a3ae1b0662dac815bd076cf42c2b51c8ba79044",
+    "title": "StreamDuo separates video memory from live perception",
+    "summary": "Past captions supply context while recent frames preserve visual detail.",
+    "body": "Past captions supply context while recent frames preserve visual detail.\n\nThe authors distill a history teacher and a realtime teacher into one streaming video model. They report better results than recent-frame and memory baselines on OVO-Bench and StreamingBench. The method addresses interference between long-term recall and immediate perception under a memory budget. Preprint."
+  },
+  "42558cd3582a": {
+    "sourceTextHash": "73254aa49cee375f9a32a7a606d11914bfb4c6e9cb9b7a381ba1ddcf26c0cff1",
+    "title": "Embodied-SafeWorld tests whether robots protect people",
+    "summary": "A robot can follow motion constraints and still choose an unsafe action.",
+    "body": "A robot can follow motion constraints and still choose an unsafe action.\n\nThe authors evaluate 23 models across four families with a benchmark that includes paired safe and hazardous scenarios and simulated execution. They report weaknesses across the tested models. The benchmark can help compare policies before deployment. Its simulated results do not establish physical deployment safety. Preprint and dated catch-up."
+  },
+  "4cc6b9be5915": {
+    "sourceTextHash": "45aba74bf75af7b7e7b0e22a93320f75ac6a224abcb4d31ff3f9bb9ed7647edd",
+    "title": "ECB raises its policy rates by a quarter point",
+    "summary": "The ECB tightened policy as it assessed a more persistent energy shock.",
+    "body": "The ECB tightened policy as it assessed a more persistent energy shock.\n\nThe decision raises all three key rates by 25 basis points and takes the deposit rate to 2.75% on December 23. The central bank says its next decisions depend on incoming data and inflation risks."
+  },
+  "ddf0b67a1fe5": {
+    "sourceTextHash": "50d1232780053d54f6b014408ed00b56f740b9ef198daae3e426df0a2b27c1fc",
+    "title": "Bank of England holds at 4% in a 5–4 vote",
+    "summary": "Four committee members wanted another quarter point increase.",
+    "body": "Four committee members wanted another quarter point increase.\n\nThe committee judged that recent evidence did not warrant a second consecutive increase after November. Its minutes cite lower energy prices since the prior meeting alongside persistent inflation. The narrow vote underscores uncertainty about the next decision."
+  },
+  "ddc6d66cb446": {
+    "sourceTextHash": "2dbcd7c9470e49d1102a6fb485162e1cec6556d546989595a59433ff5b85da67",
+    "title": "EU court annuls the referral of Nvidia’s Run:ai acquisition",
+    "summary": "The court held that Italy could refer the deal but missed its deadline.",
+    "body": "The court held that Italy could refer the deal but missed its deadline.\n\nThe General Court annulled the Commission decision accepting Italy’s request in case T-15/25. The Commission had already cleared the acquisition in December 2024. The judgment distinguishes a national authority’s power to call in a small transaction from the time allowed to refer it. This matters to reviews of future AI acquisitions."
+  },
+  "5014343d7e8c": {
+    "sourceTextHash": "556a409dfeb71331420c4f62b3203373dd75509e15ec37ee2d60c13da9e4aa33",
+    "title": "Gemini API skills surface on GitHub Trending",
+    "summary": "Google collects Gemini API guidance in skills for several coding clients.",
+    "body": "Google collects Gemini API guidance in skills for several coding clients.\n\nThe Apache-2.0 repository includes plugin metadata for Claude Code, Codex and Cursor. It contains developer guidance and requires a compatible client, with Gemini API access for features that call the API. GitHub’s daily list showed 242 stars gained today at collection. This is an established-project spotlight. The Releases page showed no dated release to report."
+  },
+  "1c9048d09161": {
+    "sourceTextHash": "d756f401ba87f62f71feb75b292e1c6f4d523f7f5a2e5a6a42c6b5408d707772",
+    "title": "Show HN: The Wisdom Table stages conversations with historical figures",
+    "summary": "A small web project uses simulated personas to explore a question from several perspectives.",
+    "body": "A small web project uses simulated personas to explore a question from several perspectives.\n\nThe site lets a reader assemble a council or choose a theme. Its HN discussion provides a useful example of an AI interaction built around perspectives instead of a single assistant reply. HN item 50927560 showed 436 points and 123 comments at 9:01 a.m. PST on December 17. This is a community launch and the submission time is the verified date."
+  },
+  "74071a05ba87": {
+    "sourceTextHash": "96bbe315bc33afe95725941c658d8f8e228758f1768a5b58cdced430323a470d",
+    "title": "Anthropic opens a catalog of untested scientific conjectures",
+    "summary": "The company announced up to $100 million in grants for independent follow-up.",
+    "body": "The company announced up to $100 million in grants for independent follow-up.\n\nAnthropic says researchers can examine several hundred candidate findings and choose which to investigate. The release is a catalog and grant announcement. The listed findings await experimental confirmation, and the grant figure is a maximum commitment."
+  },
+  "248ff0a5fa27": {
+    "sourceTextHash": "07eda8f6852acab0fc6f649ff5c6f16c6358d73be1cb65c889b3f6088e154acd",
+    "title": "SmolSwarm trains smaller teams to collaborate",
+    "summary": "Four trained agents matched sixteen base agents on the authors’ math tests.",
+    "body": "Four trained agents matched sixteen base agents on the authors’ math tests.\n\nHugging Face fine-tuned Qwen3.5-9B on successful team interactions. The authors report comparable accuracy with fewer tokens on two math benchmarks. They release the training recipe for further evaluation. The results apply to the two tested benchmarks."
   }
 }
