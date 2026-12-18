@@ -2,6 +2,533 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "ecf427e7d7d3",
+      "slug": "google-s-model-specializer-checks-the-data-before-tuning-ecf427e7",
+      "title": "Google’s Model Specializer checks the data before tuning",
+      "dateNote": "December 18 · announcement date.",
+      "summary": "The agent checks data splits and baselines before it changes a model.",
+      "body": "The agent checks data splits and baselines before it changes a model.\n\nChufan Gao and colleagues first submitted the preprint December 15 and revised it December 17. Google announced early access on December 18. In controlled tests, the authors report improved held-out performance on 76% of 50 runs across five primary tasks. Simulated-user tests do not establish how well the system works with live teams.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Google Research announcement",
+          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+        },
+        {
+          "label": "Companion preprint",
+          "url": "https://arxiv.org/abs/2612.25603"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.62
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "505811919fd33cbe2cbb01bb9f2cdf53ef1c34ce861288f7a4d46cd7bd0b5947"
+    },
+    {
+      "id": "e0c0e1080178",
+      "slug": "show-hn-whiteboard-maps-large-pull-requests-back-to-their-diffs-e0c0e108",
+      "title": "Show HN: Whiteboard maps large pull requests back to their diffs",
+      "dateNote": "December 17 · 11:35:30 a.m. PST.",
+      "summary": "The beta connects architecture diagrams and agent traces to changed code.",
+      "body": "The beta connects architecture diagrams and agent traces to changed code.\n\nReviewers can open the relevant diff from a diagram and inspect the evidence behind a design decision. Whiteboard describes a GitHub App for syncing comments. HN item 50941287 showed 58 points and 22 comments at 9:02 a.m. PST on December 18.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Project",
+          "url": "https://whiteboard.build/"
+        },
+        {
+          "label": "Show HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50941287"
+        },
+        {
+          "label": "HN item metadata",
+          "url": "https://hacker-news.firebaseio.com/v0/item/50941287.json"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.84,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "41ce6d58bc5f12b92eae3e8c2f5a0b49b8cbc501bbebc992c49c700060348cec"
+    },
+    {
+      "id": "d817552a5ed4",
+      "slug": "meta-s-muse-voice-model-delegates-work-in-the-background-d817552a",
+      "title": "Meta’s Muse voice model delegates work in the background",
+      "dateNote": "December 17 · release date.",
+      "summary": "A voice agent can keep talking while a backend handles a harder request.",
+      "body": "A voice agent can keep talking while a backend handles a harder request.\n\nMuse Realtime Voice now backs voice in Muse and is available through the Meta Model API. Developers can choose when to delegate and tune how long the model waits before responding. Meta links evaluations on speech quality and agentic tasks. Its score of 87 used a private evaluation, while comparison scores came from a public leaderboard.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Meta announcement and evaluation",
+          "url": "https://research.meta.ai/blog/muse-realtime-voice"
+        }
+      ],
+      "classification": {
+        "company": "meta",
+        "topic": "audio-and-speech",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.87
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "meta"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "0c3a90e487680336f2afd327c9e9864d240c03d648414b034cd799af577a0deb"
+    },
+    {
+      "id": "bb3cc22bbe79",
+      "slug": "claude-code-reviews-a-whole-branch-stack-in-one-pass-bb3cc22b",
+      "title": "Claude Code reviews a whole branch stack in one pass",
+      "dateNote": "December 17 · stable release.",
+      "summary": "The review groups findings by branch and can post to each matching pull request.",
+      "body": "The review groups findings by branch and can post to each matching pull request.\n\nVersion 2.1.352 adds stack-aware review, repository tabs in the diff view and finer permission rules for MCP tool inputs. Enterprise admins can redirect a plugin to a vetted copy in a managed marketplace. The stack option is useful when changes span several dependent PRs.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Claude Code changelog",
+          "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+          "label": "GitHub release",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "8273ab42a1f38090e986b2caa417b5087c121ee3712a33048d4a58562f4960cb"
+    },
+    {
+      "id": "8bdd18ed3997",
+      "slug": "mistral-previews-two-open-weight-5-series-models-8bdd18ed",
+      "title": "Mistral previews two open-weight 5-series models",
+      "dateNote": "December 17 · public preview.",
+      "summary": "The Nano and Flash previews both take text and images with a one-million-token context limit.",
+      "body": "The Nano and Flash previews both take text and images with a one-million-token context limit.\n\nMistral and NVIDIA jointly pretrained the models. Nano uses 6.7 billion active parameters and Flash uses 24.1 billion, according to Mistral. Both are on Mistral’s API and as weights under the Mistral Ecosystem Open Weight License. The context limit is a product capability, not a benchmark result.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Mistral release notes",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+        }
+      ],
+      "classification": {
+        "company": "other-labs",
+        "topic": "language-models",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.97,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "13c51b5e456cdf9a754d445711b478a6eea098bc7e3d0b330f0e848a6583982f"
+    },
+    {
+      "id": "816072a41c2c",
+      "slug": "codex-adds-a-focus-view-and-transcript-keyboard-controls-816072a4",
+      "title": "Codex adds a focus view and transcript keyboard controls",
+      "dateNote": "December 17 · 2:51 p.m. PST.",
+      "summary": "The stable CLI release makes crowded sessions easier to navigate.",
+      "body": "The stable CLI release makes crowded sessions easier to navigate.\n\nVersion 0.179.0 can hide both sidebars without losing a draft. It also adds transcript selection and link opening by keyboard, lets users pin Cloud tasks, and can reveal files in the desktop file manager on macOS and Linux. The 0.180.0 alpha builds are prereleases.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Stable release notes",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "6f72529585505d87386fa388e5377b487ff15d39479bb55fc9fecdd1714e726a"
+    },
+    {
+      "id": "74071a05ba87",
+      "slug": "anthropic-opens-a-catalog-of-untested-scientific-conjectures-74071a05",
+      "title": "Anthropic opens a catalog of untested scientific conjectures",
+      "dateNote": "December 17 · date only.",
+      "summary": "The company announced up to $100 million in grants for independent follow-up.",
+      "body": "The company announced up to $100 million in grants for independent follow-up.\n\nAnthropic says researchers can examine several hundred candidate findings and choose which to investigate. The release is a catalog and grant announcement. The listed findings await experimental confirmation, and the grant figure is a maximum commitment.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic announcement",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.77
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-17",
+      "sourceTextHash": "96bbe315bc33afe95725941c658d8f8e228758f1768a5b58cdced430323a470d"
+    },
+    {
+      "id": "715d3d747edb",
+      "slug": "openai-reports-how-chatgpt-handled-2026-election-questions-715d3d74",
+      "title": "OpenAI reports how ChatGPT handled 2026 election questions",
+      "dateNote": "December 17 · 9:00 a.m. PST per RSS.",
+      "summary": "The report describes how ChatGPT served voter information and how OpenAI handled reported misuse.",
+      "body": "The report describes how ChatGPT served voter information and how OpenAI handled reported misuse.\n\nOpenAI says vetted Democracy Works information supported more than 20 million voter registration and process questions around elections. The company also describes its work with AP on live vote counts. These are OpenAI’s reported usage and enforcement figures, which do not measure effects on voter behavior.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI report",
+          "url": "https://openai.com/index/global-post-election-report/"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.66
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "26903af23944b1cd768dfa14c538985ad56ecf3fcc0135bdfcf147d736e880e4"
+    },
+    {
+      "id": "70aa26fc7351",
+      "slug": "flashprove-adds-proofs-that-inference-safeguards-ran-70aa26fc",
+      "title": "FlashProve adds proofs that inference safeguards ran",
+      "dateNote": "December 17 · research update.",
+      "summary": "The prototype can prove which computation ran while keeping model details private.",
+      "body": "The prototype can prove which computation ran while keeping model details private.\n\nAlex Allain and colleagues report up to 30 times the previous proving throughput in the benchmarks used for this release. The update supports hiding model architecture and proving a specified safeguard was applied. In the reported prefill comparison, proof generation still adds material compute overhead. This is a research prototype.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Technical report",
+          "url": "https://www.anthropic.com/research/progress-on-flashprove"
+        },
+        {
+          "label": "Project repository",
+          "url": "https://github.com/anthropics/FlashProve"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.63
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "39ac0dc16fb816b537033615cf3af1c43dbd32d770f465836976f7cf9412a1c2"
+    },
+    {
+      "id": "5bee437e8b7b",
+      "slug": "claude-sheets-whiteboards-and-motion-leave-beta-5bee437e",
+      "title": "Claude Sheets, Whiteboards and Motion leave beta",
+      "dateNote": "December 17 · date only.",
+      "summary": "Sheets and Whiteboards roll out across plans, while Motion is for Team and Enterprise.",
+      "body": "Sheets and Whiteboards roll out across plans, while Motion is for Team and Enterprise.\n\nSheets produces editable spreadsheets and can refresh a tab from a connector. Whiteboards lets people work with Claude on a shared board. Motion produces editable animations from charts, text and shapes. Availability follows each feature’s rollout and plan terms.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Sheets",
+          "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+        },
+        {
+          "label": "Whiteboards",
+          "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available"
+        },
+        {
+          "label": "Motion",
+          "url": "https://claude.com/changelog/claude-motion-is-now-generally-available"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.27
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "9dfb7a8ff775371b6465bbda1b7482c74ea5324be9ce099e275b2f54675bfeef"
+    },
+    {
+      "id": "479e334f604e",
+      "slug": "cinetic-v3-gives-coding-agents-an-editable-motion-design-project-479e334f",
+      "title": "Cinetic v3 gives coding agents an editable motion design project",
+      "dateNote": "December 16 · dated catch-up.",
+      "summary": "The MIT-licensed toolkit turns a brief into a rendered film and project files.",
+      "body": "The MIT-licensed toolkit turns a brief into a rendered film and project files.\n\nThe release includes Codex and Claude Code plugins and an editable film workflow. Its delivery check needs Python 3.10+ and FFmpeg with libx264 and ffprobe. The daily Trending page displayed 768 stars gained today in the December 18 morning scan. The v3.0.0 release itself is dated December 16.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "Repository and license",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "label": "v3 release",
+          "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+        },
+        {
+          "label": "GitHub daily Trending",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.85,
+          "topic": 0.58
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "d4157ec3088a51461c7dbf2af9664fe6f6c83e469898110a5c3eafd27289b302"
+    },
+    {
+      "id": "433ffcbc1228",
+      "slug": "frontiercutbench-tests-whether-agents-can-deliver-editable-video-proje-433ffcbc",
+      "title": "FrontierCutBench tests whether agents can deliver editable video projects",
+      "dateNote": "December 17 · first arXiv submission.",
+      "summary": "The authors found no agent scored 60 out of 100 on their end-to-end video benchmark.",
+      "body": "The authors found no agent scored 60 out of 100 on their end-to-end video benchmark.\n\nQingle Liu and colleagues evaluate 13 agents on 225 tasks across nine categories. The tasks include editing real footage and creating video with code. Their error analysis reports trouble with cut timing and narrative omissions. The ranking is specific to the tested agents, tasks and grading protocol.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.29424"
+        },
+        {
+          "label": "Full paper and error analysis",
+          "url": "https://arxiv.org/html/2612.29424v1"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.45
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "9a37b78d2ec2883b4f8973bcfdbd01c6bcb85c70cf716f2bd32afb00ee1b37b0"
+    },
+    {
+      "id": "28fe16c1e27b",
+      "slug": "codeverifier-gives-feedback-before-code-is-ready-to-run-28fe16c1",
+      "title": "CodeVerifier gives feedback before code is ready to run",
+      "dateNote": "December 17 · first arXiv submission.",
+      "summary": "A small verifier scores intermediate edits and highlights likely repair locations.",
+      "body": "A small verifier scores intermediate edits and highlights likely repair locations.\n\nZihan Ma and colleagues report that learned judgments help separate otherwise tied edits, including in competitive programming benchmarks. On one set of LiveCodeBench errors, a verifier call matched eight additional tests under the authors’ setup. The study leaves open how well the verifier transfers to an unfamiliar codebase.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.29253"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.87
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "c2b9ced8dc30ae94a79a76c583da61e79e27d6762a6a6e0a447a6979d8ca0579"
+    },
+    {
+      "id": "05af3e46e842",
+      "slug": "gpt-live-1-2-can-speak-while-watching-live-video-05af3e46",
+      "title": "GPT-Live-1.2 can speak while watching live video",
+      "dateNote": "December 18 · release date.",
+      "summary": "Codex and paid ChatGPT plans gain the new voice model.",
+      "body": "Codex and paid ChatGPT plans gain the new voice model.\n\nChatGPT on iOS and Android can continue processing the camera or a shared screen while speaking on Plus, Pro, Business and Enterprise. The audio-only Quip model is the default on Free and Go. Developers can access full-duplex video through the API. The companion system card documents OpenAI’s evaluations and rollout limits.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-18"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI announcement",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "label": "System card",
+          "url": "https://deploymentsafety.openai.com/gpt-live-1-2/"
+        },
+        {
+          "label": "API model",
+          "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "audio-and-speech",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.57
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release status, scope and evidence.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-18",
+      "sourceTextHash": "6e9219ae9a566389b69076be1846b1f9c1fe29581140a20ca3d7ab7870a91092"
+    },
+    {
       "id": "ddc6d66cb446",
       "slug": "eu-court-annuls-the-referral-of-nvidia-s-run-ai-acquisition-ddc6d66c",
       "title": "EU court annuls the referral of Nvidia’s Run:ai acquisition",
@@ -115,40 +642,6 @@
       },
       "publishedDate": "2026-12-17",
       "sourceTextHash": "6d06f8040809c2f12ca82e1c1a3ae1b0662dac815bd076cf42c2b51c8ba79044"
-    },
-    {
-      "id": "74071a05ba87",
-      "slug": "anthropic-opens-a-catalog-of-untested-scientific-conjectures-74071a05",
-      "title": "Anthropic opens a catalog of untested scientific conjectures",
-      "dateNote": "December 17 · date only.",
-      "summary": "The company announced up to $100 million in grants for independent follow-up.",
-      "body": "The company announced up to $100 million in grants for independent follow-up.\n\nAnthropic says researchers can examine several hundred candidate findings and choose which to investigate. The release is a catalog and grant announcement. The listed findings await experimental confirmation, and the grant figure is a maximum commitment.",
-      "section": "Research & reports",
-      "coveredDates": [
-        "2026-12-17"
-      ],
-      "sources": [
-        {
-          "label": "Anthropic announcement",
-          "url": "https://www.anthropic.com/conjectures"
-        }
-      ],
-      "classification": {
-        "company": "anthropic",
-        "topic": "research-and-evaluation",
-        "model": "jev-1.14.0",
-        "confidence": {
-          "company": 1.0,
-          "topic": 0.77
-        },
-        "taxonomyVersion": "company-topic-v1",
-        "editorialReview": "Reviewed primary-source text, evidence type, release date and limits; these labels reflect the main subject.",
-        "companies": [
-          "anthropic"
-        ]
-      },
-      "publishedDate": "2026-12-17",
-      "sourceTextHash": "96bbe315bc33afe95725941c658d8f8e228758f1768a5b58cdced430323a470d"
     },
     {
       "id": "6311c538ab08",
@@ -8974,6 +9467,26 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-18",
+      "storyIds": [
+        "05af3e46e842",
+        "bb3cc22bbe79",
+        "816072a41c2c",
+        "5bee437e8b7b",
+        "ecf427e7d7d3",
+        "70aa26fc7351",
+        "d817552a5ed4",
+        "715d3d747edb",
+        "8bdd18ed3997",
+        "74071a05ba87",
+        "433ffcbc1228",
+        "28fe16c1e27b",
+        "479e334f604e",
+        "e0c0e1080178"
+      ],
+      "sourceRevision": "351b041f12af7de95f51609a224e46e22d36114b"
+    },
     {
       "date": "2026-12-17",
       "storyIds": [

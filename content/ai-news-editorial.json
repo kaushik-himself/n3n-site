@@ -1462,5 +1462,95 @@
     "title": "SmolSwarm trains smaller teams to collaborate",
     "summary": "Four trained agents matched sixteen base agents on the authors’ math tests.",
     "body": "Four trained agents matched sixteen base agents on the authors’ math tests.\n\nHugging Face fine-tuned Qwen3.5-9B on successful team interactions. The authors report comparable accuracy with fewer tokens on two math benchmarks. They release the training recipe for further evaluation. The results apply to the two tested benchmarks."
+  },
+  "05af3e46e842": {
+    "sourceTextHash": "6e9219ae9a566389b69076be1846b1f9c1fe29581140a20ca3d7ab7870a91092",
+    "title": "GPT-Live-1.2 can speak while watching live video",
+    "summary": "Codex and paid ChatGPT plans gain the new voice model.",
+    "body": "Codex and paid ChatGPT plans gain the new voice model.\n\nChatGPT on iOS and Android can continue processing the camera or a shared screen while speaking on Plus, Pro, Business and Enterprise. The audio-only Quip model is the default on Free and Go. Developers can access full-duplex video through the API. The companion system card documents OpenAI’s evaluations and rollout limits."
+  },
+  "bb3cc22bbe79": {
+    "sourceTextHash": "8273ab42a1f38090e986b2caa417b5087c121ee3712a33048d4a58562f4960cb",
+    "title": "Claude Code reviews a whole branch stack in one pass",
+    "summary": "The review groups findings by branch and can post to each matching pull request.",
+    "body": "The review groups findings by branch and can post to each matching pull request.\n\nVersion 2.1.352 adds stack-aware review, repository tabs in the diff view and finer permission rules for MCP tool inputs. Enterprise admins can redirect a plugin to a vetted copy in a managed marketplace. The stack option is useful when changes span several dependent PRs."
+  },
+  "816072a41c2c": {
+    "sourceTextHash": "6f72529585505d87386fa388e5377b487ff15d39479bb55fc9fecdd1714e726a",
+    "title": "Codex adds a focus view and transcript keyboard controls",
+    "summary": "The stable CLI release makes crowded sessions easier to navigate.",
+    "body": "The stable CLI release makes crowded sessions easier to navigate.\n\nVersion 0.179.0 can hide both sidebars without losing a draft. It also adds transcript selection and link opening by keyboard, lets users pin Cloud tasks, and can reveal files in the desktop file manager on macOS and Linux. The 0.180.0 alpha builds are prereleases."
+  },
+  "5bee437e8b7b": {
+    "sourceTextHash": "9dfb7a8ff775371b6465bbda1b7482c74ea5324be9ce099e275b2f54675bfeef",
+    "title": "Claude Sheets, Whiteboards and Motion leave beta",
+    "summary": "Sheets and Whiteboards roll out across plans, while Motion is for Team and Enterprise.",
+    "body": "Sheets and Whiteboards roll out across plans, while Motion is for Team and Enterprise.\n\nSheets produces editable spreadsheets and can refresh a tab from a connector. Whiteboards lets people work with Claude on a shared board. Motion produces editable animations from charts, text and shapes. Availability follows each feature’s rollout and plan terms."
+  },
+  "ecf427e7d7d3": {
+    "sourceTextHash": "505811919fd33cbe2cbb01bb9f2cdf53ef1c34ce861288f7a4d46cd7bd0b5947",
+    "title": "Google’s Model Specializer checks the data before tuning",
+    "summary": "The agent checks data splits and baselines before it changes a model.",
+    "body": "The agent checks data splits and baselines before it changes a model.\n\nChufan Gao and colleagues first submitted the preprint December 15 and revised it December 17. Google announced early access on December 18. In controlled tests, the authors report improved held-out performance on 76% of 50 runs across five primary tasks. Simulated-user tests do not establish how well the system works with live teams."
+  },
+  "70aa26fc7351": {
+    "sourceTextHash": "39ac0dc16fb816b537033615cf3af1c43dbd32d770f465836976f7cf9412a1c2",
+    "title": "FlashProve adds proofs that inference safeguards ran",
+    "summary": "The prototype can prove which computation ran while keeping model details private.",
+    "body": "The prototype can prove which computation ran while keeping model details private.\n\nAlex Allain and colleagues report up to 30 times the previous proving throughput in the benchmarks used for this release. The update supports hiding model architecture and proving a specified safeguard was applied. In the reported prefill comparison, proof generation still adds material compute overhead. This is a research prototype."
+  },
+  "d817552a5ed4": {
+    "sourceTextHash": "0c3a90e487680336f2afd327c9e9864d240c03d648414b034cd799af577a0deb",
+    "title": "Meta’s Muse voice model delegates work in the background",
+    "summary": "A voice agent can keep talking while a backend handles a harder request.",
+    "body": "A voice agent can keep talking while a backend handles a harder request.\n\nMuse Realtime Voice now backs voice in Muse and is available through the Meta Model API. Developers can choose when to delegate and tune how long the model waits before responding. Meta links evaluations on speech quality and agentic tasks. Its score of 87 used a private evaluation, while comparison scores came from a public leaderboard."
+  },
+  "715d3d747edb": {
+    "sourceTextHash": "26903af23944b1cd768dfa14c538985ad56ecf3fcc0135bdfcf147d736e880e4",
+    "title": "OpenAI reports how ChatGPT handled 2026 election questions",
+    "summary": "The report describes how ChatGPT served voter information and how OpenAI handled reported misuse.",
+    "body": "The report describes how ChatGPT served voter information and how OpenAI handled reported misuse.\n\nOpenAI says vetted Democracy Works information supported more than 20 million voter registration and process questions around elections. The company also describes its work with AP on live vote counts. These are OpenAI’s reported usage and enforcement figures, which do not measure effects on voter behavior."
+  },
+  "8bdd18ed3997": {
+    "sourceTextHash": "13c51b5e456cdf9a754d445711b478a6eea098bc7e3d0b330f0e848a6583982f",
+    "title": "Mistral previews two open-weight 5-series models",
+    "summary": "The Nano and Flash previews both take text and images with a one-million-token context limit.",
+    "body": "The Nano and Flash previews both take text and images with a one-million-token context limit.\n\nMistral and NVIDIA jointly pretrained the models. Nano uses 6.7 billion active parameters and Flash uses 24.1 billion, according to Mistral. Both are on Mistral’s API and as weights under the Mistral Ecosystem Open Weight License. The context limit is a product capability, not a benchmark result."
+  },
+  "433ffcbc1228": {
+    "sourceTextHash": "9a37b78d2ec2883b4f8973bcfdbd01c6bcb85c70cf716f2bd32afb00ee1b37b0",
+    "title": "FrontierCutBench tests whether agents can deliver editable video projects",
+    "summary": "The authors found no agent scored 60 out of 100 on their end-to-end video benchmark.",
+    "body": "The authors found no agent scored 60 out of 100 on their end-to-end video benchmark.\n\nQingle Liu and colleagues evaluate 13 agents on 225 tasks across nine categories. The tasks include editing real footage and creating video with code. Their error analysis reports trouble with cut timing and narrative omissions. The ranking is specific to the tested agents, tasks and grading protocol."
+  },
+  "28fe16c1e27b": {
+    "sourceTextHash": "c2b9ced8dc30ae94a79a76c583da61e79e27d6762a6a6e0a447a6979d8ca0579",
+    "title": "CodeVerifier gives feedback before code is ready to run",
+    "summary": "A small verifier scores intermediate edits and highlights likely repair locations.",
+    "body": "A small verifier scores intermediate edits and highlights likely repair locations.\n\nZihan Ma and colleagues report that learned judgments help separate otherwise tied edits, including in competitive programming benchmarks. On one set of LiveCodeBench errors, a verifier call matched eight additional tests under the authors’ setup. The study leaves open how well the verifier transfers to an unfamiliar codebase."
+  },
+  "0c43c3bb701f": {
+    "sourceTextHash": "0fe6ff756964308a175b73c6a694e53d99e9f47940efc48c005c0057884e0060",
+    "title": "Bank of Japan raises its policy rate to around 1.5%",
+    "summary": "The board voted 7–2 to raise the target for overnight rates.",
+    "body": "The board voted 7–2 to raise the target for overnight rates.\n\nThe guideline takes effect December 21. The decision continues the bank’s shift toward higher rates and matters for yen funding costs. The official decision gives the policy terms and the vote."
+  },
+  "1de74adc2996": {
+    "sourceTextHash": "871c1b3bec7ce5749909dfdf694620e031b80621437c9c54f183ac992dfb6f9d",
+    "title": "US housing starts estimate falls 7.1% in November",
+    "summary": "The estimated monthly drop has a margin of error that includes no change.",
+    "body": "The estimated monthly drop has a margin of error that includes no change.\n\nCensus and HUD reported a seasonally adjusted annual rate of 1.191 million starts, down from the revised October estimate of 1.282 million. Building permits also fell, by an estimated 8.2%. The release gives a clearer signal on permits than on starts."
+  },
+  "479e334f604e": {
+    "sourceTextHash": "d4157ec3088a51461c7dbf2af9664fe6f6c83e469898110a5c3eafd27289b302",
+    "title": "Cinetic v3 gives coding agents an editable motion design project",
+    "summary": "The MIT-licensed toolkit turns a brief into a rendered film and project files.",
+    "body": "The MIT-licensed toolkit turns a brief into a rendered film and project files.\n\nThe release includes Codex and Claude Code plugins and an editable film workflow. Its delivery check needs Python 3.10+ and FFmpeg with libx264 and ffprobe. The daily Trending page displayed 768 stars gained today in the December 18 morning scan. The v3.0.0 release itself is dated December 16."
+  },
+  "e0c0e1080178": {
+    "sourceTextHash": "41ce6d58bc5f12b92eae3e8c2f5a0b49b8cbc501bbebc992c49c700060348cec",
+    "title": "Show HN: Whiteboard maps large pull requests back to their diffs",
+    "summary": "The beta connects architecture diagrams and agent traces to changed code.",
+    "body": "The beta connects architecture diagrams and agent traces to changed code.\n\nReviewers can open the relevant diff from a diagram and inspect the evidence behind a design decision. Whiteboard describes a GitHub App for syncing comments. HN item 50941287 showed 58 points and 22 comments at 9:02 a.m. PST on December 18."
   }
 }
