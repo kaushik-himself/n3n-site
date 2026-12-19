@@ -1552,5 +1552,95 @@
     "title": "Show HN: Whiteboard maps large pull requests back to their diffs",
     "summary": "The beta connects architecture diagrams and agent traces to changed code.",
     "body": "The beta connects architecture diagrams and agent traces to changed code.\n\nReviewers can open the relevant diff from a diagram and inspect the evidence behind a design decision. Whiteboard describes a GitHub App for syncing comments. HN item 50941287 showed 58 points and 22 comments at 9:02 a.m. PST on December 18."
+  },
+  "79f7e7e683f7": {
+    "sourceTextHash": "574d96b97df7d8b5781886927819f4e14f541588338fba366646338a98cc89f4",
+    "title": "Claude Code returns earlier turns in headless JSON",
+    "summary": "Headless scripts can retain earlier answers when background work starts another turn.",
+    "body": "Headless scripts can retain earlier answers when background work starts another turn.\n\nIn 2.1.353, the JSON output includes earlier_results for this case. The release also adds inline image thumbnails in supported terminals and a diagnostic for organizational Chrome policy. A separate Linux Agent Proxy beta lets eligible Team and Enterprise self-hosted runners call internal services without handing their credentials to the session. Some request and session data still reaches Anthropic."
+  },
+  "843ed3201411": {
+    "sourceTextHash": "c1a2e4664818723d01c34179afdf11d612d30fbc2c96203c57a3dc09b4f7e9c9",
+    "title": "Claude can send and retrieve files through connectors",
+    "summary": "A supported connector can take a generated file or return a file for Claude to use.",
+    "body": "A supported connector can take a generated file or return a file for Claude to use.\n\nClaude asks before sending the first file to each app. Pro, Max and Ultra have access, Free is rolling out in chats, and Team and Enterprise owners must enable it. Claude Code on the web is excluded. Connector developers must add file support."
+  },
+  "96ba28beb98b": {
+    "sourceTextHash": "a58725977f81a8da87cb8dbeedbfd63ce66ba0c7af3ea7205afa3185d8bce541",
+    "title": "OpenAI measures what researchers remember about Codex decisions",
+    "summary": "Researchers correctly recalled 51% of decisions they rated most important, versus 33% by chance.",
+    "body": "Researchers correctly recalled 51% of decisions they rated most important, versus 33% by chance.\n\nOpenAI analyzed internal Codex sessions and separately quizzed its researchers on recent sessions. It reports a sixteenfold rise in agent design decisions from April to November alongside an eightfold rise in traffic, excluding bulk workflows. The recall result comes from an internal multiple-choice study. It is not a general measure of how well people supervise agents."
+  },
+  "b45912903934": {
+    "sourceTextHash": "8d6d6be01166f6cba873953b024643ad8229fbf199a5208287db97c09230213c",
+    "title": "Meta releases Muse Glimmer 1.5 for local deployment",
+    "summary": "The 30B multimodal model ships with full-precision and quantized weights under Apache 2.0.",
+    "body": "The 30B multimodal model ships with full-precision and quantized weights under Apache 2.0.\n\nMeta released local inference software and checkpoints for existing Macs and GPUs. It reports that a 4-bit configuration can fit one million tokens of context on a system with 32 GB of RAM. Its memory table excludes runtime buffers, and the speed and quality claims come from Meta’s tests."
+  },
+  "c320d0ce2410": {
+    "sourceTextHash": "69a5af6bcab7315b07fe3d54e18873a29992f77f61585544ce5846cf806813a9",
+    "title": "OpenAI explains how ChatGPT builds interactive answers",
+    "summary": "A response can include a diagram, an editable tool or a review control alongside streamed text.",
+    "body": "A response can include a diagram, an editable tool or a review control alongside streamed text.\n\nAndrew Chen and Ethan Kay describe a response format, server-side compiler, client runtime and native renderers. This engineering report explains the existing Intelligent UI system and gives examples of what it can render. It does not offer a controlled comparison of user outcomes."
+  },
+  "2a07eb5c195e": {
+    "sourceTextHash": "b5f9375019d51360fd05a708c7be9cd3d98dc6bcd6a71a25dc812c15e4756c13",
+    "title": "Hugging Face tests a Qwen4 adapter trained in a coding harness",
+    "summary": "The adapter matched the base model’s high-effort solve rate in the reported test while reducing tokens in one comparison.",
+    "body": "The adapter matched the base model’s high-effort solve rate in the reported test while reducing tokens in one comparison.\n\nThe team reports 69.3% on SWE-bench Pro Hard for both at high reasoning effort, averaged over three attempts. The 21% token reduction compares the high-effort adapter to the low-effort base on tasks all compared variants solved. Those are distinct comparisons. Adapter weights and a merged checkpoint are available."
+  },
+  "ee7802bcdffe": {
+    "sourceTextHash": "7073442c066fec5ed71eedfc1584e970cb422c52bafca0f5e2be65debd0a4e31",
+    "title": "Google Research reports new math results from Gemini and Cogentic",
+    "summary": "Google reports progress on several open problems with domain experts and a system of cooperating agents.",
+    "body": "Google reports progress on several open problems with domain experts and a system of cooperating agents.\n\nOne example is a better approximation guarantee for equilibria in two-player games. The announcement collects several results and distinguishes some concurrent work. The companion methods preprint by Yang Cai and colleagues was first submitted September 30 and revised October 1. Those dates are separate from this December update."
+  },
+  "cafd3159c37d": {
+    "sourceTextHash": "229c6d2842b93b4722ac9ead6cd0033f4dd092fed607baa787727c112ef1c63a",
+    "title": "Google adds robotics plugins to Antigravity",
+    "summary": "The plugins bring robot control, simulation and design tools into Google’s coding environment.",
+    "body": "The plugins bring robot control, simulation and design tools into Google’s coding environment.\n\nThe announcement introduces Gemini Helium and four robotics plugins covering planning and control, simulation, hardware design and human-robot interaction. Google reports faster runs and lower token use in one live control task using both the upgraded plugins and Helium. Those changes were tested together. The announcement concerns software for existing robots."
+  },
+  "8bbaeb63610a": {
+    "sourceTextHash": "ccd9a77673632b443a0d4409409ad3da9a1461cee298635e42ba28aabc2959fb",
+    "title": "Anthropic plans limits on pretraining research in its next Opus",
+    "summary": "Anthropic says its next Opus will block assistance with language-model pretraining research.",
+    "body": "Anthropic says its next Opus will block assistance with language-model pretraining research.\n\nThe company frames this as part of a policy to slow the growth of public models’ AI research capabilities. It says ordinary coding and work on other kinds of models are outside the target, while some adjacent tasks may be flagged. This is a policy announcement for a future model."
+  },
+  "929ce2835bb4": {
+    "sourceTextHash": "c878889ec6591cb51c3c9cd0c4ac99079de47309f55889c443ca33a123300278",
+    "title": "AutoCV-Bench tests agents as computer vision engineers",
+    "summary": "The benchmark compares an agent building a system alone with a model guiding a fixed coding agent.",
+    "body": "The benchmark compares an agent building a system alone with a model guiding a fixed coding agent.\n\nHanoona Rasheed and colleagues test 46 application-level tasks across six domains, with human references and a compute budget. Which model led changed with the assigned role. The authors report lower token use in their delegated setup. The result applies to their benchmark, models and harness."
+  },
+  "785f1ce5cbd3": {
+    "sourceTextHash": "242574ac79a25c0c218e5f340ab3fa25c5682bb0e5b2eec243d54354869314cd",
+    "title": "WorldAtlas tests whether generated worlds stay consistent",
+    "summary": "One benchmark compares video, 3D and interactive generators on persistence, control and plausibility.",
+    "body": "One benchmark compares video, 3D and interactive generators on persistence, control and plausibility.\n\nJuanxi Tian and colleagues introduce 5,000 core image-conditioned world tasks and a shared output protocol. The benchmark records unsupported controls and adds revisit tests for memory. Because outputs are evaluated as videos, the comparison does not capture every capability of an editable 3D world."
+  },
+  "c1090288181b": {
+    "sourceTextHash": "818e538e653f4215eaa790eaf597ad88ba46edecc658969070e06ba25575d1a4",
+    "title": "Taiwan plans checks on firms named in US chip export restrictions",
+    "summary": "Taiwan’s economic affairs ministry says it will examine whether local export rules were breached.",
+    "body": "Taiwan’s economic affairs ministry says it will examine whether local export rules were breached.\n\nThe new US rule adds 47 entities across several jurisdictions. The Taiwanese inquiry follows that action and does not establish that the firms violated Taiwanese law. The reporting and rule spell out different stages of enforcement."
+  },
+  "3d0dae972f16": {
+    "sourceTextHash": "2afda9c1ff33820c1702bebb65f092f3476c3e408b860a52d28263077f10f1e7",
+    "title": "Neo Aeronautics files a third amendment to its IPO registration",
+    "summary": "The SEC filing updates the registration. The filing itself is not a completed offering.",
+    "body": "The SEC filing updates the registration. The filing itself is not a completed offering.\n\nEDGAR identifies the document as Amendment No. 3 to Form S-1. The filing is the source to check for changes to the offering disclosures. The feed entry is a filing alert, not a pricing announcement."
+  },
+  "e92da298eff9": {
+    "sourceTextHash": "97f570ff0370f1d7eef5c503c348fe3a88c6fb25d366ae59004ad80703b80434",
+    "title": "Google’s GNM Prediction fits a 3D head model from images",
+    "summary": "The project extends Google’s 3D head model with an image and video fitting tool.",
+    "body": "The project extends Google’s 3D head model with an image and video fitting tool.\n\nThe repository dates the first GNM Prediction release to December 17 and lists Apache 2.0. It supports monocular inputs and requires Python 3.12 or later, with LLVM and FFmpeg among the documented runtime prerequisites. The daily Trending list showed 329 stars gained today during the December 19 morning scan."
+  },
+  "a7ea14ea4008": {
+    "sourceTextHash": "dd75b84d3a777f11eb649c5404ecca32f97b54ae6faa23c64cd639dafe6d8e3f",
+    "title": "Show HN: chonk.cpp caches model experts in GPU memory",
+    "summary": "A community llama.cpp extension aims to run large sparse models on a single GPU.",
+    "body": "A community llama.cpp extension aims to run large sparse models on a single GPU.\n\nThe MIT-licensed project caches frequently used experts and overlaps transfers with inference. Its author reports 107.9 tokens per second on an RTX 3090 for one Mistral 5 Nano setup. This is an author-reported result. HN item 50956530 showed 383 points and 110 comments around 8:57 a.m. PST on December 19."
   }
 }
