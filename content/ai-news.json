@@ -2,6 +2,545 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "ee7802bcdffe",
+      "slug": "google-research-reports-new-math-results-from-gemini-and-cogentic-ee7802bc",
+      "title": "Google Research reports new math results from Gemini and Cogentic",
+      "dateNote": "December 18 · project update.",
+      "summary": "Google reports progress on several open problems with domain experts and a system of cooperating agents.",
+      "body": "Google reports progress on several open problems with domain experts and a system of cooperating agents.\n\nOne example is a better approximation guarantee for equilibria in two-player games. The announcement collects several results and distinguishes some concurrent work. The companion methods preprint by Yang Cai and colleagues was first submitted September 30 and revised October 1. Those dates are separate from this December update.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Google Research announcement",
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+        },
+        {
+          "label": "Cogentic methods preprint",
+          "url": "https://arxiv.org/abs/2609.40324"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.86
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "7073442c066fec5ed71eedfc1584e970cb422c52bafca0f5e2be65debd0a4e31"
+    },
+    {
+      "id": "e92da298eff9",
+      "slug": "google-s-gnm-prediction-fits-a-3d-head-model-from-images-e92da298",
+      "title": "Google’s GNM Prediction fits a 3D head model from images",
+      "dateNote": "December 17 · dated catch-up.",
+      "summary": "The project extends Google’s 3D head model with an image and video fitting tool.",
+      "body": "The project extends Google’s 3D head model with an image and video fitting tool.\n\nThe repository dates the first GNM Prediction release to December 17 and lists Apache 2.0. It supports monocular inputs and requires Python 3.12 or later, with LLVM and FFmpeg among the documented runtime prerequisites. The daily Trending list showed 329 stars gained today during the December 19 morning scan.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Repository and requirements",
+          "url": "https://github.com/google/GNM"
+        },
+        {
+          "label": "Project page",
+          "url": "https://google.github.io/GNM/"
+        },
+        {
+          "label": "GitHub daily Trending",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "google",
+        "topic": "image-and-vision",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "97f570ff0370f1d7eef5c503c348fe3a88c6fb25d366ae59004ad80703b80434"
+    },
+    {
+      "id": "cafd3159c37d",
+      "slug": "google-adds-robotics-plugins-to-antigravity-cafd3159",
+      "title": "Google adds robotics plugins to Antigravity",
+      "dateNote": "December 18 · release date.",
+      "summary": "The plugins bring robot control, simulation and design tools into Google’s coding environment.",
+      "body": "The plugins bring robot control, simulation and design tools into Google’s coding environment.\n\nThe announcement introduces Gemini Helium and four robotics plugins covering planning and control, simulation, hardware design and human-robot interaction. Google reports faster runs and lower token use in one live control task using both the upgraded plugins and Helium. Those changes were tested together. The announcement concerns software for existing robots.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Google Developers announcement",
+          "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/"
+        }
+      ],
+      "classification": {
+        "company": "google",
+        "topic": "robotics",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.89
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "google"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "229c6d2842b93b4722ac9ead6cd0033f4dd092fed607baa787727c112ef1c63a"
+    },
+    {
+      "id": "c320d0ce2410",
+      "slug": "openai-explains-how-chatgpt-builds-interactive-answers-c320d0ce",
+      "title": "OpenAI explains how ChatGPT builds interactive answers",
+      "dateNote": "December 18 · engineering report.",
+      "summary": "A response can include a diagram, an editable tool or a review control alongside streamed text.",
+      "body": "A response can include a diagram, an editable tool or a review control alongside streamed text.\n\nAndrew Chen and Ethan Kay describe a response format, server-side compiler, client runtime and native renderers. This engineering report explains the existing Intelligent UI system and gives examples of what it can render. It does not offer a controlled comparison of user outcomes.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Engineering report",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.37
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "69a5af6bcab7315b07fe3d54e18873a29992f77f61585544ce5846cf806813a9"
+    },
+    {
+      "id": "c1090288181b",
+      "slug": "taiwan-plans-checks-on-firms-named-in-us-chip-export-restrictions-c1090288",
+      "title": "Taiwan plans checks on firms named in US chip export restrictions",
+      "dateNote": "December 19 · feed 4:26 a.m. PST.",
+      "summary": "Taiwan’s economic affairs ministry says it will examine whether local export rules were breached.",
+      "body": "Taiwan’s economic affairs ministry says it will examine whether local export rules were breached.\n\nThe new US rule adds 47 entities across several jurisdictions. The Taiwanese inquiry follows that action and does not establish that the firms violated Taiwanese law. The reporting and rule spell out different stages of enforcement.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Original reporting",
+          "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html"
+        },
+        {
+          "label": "US rule",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+        },
+        {
+          "label": "Stockduty · eodhda80988a4c50e8da3c000b3da2d1e1a02",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.52,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "industry",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.51,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "AI chip export enforcement.",
+        "companies": [
+          "industry"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "818e538e653f4215eaa790eaf597ad88ba46edecc658969070e06ba25575d1a4"
+    },
+    {
+      "id": "b45912903934",
+      "slug": "meta-releases-muse-glimmer-1-5-for-local-deployment-b4591290",
+      "title": "Meta releases Muse Glimmer 1.5 for local deployment",
+      "dateNote": "December 18 · release date.",
+      "summary": "The 30B multimodal model ships with full-precision and quantized weights under Apache 2.0.",
+      "body": "The 30B multimodal model ships with full-precision and quantized weights under Apache 2.0.\n\nMeta released local inference software and checkpoints for existing Macs and GPUs. It reports that a 4-bit configuration can fit one million tokens of context on a system with 32 GB of RAM. Its memory table excludes runtime buffers, and the speed and quality claims come from Meta’s tests.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Meta announcement",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        },
+        {
+          "label": "Model card",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "label": "Inference project",
+          "url": "https://github.com/meta-models/muse-inference"
+        }
+      ],
+      "classification": {
+        "company": "meta",
+        "topic": "language-models",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.49
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "meta"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "8d6d6be01166f6cba873953b024643ad8229fbf199a5208287db97c09230213c"
+    },
+    {
+      "id": "a7ea14ea4008",
+      "slug": "show-hn-chonk-cpp-caches-model-experts-in-gpu-memory-a7ea14ea",
+      "title": "Show HN: chonk.cpp caches model experts in GPU memory",
+      "dateNote": "December 18 · 11:57:18 a.m. PST.",
+      "summary": "A community llama.cpp extension aims to run large sparse models on a single GPU.",
+      "body": "A community llama.cpp extension aims to run large sparse models on a single GPU.\n\nThe MIT-licensed project caches frequently used experts and overlaps transfers with inference. Its author reports 107.9 tokens per second on an RTX 3090 for one Mistral 5 Nano setup. This is an author-reported result. HN item 50956530 showed 383 points and 110 comments around 8:57 a.m. PST on December 19.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Project and benchmark notes",
+          "url": "https://github.com/V3sr/chonk.cpp"
+        },
+        {
+          "label": "Show HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50956530"
+        },
+        {
+          "label": "HN item metadata",
+          "url": "https://hacker-news.firebaseio.com/v0/item/50956530.json"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.92,
+          "topic": 0.92
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "dd75b84d3a777f11eb649c5404ecca32f97b54ae6faa23c64cd639dafe6d8e3f"
+    },
+    {
+      "id": "96ba28beb98b",
+      "slug": "openai-measures-what-researchers-remember-about-codex-decisions-96ba28be",
+      "title": "OpenAI measures what researchers remember about Codex decisions",
+      "dateNote": "December 18 · report date.",
+      "summary": "Researchers correctly recalled 51% of decisions they rated most important, versus 33% by chance.",
+      "body": "Researchers correctly recalled 51% of decisions they rated most important, versus 33% by chance.\n\nOpenAI analyzed internal Codex sessions and separately quizzed its researchers on recent sessions. It reports a sixteenfold rise in agent design decisions from April to November alongside an eightfold rise in traffic, excluding bulk workflows. The recall result comes from an internal multiple-choice study. It is not a general measure of how well people supervise agents.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI technical report",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.27
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "a58725977f81a8da87cb8dbeedbfd63ce66ba0c7af3ea7205afa3185d8bce541"
+    },
+    {
+      "id": "929ce2835bb4",
+      "slug": "autocv-bench-tests-agents-as-computer-vision-engineers-929ce283",
+      "title": "AutoCV-Bench tests agents as computer vision engineers",
+      "dateNote": "December 17 · first submission · catch-up.",
+      "summary": "The benchmark compares an agent building a system alone with a model guiding a fixed coding agent.",
+      "body": "The benchmark compares an agent building a system alone with a model guiding a fixed coding agent.\n\nHanoona Rasheed and colleagues test 46 application-level tasks across six domains, with human references and a compute budget. Which model led changed with the assigned role. The authors report lower token use in their delegated setup. The result applies to their benchmark, models and harness.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.29408"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.29408"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "image-and-vision",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.75
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "c878889ec6591cb51c3c9cd0c4ac99079de47309f55889c443ca33a123300278"
+    },
+    {
+      "id": "8bbaeb63610a",
+      "slug": "anthropic-plans-limits-on-pretraining-research-in-its-next-opus-8bbaeb63",
+      "title": "Anthropic plans limits on pretraining research in its next Opus",
+      "dateNote": "December 18 · policy announcement.",
+      "summary": "Anthropic says its next Opus will block assistance with language-model pretraining research.",
+      "body": "Anthropic says its next Opus will block assistance with language-model pretraining research.\n\nThe company frames this as part of a policy to slow the growth of public models’ AI research capabilities. It says ordinary coding and work on other kinds of models are outside the target, while some adjacent tasks may be flagged. This is a policy announcement for a future model.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic policy announcement",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.7
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "ccd9a77673632b443a0d4409409ad3da9a1461cee298635e42ba28aabc2959fb"
+    },
+    {
+      "id": "843ed3201411",
+      "slug": "claude-can-send-and-retrieve-files-through-connectors-843ed320",
+      "title": "Claude can send and retrieve files through connectors",
+      "dateNote": "December 18 · date only.",
+      "summary": "A supported connector can take a generated file or return a file for Claude to use.",
+      "body": "A supported connector can take a generated file or return a file for Claude to use.\n\nClaude asks before sending the first file to each app. Pro, Max and Ultra have access, Free is rolling out in chats, and Team and Enterprise owners must enable it. Claude Code on the web is excluded. Connector developers must add file support.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/files-now-work-with-connectors"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.92
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "c1a2e4664818723d01c34179afdf11d612d30fbc2c96203c57a3dc09b4f7e9c9"
+    },
+    {
+      "id": "79f7e7e683f7",
+      "slug": "claude-code-returns-earlier-turns-in-headless-json-79f7e7e6",
+      "title": "Claude Code returns earlier turns in headless JSON",
+      "dateNote": "December 18 · 12:34 p.m. PST.",
+      "summary": "Headless scripts can retain earlier answers when background work starts another turn.",
+      "body": "Headless scripts can retain earlier answers when background work starts another turn.\n\nIn 2.1.353, the JSON output includes earlier_results for this case. The release also adds inline image thumbnails in supported terminals and a diagnostic for organizational Chrome policy. A separate Linux Agent Proxy beta lets eligible Team and Enterprise self-hosted runners call internal services without handing their credentials to the session. Some request and session data still reaches Anthropic.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Stable GitHub release",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+        },
+        {
+          "label": "Claude Code changelog",
+          "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+          "label": "Self-hosted Agent Proxy beta",
+          "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.72
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "574d96b97df7d8b5781886927819f4e14f541588338fba366646338a98cc89f4"
+    },
+    {
+      "id": "785f1ce5cbd3",
+      "slug": "worldatlas-tests-whether-generated-worlds-stay-consistent-785f1ce5",
+      "title": "WorldAtlas tests whether generated worlds stay consistent",
+      "dateNote": "December 17 · first submission · catch-up.",
+      "summary": "One benchmark compares video, 3D and interactive generators on persistence, control and plausibility.",
+      "body": "One benchmark compares video, 3D and interactive generators on persistence, control and plausibility.\n\nJuanxi Tian and colleagues introduce 5,000 core image-conditioned world tasks and a shared output protocol. The benchmark records unsupported controls and adds revisit tests for memory. Because outputs are evaluated as videos, the comparison does not capture every capability of an editable 3D world.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.29238"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.29238"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.46
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "242574ac79a25c0c218e5f340ab3fa25c5682bb0e5b2eec243d54354869314cd"
+    },
+    {
+      "id": "2a07eb5c195e",
+      "slug": "hugging-face-tests-a-qwen4-adapter-trained-in-a-coding-harness-2a07eb5c",
+      "title": "Hugging Face tests a Qwen4 adapter trained in a coding harness",
+      "dateNote": "December 18 · report date.",
+      "summary": "The adapter matched the base model’s high-effort solve rate in the reported test while reducing tokens in one comparison.",
+      "body": "The adapter matched the base model’s high-effort solve rate in the reported test while reducing tokens in one comparison.\n\nThe team reports 69.3% on SWE-bench Pro Hard for both at high reasoning effort, averaged over three attempts. The 21% token reduction compares the high-effort adapter to the low-effort base on tasks all compared variants solved. Those are distinct comparisons. Adapter weights and a merged checkpoint are available.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-19"
+      ],
+      "sources": [
+        {
+          "label": "Hugging Face technical report",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+        },
+        {
+          "label": "Model card and results",
+          "url": "https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted#results"
+        }
+      ],
+      "classification": {
+        "company": "other-labs",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.93,
+          "topic": 0.46
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-19",
+      "sourceTextHash": "b5f9375019d51360fd05a708c7be9cd3d98dc6bcd6a71a25dc812c15e4756c13"
+    },
+    {
       "id": "ecf427e7d7d3",
       "slug": "google-s-model-specializer-checks-the-data-before-tuning-ecf427e7",
       "title": "Google’s Model Specializer checks the data before tuning",
@@ -9467,6 +10006,26 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-19",
+      "storyIds": [
+        "79f7e7e683f7",
+        "843ed3201411",
+        "96ba28beb98b",
+        "b45912903934",
+        "c320d0ce2410",
+        "2a07eb5c195e",
+        "ee7802bcdffe",
+        "cafd3159c37d",
+        "8bbaeb63610a",
+        "929ce2835bb4",
+        "785f1ce5cbd3",
+        "c1090288181b",
+        "e92da298eff9",
+        "a7ea14ea4008"
+      ],
+      "sourceRevision": "b398ac4a9ac5216d5a014d5231a41eadf0aea6b0"
+    },
     {
       "date": "2026-12-18",
       "storyIds": [
