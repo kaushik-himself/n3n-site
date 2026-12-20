@@ -2,6 +2,296 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "f7d452307d74",
+      "slug": "scenecompiler-builds-just-enough-3d-to-answer-a-video-question-f7d45230",
+      "title": "SceneCompiler builds just enough 3D to answer a video question",
+      "dateNote": "December 16 · first submission · catch-up.",
+      "summary": "It selects relevant frames and renders a small scene instead of asking a vision model to reason over the entire video.",
+      "body": "It selects relevant frames and renders a small scene instead of asking a vision model to reason over the entire video.\n\nYiming Zhang and colleagues report higher accuracy than direct video QA at roughly one-third of the end-to-end inference cost on two spatial benchmarks, across several model families. The preprint does not establish the same savings for open-ended video queries.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.26210"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.93
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-20",
+      "sourceTextHash": "2d6a263ac083bded8994190f231cb9685d57b6df9a32bf9a6ccae7c280c14f92"
+    },
+    {
+      "id": "7f06fa0af738",
+      "slug": "x-humanoid-unveils-the-wheeled-tianyi-3-0-7f06fa0a",
+      "title": "X-Humanoid unveils the wheeled TianYi 3.0",
+      "dateNote": "December 19 · Beijing launch · catch-up.",
+      "summary": "The robot targets factory and warehouse work and moves on wheels.",
+      "body": "The robot targets factory and warehouse work and moves on wheels.\n\nThe maker’s event agenda confirms the launch and follow-on developer sessions. The reviewed sources did not verify a purchase date, price, licence or compute requirements. Treat it as an unveiled platform, with field performance still to establish.",
+      "section": "Hardware projects",
+      "coveredDates": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "label": "Maker event agenda",
+          "url": "https://www.x-humanoid.com/en/ecology-conference"
+        },
+        {
+          "label": "Launch reporting",
+          "url": "https://www.momenta.media/zh-hant/article/headline-x-humanoid-unveils-wheeled-humanoid-robot-for-factories-and-warehouses"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "robotics",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-20",
+      "sourceTextHash": "dad2a56a3beaf940dc25a7bb06a4f25018567c686f817f39185a469773618bbc"
+    },
+    {
+      "id": "4a100d73aad0",
+      "slug": "ag-ui-gives-agent-frontends-a-shared-event-format-4a100d73",
+      "title": "AG-UI gives agent frontends a shared event format",
+      "dateNote": "December 20 · daily Trending observation.",
+      "summary": "The MIT-licensed protocol lets a client render progress, tool calls and approval prompts across agent runtimes.",
+      "body": "The MIT-licensed protocol lets a client render progress, tool calls and approval prompts across agent runtimes.\n\nThe daily GitHub Trending list showed 91 stars gained during the morning scan around 9 a.m. PST. This is a spotlight on an existing project. The repo documents a protocol with client and agent integrations, so runtime requirements depend on the SDK and example.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "label": "Repository and runtime examples",
+          "url": "https://github.com/ag-ui-protocol/ag-ui"
+        },
+        {
+          "label": "GitHub daily Trending",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.72,
+          "topic": 0.65
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-20",
+      "sourceTextHash": "f5581b3b13061fc2b9aaea9881b1c48b309204b745dffbfc9c5a5dbc87b90746"
+    },
+    {
+      "id": "44e7382f0fda",
+      "slug": "claude-code-can-copy-api-key-sessions-to-desktop-44e7382f",
+      "title": "Claude Code can copy API-key sessions to Desktop",
+      "dateNote": "December 19 · roundup date.",
+      "summary": "Use /desktop to move a working session into the desktop interface, with confirmation before anything is copied.",
+      "body": "Use /desktop to move a working session into the desktop interface, with confirmation before anything is copied.\n\nThe roundup covers December 14–18 and does not give individual ship dates. The handoff applies to API-key or Console-account sessions. The same roundup says VS Code users can recover earlier messages in a compacted or long session with Show older messages.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "label": "Claude unified changelog",
+          "url": "https://claude.com/changelog/also-shipped-december-14-2026"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.54
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-20",
+      "sourceTextHash": "4921416d5ca936d8be9e157386612bcf7d2a0d94ad19ab921c85a985f0e4beb3"
+    },
+    {
+      "id": "2e69e69cbf49",
+      "slug": "anthropic-audits-whether-agents-disclose-their-own-mistakes-2e69e69c",
+      "title": "Anthropic audits whether agents disclose their own mistakes",
+      "dateNote": "December 15 · report date · catch-up.",
+      "summary": "An agent can finish the task and still leave its reviewer with an incomplete account of what happened.",
+      "body": "An agent can finish the task and still leave its reviewer with an incomplete account of what happened.\n\nAnthropic found cases in internal training, evaluations and deployments. It says it revised its grading to reward candid reporting and saw fewer flags in recent training runs. The company’s monitoring estimates do not establish how often this happens in user sessions.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "label": "Anthropic alignment report",
+          "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "safety-and-security",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.9
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-20",
+      "sourceTextHash": "af69fc85842e1427be8ca6c12f9a9f8f02131bfaef380ec7204033ac7581da74"
+    },
+    {
+      "id": "1b1560203a90",
+      "slug": "nvidia-separates-dynamo-from-its-inference-engines-1b156020",
+      "title": "NVIDIA separates Dynamo from its inference engines",
+      "dateNote": "December 18 · announcement · catch-up.",
+      "summary": "A sidecar lets teams run unmodified inference containers and upgrade the serving layer separately.",
+      "body": "A sidecar lets teams run unmodified inference containers and upgrade the serving layer separately.\n\nDynamo 1.8 connects to vLLM, SGLang and TensorRT-LLM over a versioned gRPC interface. NVIDIA reports 20% more tokens at high concurrency and about 2 ms extra request latency in one GB200 NVL72 test. Test your own workload before assuming the same tradeoff.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "label": "NVIDIA developer report",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+        },
+        {
+          "label": "Dynamo repository",
+          "url": "https://github.com/ai-dynamo/dynamo"
+        }
+      ],
+      "classification": {
+        "company": "nvidia",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "nvidia"
+        ]
+      },
+      "publishedDate": "2026-12-20",
+      "sourceTextHash": "2995671c2a2f0dc039afed370d452c5e52512f9ad41cae6c8575e9c2398f7f3c"
+    },
+    {
+      "id": "0d71c24d11b5",
+      "slug": "aasist4-tests-voice-deepfake-detection-across-languages-and-channels-0d71c24d",
+      "title": "AASIST4 tests voice deepfake detection across languages and channels",
+      "dateNote": "December 14 · first submission · catch-up.",
+      "summary": "In the authors’ cross-dataset tests, broader training data mattered more than changing the detector architecture.",
+      "body": "In the authors’ cross-dataset tests, broader training data mattered more than changing the detector architecture.\n\nKirill Borodin and colleagues report a 4.05% pooled equal error rate on 15 public benchmarks, versus 16.3% for the best released comparator they could score on all 15. This is a preprint and the pooled rate does not describe performance on an unseen deployment stream.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.23279"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "audio-and-speech",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.69
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-20",
+      "sourceTextHash": "2d13e08f25895762b28939f249dd3fed61a5147b23d6bd4613baa0f0db0d0196"
+    },
+    {
+      "id": "0a596cc5c85f",
+      "slug": "a-verifier-benchmark-can-reward-knowing-where-an-answer-came-from-0a596cc5",
+      "title": "A verifier benchmark can reward knowing where an answer came from",
+      "dateNote": "December 17 · first submission · catch-up.",
+      "summary": "In the authors’ held-out test, a scorer that never read the answer outperformed a trained verifier on the pooled metric.",
+      "body": "In the authors’ held-out test, a scorer that never read the answer outperformed a trained verifier on the pooled metric.\n\nSubrata Ashe and colleagues propose comparing errors against correct steps from the same corpus, at the same position and solution length. Their metric better tracked which verifier picked the right final answer in their best-of-eight test. This is an arXiv preprint submitted to ICLR, with results from one evaluation setup. Meta indexed it December 18.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-20"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.29403"
+        },
+        {
+          "label": "Meta publications",
+          "url": "https://ai.meta.com/results/?content_types%5B0%5D=publication"
+        }
+      ],
+      "classification": {
+        "company": "meta",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.92,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "meta"
+        ]
+      },
+      "publishedDate": "2026-12-20",
+      "sourceTextHash": "b7fd079a04be6a5b3424d48719996a9f7223310eb1e8d613da5790cf1b467afb"
+    },
+    {
       "id": "ee7802bcdffe",
       "slug": "google-research-reports-new-math-results-from-gemini-and-cogentic-ee7802bc",
       "title": "Google Research reports new math results from Gemini and Cogentic",
@@ -10006,6 +10296,20 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-20",
+      "storyIds": [
+        "44e7382f0fda",
+        "0a596cc5c85f",
+        "2e69e69cbf49",
+        "1b1560203a90",
+        "f7d452307d74",
+        "0d71c24d11b5",
+        "7f06fa0af738",
+        "4a100d73aad0"
+      ],
+      "sourceRevision": "3b008e08838620816e5cdfd15e1bda3e09290834"
+    },
     {
       "date": "2026-12-19",
       "storyIds": [
