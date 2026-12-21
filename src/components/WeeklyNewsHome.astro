@@ -5,6 +5,7 @@ import {
   topStoriesForWeek,
   storyPath,
   weekLabel,
+  weekCoverageNote,
   companies,
   newsTypes,
   sectionStories,
@@ -40,6 +41,7 @@ const schema = {
   <header class="news-landing-heading">
     <h1>Weekly AI News</h1>
     {week && <p>{weekLabel(week)}</p>}
+    {week && weekCoverageNote(week) && <p>{weekCoverageNote(week)}</p>}
   </header>
   {picks.length > 0 && (
     <section class="news-brief" aria-labelledby="top-news-title">

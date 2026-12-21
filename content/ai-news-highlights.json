@@ -32,5 +32,22 @@
       "shortTitle": "Claude Code trial finds 14% more project starts",
       "reason": "The randomized trial found more empirical projects started, with no rise in papers posted or submitted over six months."
     }
+  ],
+  "2026-week-51": [
+    {
+      "id": "05af3e46e842",
+      "shortTitle": "GPT-Live-1.2 talks while watching live video",
+      "reason": "The full-duplex video release lets the model continue a conversation while it sees shared video."
+    },
+    {
+      "id": "0b95819b4122",
+      "shortTitle": "Anthropic measures what larger agent teams improve",
+      "reason": "Anthropic’s experiments separate time to reach a target from the result a smaller team can eventually reach."
+    },
+    {
+      "id": "433ffcbc1228",
+      "shortTitle": "FrontierCutBench tests editable video projects",
+      "reason": "The preprint tests the full editing workflow and identifies concrete failures in cut timing and narrative coverage."
+    }
   ]
 }

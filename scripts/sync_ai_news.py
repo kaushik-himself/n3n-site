@@ -16,6 +16,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import sys
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -168,6 +169,14 @@ def fetch_edition(date, revision):
     return date, base64.b64decode(data['content']).decode()
 
 
+def available_edition_dates(dates, revision):
+    tree = gh(f'repos/{REPOSITORY}/git/trees/{revision}?recursive=1')
+    if tree.get('truncated') or not isinstance(tree.get('tree'), list):
+        raise ValueError('Cannot verify the complete archive tree; snapshot unchanged')
+    paths = {entry['path'] for entry in tree['tree'] if entry['type'] == 'blob'}
+    return [date for date in dates if f'editions/{date}.md' in paths]
+
+
 def classify(item, key):
     payload = {'model': 'jev-latest', 'state': {k: item[k] for k in ('title', 'summary', 'body', 'sources')},
                'questions': {
@@ -293,6 +302,8 @@ def main():
     parser.add_argument('--date', help='Import one complete daily edition, without creating a weekly edition')
     parser.add_argument('--since', help='Monday YYYY-MM-DD; default previous complete week')
     parser.add_argument('--until', help='Exclusive Monday YYYY-MM-DD')
+    parser.add_argument('--allow-missing-editions', action='store_true',
+                        help='Publish weekly editions with verified archive gaps and disclose missing dates')
     parser.add_argument('--review-file', type=Path, help='Explicit editorial resolutions keyed by story ID, with company, topic and reason')
     parser.add_argument('--editorial-file', type=Path, help='Reviewed, source-matched titles, summaries and article text')
     parser.add_argument('--require-editorial', action='store_true', help='Hold publication until every story has reviewed editorial text')
@@ -300,8 +311,8 @@ def main():
     args = parser.parse_args()
     today = dt.datetime.now(ZoneInfo('America/Los_Angeles')).date()
     if args.date:
-        if args.since or args.until:
-            parser.error('--date cannot be combined with --since or --until')
+        if args.since or args.until or args.allow_missing_editions:
+            parser.error('--date cannot be combined with weekly options')
         start = dt.date.fromisoformat(args.date)
         end = start + dt.timedelta(days=1)
         if start > today:
@@ -319,8 +330,12 @@ def main():
     repo = gh(f'repos/{REPOSITORY}')
     revision = gh(f'repos/{REPOSITORY}/commits/{repo["default_branch"]}')["sha"]
     dates = [(start + dt.timedelta(days=i)).isoformat() for i in range((end - start).days)]
+    available_dates = available_edition_dates(dates, revision) if args.allow_missing_editions else dates
+    available_set = set(available_dates)
+    if not available_dates:
+        raise ValueError('No archived editions in this window; snapshot unchanged')
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        editions = list(pool.map(lambda date: fetch_edition(date, revision), dates))
+        editions = list(pool.map(lambda date: fetch_edition(date, revision), available_dates))
     incoming = [story for date, text in sorted(editions) for story in parse_edition(text, date, args.include_stockduty_ai)]
     reviews = json.loads(args.review_file.read_text()) if args.review_file else {}
     if args.include_stockduty_ai:
@@ -400,19 +415,29 @@ def main():
         raise SystemExit(f'{len(errors)} classification errors, {len(unresolved)} uncertain stories. Review {report}; public snapshot unchanged. Successful classifications are cached.')
     stories = apply_editorial(stories, args.editorial_file or ROOT / 'content/ai-news-editorial.json', args.require_editorial)
     weeks = {w['slug']: w for w in current['weeks']}
-    # Daily publication never labels an incomplete week as a complete edition.
+    # Daily imports never write weekly records.
     day = end if args.date else start
     while day < end:
         iso = day.isocalendar()
         slug = f'{iso.year}-week-{iso.week:02}'
         week_end = day + dt.timedelta(days=6)
         week_dates = {(day + dt.timedelta(days=i)).isoformat() for i in range(7)}
-        ids = sorted(s['id'] for s in stories if week_dates.intersection(s['coveredDates']))
+        covered_dates = week_dates & available_set
+        if not covered_dates:
+            print(f'Skipping {slug}: no archived editions', file=sys.stderr)
+            day += dt.timedelta(days=7)
+            continue
+        missing_dates = sorted(week_dates - covered_dates)
+        ids = sorted(s['id'] for s in stories if covered_dates.intersection(s['coveredDates']))
         weeks[slug] = {'slug': slug, 'start': day.isoformat(), 'end': week_end.isoformat(),
                        'storyIds': ids, 'publishedDate': weeks.get(slug, {}).get('publishedDate', today.isoformat())}
+        if missing_dates:
+            weeks[slug]['missingDates'] = missing_dates
         day += dt.timedelta(days=7)
     days = {day['date']: day for day in current.get('days', [])}
-    for date in dates:
+    for date in available_dates:
+        if not args.date and date in days:
+            continue
         order = list(dict.fromkeys(s['id'] for s in incoming if date in s['coveredDates']))
         order += [id for id in discovery_by_date[date] if id not in order]
         days[date] = {'date': date, 'storyIds': order, 'sourceRevision': revision}
@@ -427,7 +452,8 @@ def main():
         temporary.replace(DEST)
     print(json.dumps({'stories': len(stories), 'weeks': len(weeks), 'newClassifications': len(pending),
                       'model': sorted({s['classification']['model'] for s in stories}), 'tokens': tokens,
-                      'sourceRevision': revision, 'snapshot': str(DEST)}))
+                      'sourceRevision': revision, 'missingDates': sorted(set(dates) - available_set),
+                      'snapshot': str(DEST)}))
 
 
 if __name__ == '__main__':

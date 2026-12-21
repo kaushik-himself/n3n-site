@@ -16,6 +16,7 @@ import {
   storyPath,
   date,
   weekLabel,
+  weekCoverageNote,
   monthGroups,
   monthLabel,
   groupStoriesByMonth,
@@ -237,6 +238,7 @@ const itemList = {
         <>
           <header class="news-hero">
             <h1>{heading}</h1>
+            {kind === "week" && week && weekCoverageNote(week) && <p>{weekCoverageNote(week)}</p>}
           </header>
           <NewsCollectionToolbar
             kind={kind}

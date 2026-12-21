@@ -140,16 +140,24 @@ class NewsTests(unittest.TestCase):
         self.assertEqual(result['discovery'],'Stockduty and official sources')
         self.assertEqual(result['sources'][-1]['url'],'https://stockduty.xyz/')
 
-    def run_import(self, root, classifier, edition_fetch=None, daily=None):
+    def run_import(self, root, classifier, edition_fetch=None, daily=None, missing_date=None):
         today = dt.date.today()
         end = today - dt.timedelta(days=today.weekday())
         start = end - dt.timedelta(days=7)
+        if missing_date == 'Tuesday':
+            missing_date = (start + dt.timedelta(days=1)).isoformat()
         def github(path):
+            if '/git/trees/' in path:
+                return {'truncated': False, 'tree': [
+                    {'type':'blob', 'path':f'editions/{day}.md'}
+                    for i in range(7)
+                    if (day := (start + dt.timedelta(days=i)).isoformat()) != missing_date
+                ]}
             return {'default_branch':'main'} if path.endswith(news.REPOSITORY) else {'sha':'frozen-revision'}
         with patch.object(news,'ROOT',root), patch.object(news,'DEST',root/'content/ai-news.json'), \
              patch.object(news,'gh',side_effect=github), patch.object(news,'classify',side_effect=classifier), \
              patch.object(news,'fetch_edition',side_effect=edition_fetch or (lambda date,revision:(date,PUBLIC))), \
-             patch.dict('os.environ',{'JEV_API_KEY':'test-only'}), patch('sys.argv',['sync','--date',daily] if daily else ['sync','--since',str(start),'--until',str(end)]), \
+             patch.dict('os.environ',{'JEV_API_KEY':'test-only'}), patch('sys.argv',['sync','--date',daily] if daily else ['sync','--since',str(start),'--until',str(end)] + (['--allow-missing-editions'] if missing_date else [])), \
              patch('sys.stdout',new_callable=io.StringIO):
             news.main()
 
@@ -215,6 +223,21 @@ class NewsTests(unittest.TestCase):
             with self.assertRaises(OSError):
                 self.run_import(root,lambda *a:None,lambda *a:(_ for _ in ()).throw(OSError('missing edition')))
             self.assertEqual((root/'content/ai-news.json').read_text(),original)
+
+    def test_weekly_override_records_gaps_without_creating_missing_daily_page(self):
+        def classify(*args):
+            return {'company':'openai','topic':'coding-agents','model':'jev-test',
+                    'confidence':{'company':1,'topic':1}}, {}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.run_import(root, classify, missing_date='Tuesday')
+            snapshot = json.loads((root/'content/ai-news.json').read_text())
+            week = snapshot['weeks'][0]
+            tuesday = (dt.date.fromisoformat(week['start']) + dt.timedelta(days=1)).isoformat()
+            self.assertEqual(week['missingDates'], [tuesday])
+            self.assertEqual(len(snapshot['days']), 6)
+            self.assertNotIn(tuesday, [day['date'] for day in snapshot['days']])
+            self.assertTrue(week['storyIds'])
 
     def test_low_confidence_does_not_publish_but_preserves_successful_calls(self):
         def classify(*args):

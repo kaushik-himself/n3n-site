@@ -12,7 +12,7 @@ Lessons worth keeping. Add to it; remove what stops being true.
 
 ## AI news importer
 
-- **Missing editions fail safe.** The importer stops before replacing `content/ai-news.json`; fix the input, don't hand-edit the snapshot.
+- **Weekly archive gaps.** With `--allow-missing-editions`, the importer publishes available editions and records verified missing dates on the weekly page. A failed fetch or an incomplete Git tree still stops the import.
 - **Never approve uncertain labels in bulk.** Check each one against the source and write the reason in `ai-news-label-reviews.json`.
 - **Reimporting can drift grouping.** An edited headline naming an integration partner once moved a story's company; reviewed membership is now preserved.
 - **Dates:** cards use coverage dates; "Today" uses the Pacific calendar date and becomes "Latest daily news" when stale. Don't present catch-up coverage as announced today.
