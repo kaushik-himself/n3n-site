@@ -1696,5 +1696,77 @@
     "title": "AG-UI gives agent frontends a shared event format",
     "summary": "The MIT-licensed protocol lets a client render progress, tool calls and approval prompts across agent runtimes.",
     "body": "The MIT-licensed protocol lets a client render progress, tool calls and approval prompts across agent runtimes.\n\nThe daily GitHub Trending list showed 91 stars gained during the morning scan around 9 a.m. PST. This is a spotlight on an existing project. The repo documents a protocol with client and agent integrations, so runtime requirements depend on the SDK and example."
+  },
+  "fe0b08f67342": {
+    "sourceTextHash": "30a7bedd036382e26132486a2d0f49ba673492ca2517912bba24d5101d9eb747",
+    "title": "Grok Build adds cloud testing for iOS and Android",
+    "summary": "Cloud agents can test iOS on macOS VMs and run Android emulators inside Linux VMs.",
+    "body": "Cloud agents can test iOS on macOS VMs and run Android emulators inside Linux VMs.\n\nGrok Build, formerly Cursor, says its macOS beta ships with Xcode and the iOS Simulator. Its Linux agents gain nested virtualization for Android emulators. A team can review screenshots or recordings from an emulator run alongside a pull request. Simulator tests do not stand in for a physical-device test."
+  },
+  "f10fc304b383": {
+    "sourceTextHash": "763eae4f957cf174364b66d1691b4ec497955f8294aa6893c7a2164711f30386",
+    "title": "Codex alpha restores sessions and handles provider defaults",
+    "summary": "Unarchived sessions reappear in Command Center even without an active search.",
+    "body": "Unarchived sessions reappear in Command Center even without an active search.\n\nThe .16 prerelease comparison also includes a fix for new terminal chats that inherit a model the selected provider does not offer: the chat can fall back to that provider’s default. These are verified changes in the alpha comparison. General availability was not established."
+  },
+  "ffe53d124472": {
+    "sourceTextHash": "f8a30ea38fb514eea0ffc423d55bd426f2d08b459e612bc193e67bbf48eaa05d",
+    "title": "Claude’s MCP connector passes images to the model",
+    "summary": "A remote tool can return the image itself to Claude in a Messages API request.",
+    "body": "A remote tool can return the image itself to Claude in a Messages API request.\n\nThe change applies to Anthropic’s remote MCP connector in beta. It matters for tools that return charts and screenshots: the model can inspect the result directly instead of receiving a text placeholder. This is separate from the Claude app’s connector file transfers."
+  },
+  "380ff5d26c4a": {
+    "sourceTextHash": "a2d6b86b615356fd746ecbb50c2dad59ebbd50eda5cd5469c930ac2931668332",
+    "title": "INTELLECT-4 tests a model and harness trained together",
+    "summary": "With the same weights, Prime Intellect reports that its native harness improved the tradeoff between pass rate and cost.",
+    "body": "With the same weights, Prime Intellect reports that its native harness improved the tradeoff between pass rate and cost.\n\nThe Prime Intellect team trained its 284B-parameter mixture-of-experts model to work in a persistent Python kernel, compact context and delegate subtasks. It released MIT-licensed weights and the accompanying software stack. The paired harness comparison is useful because the weights stay fixed; the results still come from the developer’s benchmark suite. Hosted access is available, while the full checkpoints target server-scale deployment."
+  },
+  "04276bf6a3b1": {
+    "sourceTextHash": "d1f29eb3968c71b58fba0a77d45e8f80c50b57740a98ab351b16d5f6724ba382",
+    "title": "OpenAI Voyager gives selected partners access to GPT-Ada",
+    "summary": "GPT-Ada is the program’s first model, with access scoped to partner use cases via Codex, API or partner platforms.",
+    "body": "GPT-Ada is the program’s first model, with access scoped to partner use cases via Codex, API or partner platforms.\n\nOpenAI’s demonstrations include editable 3D scenes and software engineering. The company also links two physics preprints: De Luca, Silverstein and Torroba’s A Frontier de Sitter model in M theory (arXiv submission December 18), and Nathaniel Craig’s Hamiltonian Formulation of Chiral Lattice Gauge Theories (public PDF linked December 21). The papers document specific collaborations. They do not establish a general research success rate. Voyager is a limited partner program."
+  },
+  "791bf1db25fd": {
+    "sourceTextHash": "55ffe257e80f98d874632a9f5b98feb8e14d54825a5ee25bf7cfef4607414251",
+    "title": "vHarness verifies what happens when an agent is interrupted",
+    "summary": "A small verified kernel governs which pending actions may still run when a user cancels or changes a session.",
+    "body": "A small verified kernel governs which pending actions may still run when a user cancels or changes a session.\n\nHengbin Zhang and colleagues integrated the design into Pi and DeepSeek Harness. They report blocking all 63 evaluated failure scenarios while passing the upstream tests. The proof covers a stated model of host interactions, so it does not establish correctness for arbitrary plugins or every deployment. This is an arXiv preprint."
+  },
+  "4f82087022f4": {
+    "sourceTextHash": "35e37b3d2185ce813f1ca27e5063bda10e5702c1a59cb0556f56eeaf27728dbb",
+    "title": "Delta3R reconstructs video scenes with a fixed-size memory",
+    "summary": "The model updates memory once per frame, so the state does not grow with video length.",
+    "body": "The model updates memory once per frame, so the state does not grow with video length.\n\nYang Liu and colleagues report about 40% lower peak memory for their attention module versus its token-wise counterpart. They compare reconstruction with other methods across 119 scenes in an extended benchmark. The module-level reduction is separate from end-to-end memory use. This is an arXiv preprint."
+  },
+  "48719346af05": {
+    "sourceTextHash": "a1ee278bf5334f7a5f143ed01e432f8fe5af065e7f22eb3a35e571ebffddb6f4",
+    "title": "VideoGym tests whether video models can combine rules they learned",
+    "summary": "In the authors’ tests, post-training improved familiar tasks, but scores fell near zero on new tasks and combinations of rules.",
+    "body": "In the authors’ tests, post-training improved familiar tasks, but scores fell near zero on new tasks and combinations of rules.\n\nHongji Chen and colleagues verify generated videos frame by frame at seven levels of generalization. The tested models struggled even when they had solved each rule separately. This preprint tests specific tasks and models; it does not establish a limit for all video generators."
+  },
+  "a5b414892232": {
+    "sourceTextHash": "acee186dbfaed92b241072dcfdd5516c2f2d645d111dd33754abeb70fa186f74",
+    "title": "US Senate passes a package of AI chip export controls",
+    "summary": "The package would put limits on advanced AI chip exports into law and add oversight of transfers.",
+    "body": "The package would put limits on advanced AI chip exports into law and add oversight of transfers.\n\nThe Senate passed the Export Controls Modernization Act package. It includes the AI Overwatch Act and Chip Security Act, among other provisions. Senate passage sends it to the House; it does not mean new restrictions are already in force."
+  },
+  "4d9d849d4b62": {
+    "sourceTextHash": "a8789d4071d0c92c40d5a8cca25c6b94f75fb56aa4071089603f7a42cca8aa07",
+    "title": "ECB drops planned sustainability condition for collateral",
+    "summary": "The Eurosystem will no longer pursue a proposed link between reporting compliance and collateral eligibility.",
+    "body": "The Eurosystem will no longer pursue a proposed link between reporting compliance and collateral eligibility.\n\nThe Governing Council took the decision November 27 and disclosed it December 18. The ECB cites the reduced number of eligible issuers covered by the amended reporting rules. This reverses a planned criterion, rather than admitting assets that had already been excluded under it."
+  },
+  "bc2cb2edb592": {
+    "sourceTextHash": "a76a35d796e0dfa85004150cf9c29cb1ec9caa6ff994ca56abe58a6c9639e9ef",
+    "title": "Anarlog records and transcribes meetings without a bot in the call",
+    "summary": "The app can store notes in a local database and run transcription on supported machines.",
+    "body": "The app can store notes in a local database and run transcription on supported machines.\n\nTrending displayed 791 stars gained today around 9:04 a.m. PST. This is an established-project spotlight. The core is MIT licensed and the enterprise directory has separate terms. Live on-device transcription needs supported Apple Silicon; Windows and Linux builds are beta. Whether summaries stay local depends on the model and sync settings."
+  },
+  "106ab30d252f": {
+    "sourceTextHash": "5ab329447b42bb9bdfa5c0c999258fdd12f97e5b5d57023975ee7d9f8e6e7e76",
+    "title": "Show HN: Noyce puts coding agents in separate Git worktrees",
+    "summary": "The desktop app lets you run Claude Code and Codex side by side and review their changes from one interface.",
+    "body": "The desktop app lets you run Claude Code and Codex side by side and review their changes from one interface.\n\nThe early Apache-2.0 project uses local agent CLIs and supports optional remote access. The project describes a local interface; vendor model requests still use the selected provider. HN item 50989640 had 7 points and 1 comment around 9:05 a.m. PST."
   }
 }

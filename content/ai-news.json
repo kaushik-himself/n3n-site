@@ -2,6 +2,467 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "ffe53d124472",
+      "slug": "claude-s-mcp-connector-passes-images-to-the-model-ffe53d12",
+      "title": "Claude’s MCP connector passes images to the model",
+      "dateNote": "December 18 · API beta · catch-up.",
+      "summary": "A remote tool can return the image itself to Claude in a Messages API request.",
+      "body": "A remote tool can return the image itself to Claude in a Messages API request.\n\nThe change applies to Anthropic’s remote MCP connector in beta. It matters for tools that return charts and screenshots: the model can inspect the result directly instead of receiving a text placeholder. This is separate from the Claude app’s connector file transfers.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api"
+        }
+      ],
+      "classification": {
+        "company": "anthropic",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.75
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "anthropic"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "f8a30ea38fb514eea0ffc423d55bd426f2d08b459e612bc193e67bbf48eaa05d"
+    },
+    {
+      "id": "fe0b08f67342",
+      "slug": "grok-build-adds-cloud-testing-for-ios-and-android-fe0b08f6",
+      "title": "Grok Build adds cloud testing for iOS and Android",
+      "dateNote": "December 17 · beta announcement · catch-up.",
+      "summary": "Cloud agents can test iOS on macOS VMs and run Android emulators inside Linux VMs.",
+      "body": "Cloud agents can test iOS on macOS VMs and run Android emulators inside Linux VMs.\n\nGrok Build, formerly Cursor, says its macOS beta ships with Xcode and the iOS Simulator. Its Linux agents gain nested virtualization for Android emulators. A team can review screenshots or recordings from an emulator run alongside a pull request. Simulator tests do not stand in for a physical-device test.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "Grok announcement",
+          "url": "https://grok.com/news/grok-build-adds-mac-vms"
+        }
+      ],
+      "classification": {
+        "company": "cursor",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.79,
+          "topic": 0.8
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "cursor"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "30a7bedd036382e26132486a2d0f49ba673492ca2517912bba24d5101d9eb747"
+    },
+    {
+      "id": "f10fc304b383",
+      "slug": "codex-alpha-restores-sessions-and-handles-provider-defaults-f10fc304",
+      "title": "Codex alpha restores sessions and handles provider defaults",
+      "dateNote": "December 21 · 2:23:41 a.m. PST · alpha.",
+      "summary": "Unarchived sessions reappear in Command Center even without an active search.",
+      "body": "Unarchived sessions reappear in Command Center even without an active search.\n\nThe .16 prerelease comparison also includes a fix for new terminal chats that inherit a model the selected provider does not offer: the chat can fall back to that provider’s default. These are verified changes in the alpha comparison. General availability was not established.",
+      "section": "Product updates",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "Codex alpha.16",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16"
+        },
+        {
+          "label": "Release comparison",
+          "url": "https://github.com/openai/codex/compare/rust-v0.180.0-alpha.11...rust-v0.180.0-alpha.16"
+        },
+        {
+          "label": "Session restoration change",
+          "url": "https://github.com/openai/codex/pull/69685"
+        },
+        {
+          "label": "Provider default change",
+          "url": "https://github.com/openai/codex/pull/69754"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "763eae4f957cf174364b66d1691b4ec497955f8294aa6893c7a2164711f30386"
+    },
+    {
+      "id": "bc2cb2edb592",
+      "slug": "anarlog-records-and-transcribes-meetings-without-a-bot-in-the-call-bc2cb2ed",
+      "title": "Anarlog records and transcribes meetings without a bot in the call",
+      "dateNote": "December 21 · daily Trending observation.",
+      "summary": "The app can store notes in a local database and run transcription on supported machines.",
+      "body": "The app can store notes in a local database and run transcription on supported machines.\n\nTrending displayed 791 stars gained today around 9:04 a.m. PST. This is an established-project spotlight. The core is MIT licensed and the enterprise directory has separate terms. Live on-device transcription needs supported Apple Silicon; Windows and Linux builds are beta. Whether summaries stay local depends on the model and sync settings.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "Repository and requirements",
+          "url": "https://github.com/fastrepl/anarlog"
+        },
+        {
+          "label": "License terms",
+          "url": "https://github.com/fastrepl/anarlog/blob/main/LICENSING.md"
+        },
+        {
+          "label": "Release history",
+          "url": "https://github.com/fastrepl/anarlog/releases"
+        },
+        {
+          "label": "GitHub daily Trending",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "audio-and-speech",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.75,
+          "topic": 0.91
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "a76a35d796e0dfa85004150cf9c29cb1ec9caa6ff994ca56abe58a6c9639e9ef"
+    },
+    {
+      "id": "a5b414892232",
+      "slug": "us-senate-passes-a-package-of-ai-chip-export-controls-a5b41489",
+      "title": "US Senate passes a package of AI chip export controls",
+      "dateNote": "December 20 · Senate passage · feed 10:46 a.m. PST.",
+      "summary": "The package would put limits on advanced AI chip exports into law and add oversight of transfers.",
+      "body": "The package would put limits on advanced AI chip exports into law and add oversight of transfers.\n\nThe Senate passed the Export Controls Modernization Act package. It includes the AI Overwatch Act and Chip Security Act, among other provisions. Senate passage sends it to the House; it does not mean new restrictions are already in force.",
+      "section": "Stockduty",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "Senate sponsor statement",
+          "url": "https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/"
+        },
+        {
+          "label": "Senate floor record",
+          "url": "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+        },
+        {
+          "label": "Stockduty · eodhd07043690672c572deb3199ea8cd2a0b2",
+          "url": "https://stockduty.xyz/"
+        }
+      ],
+      "discovery": "Stockduty",
+      "aiRelevance": {
+        "probability": 0.95,
+        "model": "jev-1.14.0"
+      },
+      "classification": {
+        "company": "industry",
+        "topic": "business-and-policy",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.92,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "AI chip export legislation.",
+        "companies": [
+          "industry"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "acee186dbfaed92b241072dcfdd5516c2f2d645d111dd33754abeb70fa186f74"
+    },
+    {
+      "id": "791bf1db25fd",
+      "slug": "vharness-verifies-what-happens-when-an-agent-is-interrupted-791bf1db",
+      "title": "vHarness verifies what happens when an agent is interrupted",
+      "dateNote": "December 13 · first submission · December 21 discovery.",
+      "summary": "A small verified kernel governs which pending actions may still run when a user cancels or changes a session.",
+      "body": "A small verified kernel governs which pending actions may still run when a user cancels or changes a session.\n\nHengbin Zhang and colleagues integrated the design into Pi and DeepSeek Harness. They report blocking all 63 evaluated failure scenarios while passing the upstream tests. The proof covers a stated model of host interactions, so it does not establish correctness for arbitrary plugins or every deployment. This is an arXiv preprint.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.20556"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.20556"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.9,
+          "topic": 0.35
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "55ffe257e80f98d874632a9f5b98feb8e14d54825a5ee25bf7cfef4607414251"
+    },
+    {
+      "id": "4f82087022f4",
+      "slug": "delta3r-reconstructs-video-scenes-with-a-fixed-size-memory-4f820870",
+      "title": "Delta3R reconstructs video scenes with a fixed-size memory",
+      "dateNote": "December 18 · first submission · December 21 discovery.",
+      "summary": "The model updates memory once per frame, so the state does not grow with video length.",
+      "body": "The model updates memory once per frame, so the state does not grow with video length.\n\nYang Liu and colleagues report about 40% lower peak memory for their attention module versus its token-wise counterpart. They compare reconstruction with other methods across 119 scenes in an extended benchmark. The module-level reduction is separate from end-to-end memory use. This is an arXiv preprint.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.31363"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.31363"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.96
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "35e37b3d2185ce813f1ca27e5063bda10e5702c1a59cb0556f56eeaf27728dbb"
+    },
+    {
+      "id": "48719346af05",
+      "slug": "videogym-tests-whether-video-models-can-combine-rules-they-learned-48719346",
+      "title": "VideoGym tests whether video models can combine rules they learned",
+      "dateNote": "December 12 · first submission · December 21 discovery.",
+      "summary": "In the authors’ tests, post-training improved familiar tasks, but scores fell near zero on new tasks and combinations of rules.",
+      "body": "In the authors’ tests, post-training improved familiar tasks, but scores fell near zero on new tasks and combinations of rules.\n\nHongji Chen and colleagues verify generated videos frame by frame at seven levels of generalization. The tested models struggled even when they had solved each rule separately. This preprint tests specific tasks and models; it does not establish a limit for all video generators.",
+      "section": "Papers",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.19990"
+        },
+        {
+          "label": "Hugging Face discussion",
+          "url": "https://huggingface.co/papers/2612.19990"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.74
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "a1ee278bf5334f7a5f143ed01e432f8fe5af065e7f22eb3a35e571ebffddb6f4"
+    },
+    {
+      "id": "380ff5d26c4a",
+      "slug": "intellect-4-tests-a-model-and-harness-trained-together-380ff5d2",
+      "title": "INTELLECT-4 tests a model and harness trained together",
+      "dateNote": "December 18 · launch and technical report · catch-up.",
+      "summary": "With the same weights, Prime Intellect reports that its native harness improved the tradeoff between pass rate and cost.",
+      "body": "With the same weights, Prime Intellect reports that its native harness improved the tradeoff between pass rate and cost.\n\nThe Prime Intellect team trained its 284B-parameter mixture-of-experts model to work in a persistent Python kernel, compact context and delegate subtasks. It released MIT-licensed weights and the accompanying software stack. The paired harness comparison is useful because the weights stay fixed; the results still come from the developer’s benchmark suite. Hosted access is available, while the full checkpoints target server-scale deployment.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "Prime Intellect technical report",
+          "url": "https://www.primeintellect.ai/papers/intellect-4.pdf"
+        },
+        {
+          "label": "Release announcement",
+          "url": "https://www.primeintellect.ai/blog/intellect-4"
+        },
+        {
+          "label": "Model card and weights",
+          "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+        }
+      ],
+      "classification": {
+        "company": "other-labs",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.43
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "a2d6b86b615356fd746ecbb50c2dad59ebbd50eda5cd5469c930ac2931668332"
+    },
+    {
+      "id": "106ab30d252f",
+      "slug": "show-hn-noyce-puts-coding-agents-in-separate-git-worktrees-106ab30d",
+      "title": "Show HN: Noyce puts coding agents in separate Git worktrees",
+      "dateNote": "December 21 · Show HN submission 4:26:22 a.m. PST.",
+      "summary": "The desktop app lets you run Claude Code and Codex side by side and review their changes from one interface.",
+      "body": "The desktop app lets you run Claude Code and Codex side by side and review their changes from one interface.\n\nThe early Apache-2.0 project uses local agent CLIs and supports optional remote access. The project describes a local interface; vendor model requests still use the selected provider. HN item 50989640 had 7 points and 1 comment around 9:05 a.m. PST.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "Noyce repository",
+          "url": "https://github.com/NoyceDev/noyce"
+        },
+        {
+          "label": "Show HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50989640"
+        },
+        {
+          "label": "HN item metadata",
+          "url": "https://hacker-news.firebaseio.com/v0/item/50989640.json"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.55,
+          "topic": 0.99
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "5ab329447b42bb9bdfa5c0c999258fdd12f97e5b5d57023975ee7d9f8e6e7e76"
+    },
+    {
+      "id": "04276bf6a3b1",
+      "slug": "openai-voyager-gives-selected-partners-access-to-gpt-ada-04276bf6",
+      "title": "OpenAI Voyager gives selected partners access to GPT-Ada",
+      "dateNote": "December 21 · 6:00 a.m. PST program announcement.",
+      "summary": "GPT-Ada is the program’s first model, with access scoped to partner use cases via Codex, API or partner platforms.",
+      "body": "GPT-Ada is the program’s first model, with access scoped to partner use cases via Codex, API or partner platforms.\n\nOpenAI’s demonstrations include editable 3D scenes and software engineering. The company also links two physics preprints: De Luca, Silverstein and Torroba’s A Frontier de Sitter model in M theory (arXiv submission December 18), and Nathaniel Craig’s Hamiltonian Formulation of Chiral Lattice Gauge Theories (public PDF linked December 21). The papers document specific collaborations. They do not establish a general research success rate. Voyager is a limited partner program.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2026-12-21"
+      ],
+      "sources": [
+        {
+          "label": "Voyager announcement",
+          "url": "https://openai.com/index/voyager/"
+        },
+        {
+          "label": "GPT-Ada system card",
+          "url": "https://deploymentsafety.openai.com/gpt-ada"
+        },
+        {
+          "label": "Physics research announcement",
+          "url": "https://openai.com/index/gpt-ada-physics/"
+        },
+        {
+          "label": "Cosmology preprint",
+          "url": "https://arxiv.org/abs/2612.30255"
+        },
+        {
+          "label": "Lattice gauge theory preprint",
+          "url": "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf"
+        },
+        {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50990681"
+        }
+      ],
+      "classification": {
+        "company": "openai",
+        "topic": "agents-and-automation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 1.0,
+          "topic": 0.38
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "openai"
+        ]
+      },
+      "publishedDate": "2026-12-21",
+      "sourceTextHash": "d1f29eb3968c71b58fba0a77d45e8f80c50b57740a98ab351b16d5f6724ba382"
+    },
+    {
       "id": "f7d452307d74",
       "slug": "scenecompiler-builds-just-enough-3d-to-answer-a-video-question-f7d45230",
       "title": "SceneCompiler builds just enough 3D to answer a video question",
@@ -10296,6 +10757,23 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-21",
+      "storyIds": [
+        "fe0b08f67342",
+        "f10fc304b383",
+        "ffe53d124472",
+        "380ff5d26c4a",
+        "04276bf6a3b1",
+        "791bf1db25fd",
+        "4f82087022f4",
+        "48719346af05",
+        "a5b414892232",
+        "bc2cb2edb592",
+        "106ab30d252f"
+      ],
+      "sourceRevision": "fc3c786e8df6ab822d47cf34e092fa06e1bd270d"
+    },
     {
       "date": "2026-12-20",
       "storyIds": [
