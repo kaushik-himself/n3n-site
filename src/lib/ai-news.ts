@@ -104,6 +104,17 @@ export const date = (value: string) =>
   });
 export const weekLabel = (week: (typeof weeks)[number]) =>
   `${date(week.start)} – ${date(week.end)}`;
+export const weekCoverageNote = (week: (typeof weeks)[number]) => {
+  const missing = (week as { missingDates?: string[] }).missingDates ?? [];
+  if (!missing.length) return "";
+  const dates = missing.map((value) => new Date(value + "T12:00:00Z").toLocaleDateString("en-US", {
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  }));
+  const labels = new Intl.ListFormat("en-US").format(dates);
+  return `Coverage: ${7 - missing.length} of 7 daily editions. Missing: ${labels}.`;
+};
 export const companyGroups = Object.entries(companies)
   .map(([slug, name]) => ({
     slug,

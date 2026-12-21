@@ -96,8 +96,10 @@ infisical run --env=dev --silent -- python3 /Users/neha/Neha/Devpod/n3n-site/scr
 
 Default: the preceding complete Monday–Sunday week in America/Los_Angeles.
 For backfill, pass `--since YYYY-MM-DD --until YYYY-MM-DD`, using Mondays and an
-exclusive end. All daily editions must be available at one pinned Git revision;
-missing editions fail before replacing the public snapshot. The website build
+exclusive end. Use `--allow-missing-editions` for weekly publication with verified
+archive gaps. The importer checks one pinned Git revision and records missing dates
+on the published week. Without the option, a missing edition stops the import.
+Failed fetches still stop publication. The website build
 uses `content/ai-news.json` and requires no private archive or classifier credentials.
 
 Jev (`jev-latest`, currently resolved in the snapshot) classifies the primary

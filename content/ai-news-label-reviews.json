@@ -227,5 +227,11 @@
         "url": "https://huggingface.co/papers/2612.15631"
       }
     ]
+  },
+  "c1090288181b": {
+    "company": "industry",
+    "topic": "business-and-policy",
+    "includeInAINews": true,
+    "reason": "The reporting and federal rule cover enforcement of export controls for advanced computing chips."
   }
 }
