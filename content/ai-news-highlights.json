@@ -49,5 +49,22 @@
       "shortTitle": "FrontierCutBench tests editable video projects",
       "reason": "The preprint tests the full editing workflow and identifies concrete failures in cut timing and narrative coverage."
     }
+  ],
+  "2026-week-52": [
+    {
+      "id": "a8990fe582ba",
+      "shortTitle": "Claude launches Opus 5.6 and Sonnet 5.6",
+      "reason": "Anthropic released two model updates and made Sonnet 5.6 the default on Claude Free."
+    },
+    {
+      "id": "fbbe85d7c869",
+      "shortTitle": "Intel previews D270 GPU with up to 480GB",
+      "reason": "Intel detailed the memory capacity and software support planned for its upcoming inference GPU."
+    },
+    {
+      "id": "11249763eb2f",
+      "shortTitle": "SIMON turns robot motion checks into skills",
+      "reason": "The preprint shows how a robot-learning system can reuse lessons from checked motions without updating model weights."
+    }
   ]
 }
