@@ -233,5 +233,13 @@
     "topic": "business-and-policy",
     "includeInAINews": true,
     "reason": "The reporting and federal rule cover enforcement of export controls for advanced computing chips."
+  },
+  "e263d9cec2ec": {
+    "includeInAINews": true,
+    "reason": "CNA court reporting and Quartz connect the scheduled Singapore case to the investigation of alleged diversion of advanced Nvidia chips. The item covers AI-hardware distribution enforcement, with the allegations and scheduled charges attributed to their sources."
+  },
+  "8d9431b25494": {
+    "includeInAINews": true,
+    "reason": "The December 24 Associated Press report leads with proposed restrictions on advanced chip exports and describes the effect on access to Nvidia AI technology. Include the reported intention as dated coverage of AI hardware policy."
   }
 }
