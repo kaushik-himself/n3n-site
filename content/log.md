@@ -1,5 +1,13 @@
 # Build log
 
+## 2026-12-12 · One repository can have many releases
+
+The importer previously risked treating a new release as a repeat of an older repository spotlight. Release-specific identities preserve both stories even when their citations share a repository URL.
+
+Proof: bc41235c4c2d
+
+Angles: [equip] Use the identity of the event as the deduplication key.
+
 ## 2026-12-09 · Daily news follows weekly highlights; filters stop occupying a screen
 Changed the landing order to top weekly picks → today’s dated daily stories → Explore. Imported 17 AI stories from the December 9 archived newsletter at pinned source revision 941e3c2; excluded 3 general market Stockduty items. The archive now has 104 stories. All 87 previous story records and the completed 82-story week remain unchanged. Added explicit daily membership/order and /ai-news/day/2026-12-09/; importing a day cannot create an incomplete weekly edition.
 The full filter form had measured 499px on a phone. Daily, weekly and archive filters now start as a closed 46px disclosure, with active-filter counts and state restoration. Repeated collection headers and mobile card summaries no longer push headlines down; the first story heading appears at 380px, 412px and 418px respectively at 390×700. The compact landing still fits all 3 top picks in the first fold and Explore within 3 screens.
