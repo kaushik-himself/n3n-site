@@ -92,7 +92,8 @@ def source_identity(url, title):
     path = p.path.rstrip('/')
     path = re.sub(r'(/abs/\d+\.\d+)v\d+$', r'\1', path)
     # Generic indexes are not story identities. Specific changelog entries are.
-    generic = path in ('', '/news', '/blog', '/changelog', '/research', '/papers') or 'release-notes' in path
+    generic = (path in ('', '/news', '/blog', '/research', '/papers')
+               or path.endswith('/changelog') or 'release-notes' in path)
     return p.netloc.lower().removeprefix('www.') + path + ('#' + title.lower() if generic else '')
 
 
