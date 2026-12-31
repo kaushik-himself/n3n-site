@@ -92,6 +92,25 @@ class NewsTests(unittest.TestCase):
         two = news.source_identity('https://example.com/changelog', 'Another change')
         self.assertNotEqual(one, two)
 
+    def test_nested_changelog_preserves_previous_release(self):
+        def edition(title, date, anchor):
+            text = (f"## Product updates\n1. **{title} — {date}.** "
+                    f"**Key insight:** Release fixes. "
+                    f"[Notes](https://claude.com/docs/cowork/changelog#{anchor}).")
+            return news.parse_edition(text, date)[0]
+
+        old = edition('Desktop draft recovery', '2026-12-30', 'v20-10192-0')
+        new = edition('Desktop browser and data fixes', '2026-12-31', 'v20-12914-0')
+        self.assertNotEqual(old['id'], new['id'])
+        merged = news.merge_stories([old], [new])
+        self.assertEqual(len(merged), 2)
+        self.assertEqual(merged[0], old)
+        repeat = edition('Desktop browser and data fixes', '2027-01-01', 'v20-12914-0')
+        again = news.merge_stories(merged, [repeat])
+        self.assertEqual(len(again), 2)
+        self.assertEqual(again[0], old)
+        self.assertEqual(again[1]['coveredDates'], ['2026-12-31', '2027-01-01'])
+
     def test_editorial_copy_preserves_urls_sources_dates_and_survives_reimport(self):
         story=news.parse_edition(PUBLIC,'2026-12-01')[0]
         edit={'sourceTextHash':news.editorial_source_hash(story),'title':'OpenAI Codex checkpoints: beta release',
