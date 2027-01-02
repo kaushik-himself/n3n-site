@@ -2,6 +2,295 @@
   "schemaVersion": 1,
   "stories": [
     {
+      "id": "fc72da349868",
+      "slug": "abforge-trains-models-to-design-controlled-ablations-fc72da34",
+      "title": "ABForge trains models to design controlled ablations",
+      "dateNote": "December 30 · 11:26:24 p.m. PST first submission · catch-up.",
+      "summary": "The method teaches both what a study should test and how to change one factor while holding the rest fixed.",
+      "body": "The method teaches both what a study should test and how to change one factor while holding the rest fixed.\n\nCai Xu, Zheyuan Yang and Yilun Zhao reconstruct experiment specifications from papers, then use a generator/auditor loop to improve training traces. Qwen-3-8B receives supervised training and task-specific reinforcement learning. The 1,000-instance Ablation-Eval benchmark includes a 200-instance evaluation subset: author-reported scores rise from 45.8 to 59.2 for objective identification and 51.8 to 67.8 for experiment synthesis. These are rubric scores, not percentages of independently successful new experiments. Removing the audit loop costs 10.3 points on synthesis. Human checks and alternate model judges support the evaluation, but paper-reference answers may miss valuable unreported ablations, and public-paper pretraining exposure remains possible. Preprint v1, first submitted December 31 UTC; peer review was not verified. Code is Apache-2.0. Relevance 2, evidence 2, novelty 1, usefulness 2.",
+      "section": "Papers",
+      "coveredDates": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "label": "Original preprint and first date",
+          "url": "https://arxiv.org/abs/2612.49973"
+        },
+        {
+          "label": "Methods, human checks and limitations",
+          "url": "https://arxiv.org/html/2612.49973v1"
+        },
+        {
+          "label": "Author code",
+          "url": "https://github.com/SlowGuess/Abforge"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "research-and-evaluation",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.98,
+          "topic": 0.8
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2027-01-02",
+      "sourceTextHash": "7e7804e2c6849282343be3be6ba7536edfa726183d60d563fa5031e54b486243"
+    },
+    {
+      "id": "f8a38bb6c130",
+      "slug": "webprogrambench-checks-the-full-application-beyond-its-screenshot-f8a38bb6",
+      "title": "webProgramBench checks the full application, beyond its screenshot",
+      "dateNote": "December 27 · 10:59:09 p.m. PST first submission; December 29 v2 · catch-up.",
+      "summary": "A website only passes when its interface, server responses and stored state agree in the same test.",
+      "body": "A website only passes when its interface, server responses and stored state agree in the same test.\n\nXuanwang Zhang and colleagues at Nanjing University build 40 live-application reconstruction tasks with 14,302 executable tests and 526,229 assertions. Agents can inspect the reference through a browser and receive endpoint/database contracts, but not source code. In the shared minimal harness, the strongest tested model passes 41.02% of cross-layer tests; none of five models reaches 95% on any full application. Passing isolated assertions is much easier than preserving complete workflows. This is a specific reconstruction setting, not a universal coding-agent success rate. The arXiv record first appeared December 28 UTC and was revised December 29; HF’s January 1 list prompted this missed-item catch-up. The authors report ICLR 2027 acceptance; that status was not independently checked with the conference. The accessible arXiv technical report and author code were inspected. Relevance 2, evidence 2, novelty 2, usefulness 2.",
+      "section": "Papers",
+      "coveredDates": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "label": "Paper and version history",
+          "url": "https://arxiv.org/abs/2612.44359"
+        },
+        {
+          "label": "Latest technical report, protocol and results",
+          "url": "https://arxiv.org/html/2612.44359v2"
+        },
+        {
+          "label": "Author benchmark code",
+          "url": "https://github.com/NJUNLP/webProgramBench"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.94,
+          "topic": 0.72
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2027-01-02",
+      "sourceTextHash": "fe16591863f79e3895bcd8eb08ad7b5b1381519c6754a15d9ed929d99d87d607"
+    },
+    {
+      "id": "f886e2fa3436",
+      "slug": "reconviagen-pairs-a-3d-generator-with-scene-writing-agents-f886e2fa",
+      "title": "ReconViaGen pairs a 3D generator with scene-writing agents",
+      "dateNote": "December 30 · 06:33:18 a.m. PST first submission · catch-up.",
+      "summary": "Dedicated object meshes let a coding agent focus on room structure, articulation, placement and editable logic.",
+      "body": "Dedicated object meshes let a coding agent focus on room structure, articulation, placement and editable logic.\n\nYingbo Xiao and colleagues create ReconSceneNet from 61,062 object instances in over 1,000 indoor scenes, then train the object model’s pose branch. The scene-writing VLM itself is not retrained. On 15 held-out ScanNet++ rooms with matched call limits within each model, the complete system raises depth accuracy within 5 cm by 16.30 points for DeepSeek-V4.1-Flash and 25.22 for Mistral 5 Flash. Evaluation uses 297 held-out views, not physical robot interaction. The method needs posed RGB-D views and instance masks; depth/segmentation errors propagate, and initial shape-branch fine-tuning did not succeed. These limits separate editable reconstruction from reliable simulation or ordinary single-photo conversion. Preprint v1; no verified peer-reviewed publication or downloadable project implementation was established. Relevance 2, evidence 2, novelty 1, usefulness 2.",
+      "section": "Papers",
+      "coveredDates": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "label": "Original preprint and submission history",
+          "url": "https://arxiv.org/abs/2612.48539"
+        },
+        {
+          "label": "Matched comparisons and limitations",
+          "url": "https://arxiv.org/html/2612.48539v1"
+        },
+        {
+          "label": "HF discovery discussion",
+          "url": "https://huggingface.co/papers/2612.48539"
+        }
+      ],
+      "classification": {
+        "company": "independent-research",
+        "topic": "video-and-3d",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.99,
+          "topic": 0.92
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "independent-research"
+        ]
+      },
+      "publishedDate": "2027-01-02",
+      "sourceTextHash": "280d2095f4a14e289d8b5042052ff2f0014e5d0c1d3ce222852b30ea3ac51e23"
+    },
+    {
+      "id": "dd7cd3036c28",
+      "slug": "a-reused-dell-tower-runs-a-specialized-27b-local-model-dd7cd303",
+      "title": "A reused Dell tower runs a specialized 27B local model",
+      "dateNote": "December 31 maker report · January 2 HN discovery · catch-up.",
+      "summary": "Two old 6 GB mining GPUs can serve a ternary model, but the software path and long-context speed are highly specific.",
+      "body": "Two old 6 GB mining GPUs can serve a ternary model, but the software path and long-context speed are highly specific.\n\nGeorge Georgovassilis documents an Optiplex 9010 with 16 GB system RAM, two NVIDIA P106-100 cards and a replacement power supply. The author’s three-run median for Ternary Bonsai 2.5 27B with Kindi is 24.0 generated tokens/s near position 100 and 14.8 near 131,000, with prompt reading at 25.4 tokens/s. These are different workload stages, not one universal 15-token/s figure for all 27B models. The cited €55 tower and €25 per GPU omit reused storage, power supply and other build costs. CPU instruction limits, driver compatibility, cooling and unfinished mechanical mounting make this an experimental build, not a shipping device or safe assembly guide. No hardware design licence is stated; model/runtime licences are separate. HN item 51160922 had 61 points and 54 comments at 09:04:33 PST. No installation or physical modification was performed.",
+      "section": "Hardware projects",
+      "coveredDates": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "label": "Maker’s configuration and measured results",
+          "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/"
+        },
+        {
+          "label": "HN discussion and discovery",
+          "url": "https://news.ycombinator.com/item?id=51160922"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.8,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2027-01-02",
+      "sourceTextHash": "54f10f405ac11590213695b2591ba42f6707bf1df442ee43859e7b28fc4972ce"
+    },
+    {
+      "id": "cb41c44f04ff",
+      "slug": "llmfit-makes-local-model-fit-estimates-inspectable-cb41c44f",
+      "title": "llmfit makes local-model fit estimates inspectable",
+      "dateNote": "January 2 · daily Trending spotlight; December 27 stable release.",
+      "summary": "Memory and speed estimates expose their assumptions instead of promising that a parameter count will fit.",
+      "body": "Memory and speed estimates expose their assumptions instead of promising that a parameter count will fit.\n\nThe MIT-licensed tool detects CPU, RAM and GPU capabilities, then estimates memory fit, speed, quality and context for catalogued models. Those estimates are not a successful run on the user’s hardware; downloads and runtime sampling are separate actions. The latest checked stable release is v1.1.28 from December 27. Its notes include a vLLM CUDA-capability floor and fixes to GPU memory accounting, useful reminders that VRAM alone is insufficient. GitHub’s daily page showed 385 stars gained today at 09:03:22 PST, not a global AI rank. This is an established-project spotlight, not a January 2 launch. Hardware backend support and the chosen inference engine remain prerequisites; model licences remain separate. Nothing was installed, benchmarked or downloaded.",
+      "section": "Trending GitHub repos",
+      "coveredDates": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "label": "Original repository and supported platforms",
+          "url": "https://github.com/AlexsJones/llmfit"
+        },
+        {
+          "label": "Verified stable release and changes",
+          "url": "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.28"
+        },
+        {
+          "label": "Daily Trending observation",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "infrastructure",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.8,
+          "topic": 0.88
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2027-01-02",
+      "sourceTextHash": "572404cb8101c09d8db758aee32d1a6a527d809ba8e20ab121baad0bacfb88bb"
+    },
+    {
+      "id": "223f32586174",
+      "slug": "tinyasr-adds-an-english-specific-recognition-update-223f3258",
+      "title": "TinyASR adds an English-specific recognition update",
+      "dateNote": "January 2 · 02:11:48 a.m. PST code commit.",
+      "summary": "The author reports 26.4% lower average word error rate than the prior multilingual English checkpoint.",
+      "body": "The author reports 26.4% lower average word error rate than the prior multilingual English checkpoint.\n\nThe new 33.7 MiB English pack moves the author’s six-split mean word error rate from 12.74% to 9.38%; this is a relative error reduction, not a 26-point accuracy increase. Individual gains vary by dataset. Punctuation and capitalization move into a separate built-in model, and the TZF8 file requires tinyasr library version 11 or later. The Apache-2.0 project supports on-device native and WebAssembly use; its model card gives roughly 120 MiB runtime RAM for the small packs. These are author measurements, not a reproduced test on Neha’s recordings. The collection first shipped in December; today’s news is the English update, not its original launch or a verified Telegram-app rollout. No companion technical paper was found in the checked project, card or title search. Relevance 2, evidence 1, novelty 1, usefulness 2.",
+      "section": "Research & reports",
+      "coveredDates": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "label": "Dated change and six-split results",
+          "url": "https://github.com/dkaraush/tinyasr/commit/17d480f8b9fba8cce6e46d91e4c66a339df0e00a"
+        },
+        {
+          "label": "Checkpoint, requirements and licence",
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+        },
+        {
+          "label": "Runtime code and integration",
+          "url": "https://github.com/dkaraush/tinyasr"
+        }
+      ],
+      "classification": {
+        "company": "other-labs",
+        "topic": "audio-and-speech",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.66,
+          "topic": 1.0
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2027-01-02",
+      "sourceTextHash": "faa1171c4f11c925307507d65ec473d2b58b3d85a5acbf8b3234b36a261f559a"
+    },
+    {
+      "id": "0738ba1f15a1",
+      "slug": "wisdom-links-coding-sessions-to-the-commits-they-explain-0738ba1f",
+      "title": "Wisdom links coding sessions to the commits they explain",
+      "dateNote": "January 2 · 06:15:03 a.m. PST Show HN submission.",
+      "summary": "Exact session-to-change links can help an agent recover the reason behind old code, including reversals absent from commit messages.",
+      "body": "Exact session-to-change links can help an agent recover the reason behind old code, including reversals absent from commit messages.\n\nThe Apache-2.0 project records Claude Code, Codex and Pi hooks locally and matches committed content to recorded changes. It provides terminal/browser lookup and marks gaps as unrecorded rather than inventing an explanation. The documented requirement is Node.js 24 or later. Team sharing is off by default, but exact transcripts can contain secrets; scanning cannot guarantee removal, and an agent reading a session sends that content through its normal model provider. The author’s recording/search path uses no model; optional beta commit guides do. These are design claims, not a reproduced recall or productivity benchmark. HN item 51160244 had 3 points and 0 comments at 09:04:33 PST, so this is a relevant low-engagement launch, not a globally leading story. No hooks were enabled or session data accessed.",
+      "section": "Hacker News & launches",
+      "coveredDates": [
+        "2027-01-02"
+      ],
+      "sources": [
+        {
+          "label": "Author project, requirements and limits",
+          "url": "https://github.com/wisdomlayer/wisdom"
+        },
+        {
+          "label": "Show HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51160244"
+        }
+      ],
+      "sectionRank": 1,
+      "classification": {
+        "company": "other-labs",
+        "topic": "coding-agents",
+        "model": "jev-1.14.0",
+        "confidence": {
+          "company": 0.74,
+          "topic": 0.98
+        },
+        "taxonomyVersion": "company-topic-v1",
+        "editorialReview": "Reviewed original source, release or publication date, claim scope and evidence.",
+        "companies": [
+          "other-labs"
+        ]
+      },
+      "publishedDate": "2027-01-02",
+      "sourceTextHash": "e65c9e861c8b06ab5dae0111b487e26fbfd16889495fc74a00605c39ae987d74"
+    },
+    {
       "id": "f17025160bac",
       "slug": "dropout-forcing-reduces-long-video-history-dependence-f1702516",
       "title": "Dropout Forcing reduces long-video history dependence",
@@ -15060,6 +15349,19 @@
     }
   ],
   "days": [
+    {
+      "date": "2027-01-02",
+      "storyIds": [
+        "223f32586174",
+        "f8a38bb6c130",
+        "fc72da349868",
+        "f886e2fa3436",
+        "dd7cd3036c28",
+        "cb41c44f04ff",
+        "0738ba1f15a1"
+      ],
+      "sourceRevision": "9b18d1626e37cebb3d73f393e0ae295d48c2d6f6"
+    },
     {
       "date": "2027-01-01",
       "storyIds": [
